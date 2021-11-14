@@ -40,7 +40,7 @@ Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbin
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
-Linux packages können Online gesucht werden oder alternative mit apt search und dann mittel Cloud-Init file oder dem Befehl apt install installiert werden.
+Linux packages können Online gesucht werden oder alternativ mit "apt search" und dann mittel Cloud-Init file oder dem Befehl "apt install" installiert werden.
 
 Linux Packages: 
 apache2     webserver
