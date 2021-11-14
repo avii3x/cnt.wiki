@@ -28,8 +28,9 @@ Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbin
 
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/MAAS.JPG)
 
+![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Bitvise%20to%20maas.JPG)
 
-
+![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Terminal%20Ubuntu.JPG)
 
 
 **A4**
