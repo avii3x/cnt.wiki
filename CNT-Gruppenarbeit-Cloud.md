@@ -101,29 +101,26 @@ Beginnt immer mit #cloud-config
 * content: der Inhalt der Konfigurationsdatei
 * runcmd: führt shell befehle aus
 
-#cloud-config 
-packages: 
-  - apache2  
-write_files: 
- - content: | 
-     <html> 
-     <body> 
-      <h1>Uber Mich</h1> 
-       <ul> 
-       <li><a href="/Ich">Ich</a></li> 
-       <li><a href="/Arbeit">Arbeit</a></li> 
-       <li><a href="/Schule">Schule</a></li> 
-       </ul> 
-     </body> 
-    </html> 
+`#cloud-config `
+`packages: `
+  `- apache2  `
+`write_files: `
+ `- content: | `
+     `<html> `
+     `<body> `
+      `<h1>Uber Mich</h1> `
+       `<ul> `
+       `<li><a href="/Ich">Ich</a></li> `
+       `<li><a href="/Arbeit">Arbeit</a></li> `
+       `<li><a href="/Schule">Schule</a></li> `
+       `</ul> `
+     `</body> `
+    `</html> `
 
 
 Über die Öffentliche IP kann auf die VM zugegeriffen werden und mit folgendem Resultat:
 
-
 ![](https://github.com/avii3x/cnt/blob/e566b3f9e1428d4e32a89d4aa28f0a9df1b8ff32/Kompetenz%20B/Result%20cloud%20init.png)
-
-
 
 **B3 Ich kann den Aufbau einer YAML Datei erklären**
 
