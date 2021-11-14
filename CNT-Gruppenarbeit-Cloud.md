@@ -165,4 +165,12 @@ sonstige nützliche Befehle:
 
 [Azure Cloud](    www.portal.azure.com )
 
+Auf der Azure Cloud unter Virtuelle Computer eine neue VM erstellen
+
 ![](https://github.com/avii3x/cnt/blob/2ba4814750f5345abe34b1c2d09fc684c5af4711/Kompetenz%20C/Azure%20Setup.png)
+
+Ports freigeben damit von extren zugegriffen werden kann. 
+
+![](https://github.com/avii3x/cnt/blob/2ba4814750f5345abe34b1c2d09fc684c5af4711/Kompetenz%20C/Azure%20Ports.png)
+
+Optional kann noch ein Cloud-Init File hinzugefügt werden
