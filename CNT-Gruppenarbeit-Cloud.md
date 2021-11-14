@@ -32,8 +32,7 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Bitvise%20to%20maas.JPG)
 
-![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Terminal%20Ubuntu.JPG)
-
+![](https://github.com/avii3x/cnt/blob/1d5059d70747415048a21e74f1ec6185b79dce20/Kompetenz%20A/A3Bitvise.png)
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
