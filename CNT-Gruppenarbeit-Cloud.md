@@ -76,3 +76,6 @@ Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal
 
 Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
+**B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
+
+Wir haben ein Cloud 
