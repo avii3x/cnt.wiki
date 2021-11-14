@@ -121,7 +121,7 @@ YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende W
 Für die Dokumentation unseres Projektes werde Github verwendet.
 Die Cloud-init Files sind auf Git-hub abgelegt. 
 
-B6 Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push
+**B6 Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push**
 
 Die Grundlegenden Befehle für Git: 
 
