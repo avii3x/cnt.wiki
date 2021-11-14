@@ -73,15 +73,15 @@ Beispiel für den Command sudo apt-get -y upgrade
 
 **B1 Ich kann Infrastructure as Code mit Beispielen erklären**
 
-Mit Infrastructure as Code können VM automatisiert aufgesetzt werden. Dazu wird eine Konfigurationsdatei erstellt wo alle Vorgaben enthalten sind. 
-Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal wie viele Maschinen angeschlossen werden. 
+
+Mit Infrastructure as Code können unter anderem VM automatisiert verwaltet und aufgesetzt werden. Dazu wird eine Konfigurationsdatei erstellt wo alle Vorgaben enthalten sind. Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal wie viele Maschinen angeschlossen sind
 
 Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
 
 **B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
-Wir haben ein Cloud-init File erstellt das automatisch ein apache2 Server erstellt mit einem Begrüssungstext.
+Wir haben ein bearbeitetes Beispiel Cloud-init File erstellt das automatisch ein apache2 WebServer mit einem Begrüssungstext erstellt. 
 
 **B3 Ich habe Cloud-init mit Beispielen Dokumentiert**
 
@@ -93,6 +93,18 @@ Beginnt immer mit #cloud-config
 * Write_files: neues modulabschnitt 
 * content: der Inhalt der Konfigurationsdatei
 * runcmd: führt shell befehle aus
+
+
+**B3 Ich kann den Aufbau einer YAML Datei erklären**
+
+YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenserialisierung
+
+
+
+**B5: Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
+
+Für die Dokumentation unseres Projektes werde Github verwendet. 
+
 
 
 
