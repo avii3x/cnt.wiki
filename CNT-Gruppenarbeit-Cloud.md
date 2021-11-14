@@ -36,12 +36,19 @@ Auf Bitviser, die IP der zuvor erstellten VM eintragen (1), Username und den zuv
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
-Linux packages können Online gesucht werden oder alternativ mit "apt search" und dann mittel Cloud-Init file oder dem Befehl "apt install" installiert werden.
+Die Linux Pakete, Task und Gruppen können Online gesucht werden, oder alternativ mit cmd line `apt-cache pkgnames` oder `apt search` 
 
-Linux Packages: 
+
+und mit dem Befehl `apt install` installiert werden, oder wie unserem Fall wurden folgende Pakette mittels Cloud-Init file installiert: 
+
+Linux Pakete: 
 apache2     webserver
 nginx       webserver
 adminer     Datenbankverwaltung
+
+
+
+
 
 
 **A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
