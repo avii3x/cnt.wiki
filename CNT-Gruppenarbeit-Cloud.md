@@ -68,6 +68,8 @@ Beispiel für den Command sudo apt-get -y upgrade
 
 **B1 Ich kann Infrastructure as Code mit Beispielen erklären**
 
-Mit Infrastructure as Code können VM automatisiert aufgesetzt werden. Dazu wird eine Konfigurationsdatei erstellt wo alles Vorgaben enthalten sind. 
+Mit Infrastructure as Code können VM automatisiert aufgesetzt werden. Dazu wird eine Konfigurationsdatei erstellt wo alle Vorgaben enthalten sind. 
 Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal wie viele Maschinen angeschlossen werden. 
+
+Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
