@@ -39,10 +39,6 @@ Einige Beispiele für Linux befehle:
 
 * Sudo - Superuser command
 * sudo apt-get -y upgrade - führt ein softwareupdate durch falls vorhanden
-* sudo apt-get remove - entfernt ein package, Konfiguration bleibt aber vorhanden für späteren gebrauch bei neuinstallation
-* sudo apt-get purge - entfernt ein package komplett mit Konfiguration
-* sudo apt-get changelog - zeigt das changelog
-
 
 
 
