@@ -40,16 +40,12 @@ Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbin
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
-Linux packages können Online gesucht werden und dann mittel Cloud-Init file oder dem Befehl apt install installiert werden.
+Linux packages können Online gesucht werden oder alternative mit apt search und dann mittel Cloud-Init file oder dem Befehl apt install installiert werden.
 
 Linux Packages: 
 apache2     webserver
 nginx       webserver
 adminer     Datenbankverwaltung
-
-
-
-
 
 
 **A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
@@ -67,6 +63,7 @@ Beispiel für den Command sudo apt-get -y upgrade
 ![](https://github.com/avii3x/cnt/blob/b5bcef624b7315da64ae896bdee6044119fee345/Kompetenz%20A/Terminal%20Upgrade.JPG)
 
 
+
 # Kompetenzbereich B
 
 **B1 Ich kann Infrastructure as Code mit Beispielen erklären**
@@ -76,6 +73,12 @@ Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal
 
 Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
+
 **B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
-Wir haben ein Cloud 
+Wir haben ein Cloud-init File erstellt das automatisch ein apache2 Server erstellt mit einem Begrüssungstext.
+
+**B3 Ich habe Cloud-init mit Beispielen Dokumentiert**
+
+
+
