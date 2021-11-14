@@ -2,8 +2,12 @@
 
 
 **A1  Ich kann VMs für Services einsetzen**
+Folgende Services wurde verwendet:
 
-
+-apache2 (webserver)
+-mySQL 
+-BitVise
+-Wireguard VPN
 
 **A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
@@ -14,3 +18,9 @@ Der Public Key wird auf dem Cloud Service hitnerlegt. Der Private Key auf dem Zu
 ![](https://github.com/avii3x/cnt/blob/737e67829ccaff1a8190f0124403b5ed73fd19fe/Kompetenz%20A/Bitvise.JPG)
 
 ![](https://github.com/avii3x/cnt/blob/737e67829ccaff1a8190f0124403b5ed73fd19fe/Kompetenz%20A/Key%20Manager.JPG)
+
+
+**A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
+
+
+
