@@ -37,6 +37,13 @@ Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbin
 
 **A4**
 
+
+
+
+
+
+**A5**
+
 Einige Beispiele für Linux befehle: 
 
 * Sudo - Superuser command
