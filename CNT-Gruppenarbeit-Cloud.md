@@ -157,5 +157,12 @@ sonstige nützliche Befehle:
 `sudo apt-cache search [keyword] - `Suchen nach einem bestimmen Programmpaket.
 
 `sudo dpkg -i [Programmpaket] -` Installieren eines vorher downloadeten Programmpaketes
+
 **CE3: Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
+
+**C4: Ich kann VMs auf mindestens 3 Cloud erstellen**
+
+[Azure Cloud](    www.portal.azure.com )
+
+![](https://github.com/avii3x/cnt/blob/2ba4814750f5345abe34b1c2d09fc684c5af4711/Kompetenz%20C/Azure%20Setup.png)
