@@ -104,6 +104,21 @@ Beginnt immer mit #cloud-config
 * content: der Inhalt der Konfigurationsdatei
 * runcmd: führt shell befehle aus
 
+#cloud-config 
+packages: 
+  - apache2  
+write_files: 
+ - content: | 
+     <html> 
+     <body> 
+      <h1>Uber Mich</h1> 
+       <ul> 
+       <li><a href="/Ich">Ich</a></li> 
+       <li><a href="/Arbeit">Arbeit</a></li> 
+       <li><a href="/Schule">Schule</a></li> 
+       </ul> 
+     </body> 
+    </html> 
 
 **B3 Ich kann den Aufbau einer YAML Datei erklären**
 
@@ -124,13 +139,9 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) auf dem lokalen CMD mit `az login` starten und über den Webserver Anmelden, danach zurück zum CMD Fenster
 
-Mit `az login` verbinden, und auf dem Webinterface Anmelden
-
-Zurück zum CMD Fenster, eine Verbindung zur VM erstellen, mittels SSH Privatekey:
-
+`az login`
 `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165`
-
-und gewünschte Pakete installieren:
+`az vm create --resource-group mygroup --name myvm --image UbuntuLTS`
 
 `sudo apt install apache2`
 
