@@ -26,10 +26,7 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 
 **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
-Wir haben mittels Bitvise ein SSH Key erstellt und auf dem MAAS hinterlegt. 
-
-
-Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbinden. 
+![](https://github.com/avii3x/cnt/blob/8285d4c9b88009f6c656a3b0d6cd1c3493b85e8c/Kompetenz%20A/Maas%20SSH%20key.JPG)
 
 
 
