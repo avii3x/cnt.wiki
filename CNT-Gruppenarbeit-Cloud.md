@@ -196,3 +196,14 @@ In diesem Bereich werden die Parameter für die VM gesetzt.
 
 ![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20VM%20setup.JPG)
 
+Im Bereich Machines ist die Übersicht wann die VM Ready ist. 
+
+![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20VM%20ready.JPG)
+
+Sobald die VM ready ist, auswählen und über take action auf Deploy. 
+In diesem Pop-Up fenster kann optional der Cloud-Init text eingefügt werden. 
+
+![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20deploy.JPG)
+
+
+
