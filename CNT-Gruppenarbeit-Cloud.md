@@ -81,9 +81,9 @@ Cloud Init Files dienen zur Automatischen Aufsetzung von VMs
 Beginnt immer mit #cloud-config
 * users: erstellt user und user gruppen
 * packages: installiert gewünschte Linux pakete
-* Write_files: neues modulabschnitt
-* content: mögliche inhalte. z.B. HTML Code bei einem webserver
-* runcmd: füht shell befehle aus
+* Write_files: neues modulabschnitt 
+* content: der Inhalt der Konfigurationsdatei
+* runcmd: führt shell befehle aus
 
 
 
