@@ -73,6 +73,7 @@ Beispiel für den Command sudo apt-get -y upgrade
 ![](https://github.com/avii3x/cnt/blob/b5bcef624b7315da64ae896bdee6044119fee345/Kompetenz%20A/Terminal%20Upgrade.JPG)
 
 BefehL: sudo apt install apache 2 
+
 Bedeutung Code: Der Webserver Apache 2 wird installiert. 
 
 ![](https://github.com/avii3x/cnt/blob/9da3c3127baafbcaf526a47eb33de5eefc0a2f68/Kompetenz%20A/GetImage.png)
@@ -116,6 +117,8 @@ YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende W
 Für die Dokumentation unseres Projektes werde Github verwendet.
 Die Cloud-init Files sind auf Git-hub abgelegt. 
 
+
+# Kompetenzbereich C
 
 **CE1: Ich kann die Cloud Services einsetzen**
 
