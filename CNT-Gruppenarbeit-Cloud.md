@@ -2,6 +2,7 @@
 
 
 **A1  Ich kann VMs für Services einsetzen**
+
 Folgende Services wurde verwendet:
 
 * apache2 
@@ -52,10 +53,6 @@ Folgende Linux Pakete wurden mittels Cloud.Init installiert:
 * nginx       webserver
 * adminer     Datenbankverwaltung
 * mysql-server
-
-
-
-
 
 
 **A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
