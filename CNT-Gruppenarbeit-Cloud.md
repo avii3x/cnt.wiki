@@ -117,6 +117,10 @@ write_files:
      </body> 
     </html> 
 
+Über die Öffentliche IP kann auf die VM zugegeriffen werden und mit folgendem Resultat:
+
+![](https://github.com/avii3x/cnt/blob/e566b3f9e1428d4e32a89d4aa28f0a9df1b8ff32/Kompetenz%20B/Result%20cloud%20init.png)
+
 **B3 Ich kann den Aufbau einer YAML Datei erklären**
 
 YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenserialisierung.
