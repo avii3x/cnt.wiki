@@ -35,7 +35,7 @@ Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbin
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Terminal%20Ubuntu.JPG)
 
 
-**A4**
+**A4 Ich kann Linux Pakete suchen und installieren**
 
 Linux packages können Online gesucht werden und dann mittel Cloud-Init file oder dem Befehl apt install installiert werden.
 
@@ -49,7 +49,7 @@ adminer     Datenbankverwaltung
 
 
 
-**A5**
+**A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
 
 Einige Beispiele für Linux befehle: 
 
@@ -65,4 +65,6 @@ Beispiel für den Command sudo apt-get -y upgrade
 
 
 # Kompetenzbereich B
+
+B1
 
