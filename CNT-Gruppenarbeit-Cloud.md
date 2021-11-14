@@ -11,7 +11,7 @@ Folgende Services wurde verwendet:
 * Wireguard VPN
 * Adminer
 
-**A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
+### **A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
 
 Mittel SSH Key kann ein verschlüsselter Zugriff auf ein System hergestellt werden. SSH Keys bestehen immer aus einem Public Key und einem Private Key. Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zugriffsgerät.
@@ -27,7 +27,7 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 
 ![](https://github.com/avii3x/cnt/blob/e23a0f4b99877460b026e1eafb5c934a8acc7a17/Kompetenz%20A/Bitvise2.PNG)
 
-**A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
+### **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
 Ein SSH Key wurde mittels Bitvise erstellt und im MAAS abgespeichert. 
 Im Maas kann unter dem Reiter Ubuntu/SSH Keys ein SSH Key importiert (1) werden. 
@@ -42,7 +42,7 @@ Auf Bitviser, die IP der zuvor erstellten VM eintragen (1), Username und den zuv
 ![](https://github.com/avii3x/cnt/blob/303a1e71bd1e718af267f2233e3bb018cac78882/Kompetenz%20A/A3Bitvise.png)
 
 
-**A4 Ich kann Linux Pakete suchen und installieren**
+### **A4 Ich kann Linux Pakete suchen und installieren**
 
 Die Linux Pakete, Task und Gruppen können Online gesucht werden, und mittels Cloud.Init installiert. 
 
@@ -57,7 +57,7 @@ Folgende Linux Pakete wurden mittels Cloud.Init installiert:
 * mysql-server
 
 
-**A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
+### **A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
 
 Einige Beispiele für Linux befehle: 
 
@@ -80,7 +80,7 @@ Bedeutung Code: Der Webserver Apache 2 wird installiert.
 
 # Kompetenzbereich B
 
-**B1 Ich kann Infrastructure as Code mit Beispielen erklären**
+### **B1 Ich kann Infrastructure as Code mit Beispielen erklären**
 
 
 Mit Infrastructure as Code können unter anderem VM automatisiert verwaltet und aufgesetzt werden. Dazu wird eine Konfigurationsdatei erstellt wo alle Vorgaben enthalten sind. Somit wird die Infrastructure jedes mal gleich programmiert und aufgesetzt, egal wie viele Maschinen angeschlossen sind
@@ -88,11 +88,11 @@ Mit Infrastructure as Code können unter anderem VM automatisiert verwaltet und 
 Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
 
-**B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
+### **B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
 Wir haben 2 Cloud-Init Files erstellt und damit 2 VMs auf 3 verschiedenen Clouds erstellt. 
 
-**B3 Ich habe Cloud-init mit Beispielen Dokumentiert**
+### **B3 Ich habe Cloud-init mit Beispielen Dokumentiert**
 
 Cloud Init Files dienen zur Automatischen Aufsetzung von VMs
 
@@ -109,19 +109,19 @@ Mit diesem [Cloud-Init](https://github.com/avii3x/cnt/blob/df4ae4ba2613b20867794
 
 ![](https://github.com/avii3x/cnt/blob/e566b3f9e1428d4e32a89d4aa28f0a9df1b8ff32/Kompetenz%20B/Result%20cloud%20init.png)
 
-**B3 Ich kann den Aufbau einer YAML Datei erklären**
+### **B3 Ich kann den Aufbau einer YAML Datei erklären**
 
 YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenserialisierung.
 
 Jede YAML datei beginnt mit --- und ist als .yaml abgespeichert.
 YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende Werte und Sammlungen wie Arrays, Listen, die aus grundlegenden Datentypen erstellt werden.
 
-**B5: Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
+### **B5: Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
 
 Für die Dokumentation unseres Projektes werde Github verwendet.
 Die Cloud-init Files sind auf Git-hub abgelegt. 
 
-**B6 Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push**
+### **B6 Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push**
 
 Die Grundlegenden Befehle für Git: 
 
@@ -132,11 +132,11 @@ Die Grundlegenden Befehle für Git:
 
 # Kompetenzbereich C
 
-**CE1: Ich kann die Cloud Services einsetzen**
+### **CE1: Ich kann die Cloud Services einsetzen**
 
 
 
-**CE2: Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
+### **CE2: Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
 
 [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) auf dem lokalen CMD mit `az login` starten und über den Webserver Anmelden, danach zurück zum CMD Fenster
 
@@ -158,5 +158,5 @@ sonstige nützliche Befehle:
 
 `sudo dpkg -i [Programmpaket] -` Installieren eines vorher downloadeten Programmpaketes
 
-**CE3: Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
+### **CE3: Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
