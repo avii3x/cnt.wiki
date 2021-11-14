@@ -16,7 +16,7 @@ Folgende Services wurde verwendet:
 
 Mittel SSH Key kann ein verschlüsselter Zugriff auf ein System hergestellt werden. SSH Keys bestehen immer aus einem Public Key und einem Private Key. Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zugriffsgerät.
 
-Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bitvise.com/ssh-client-download)erzeugt:
+Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bitvise.com/ssh-client-download) erzeugt:
 
 Über den Client Key Manager (1/2) kann ein neuer SSH Key erzeugt werden der dann über die Export Funktion (3) auf einer VM abgespeichert werden kann. 
 
