@@ -9,4 +9,4 @@ A1
 
 Um SSH Key zu erzeugen wurde das Programm Bitvise verwendet. 
 
-![](Kompetenz A/Bitvise.JPG)
+![](https://github.com/avii3x/cnt/blob/737e67829ccaff1a8190f0124403b5ed73fd19fe/Kompetenz%20A/Bitvise.JPG)
