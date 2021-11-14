@@ -26,6 +26,11 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 
 **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
+Ein SSH Key wurde mittels Bitvise erstellt und im MAAS abgespeichert. 
+Im Maas kann unter dem Reiter Ubuntu/SSH Keys ein SSH Key importiert (1) werden. 
+Im Pop-Up fenster uplaod (2) auswählen und den SSH Key kopieren. 
+
+
 ![](https://github.com/avii3x/cnt/blob/8285d4c9b88009f6c656a3b0d6cd1c3493b85e8c/Kompetenz%20A/Maas%20SSH%20key.JPG)
 
 
