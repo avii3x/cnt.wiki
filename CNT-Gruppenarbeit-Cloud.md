@@ -66,5 +66,7 @@ Beispiel für den Command sudo apt-get -y upgrade
 
 # Kompetenzbereich B
 
-B1
+**B1 Ich kann Infrastructure as Code mit Beispielen erklären**
+
+
 
