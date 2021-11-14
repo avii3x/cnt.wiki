@@ -106,5 +106,6 @@ YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenseria
 Für die Dokumentation unseres Projektes werde Github verwendet. 
 
 
+**CE1: Ich kann die Cloud Services einsetzen**
 
 
