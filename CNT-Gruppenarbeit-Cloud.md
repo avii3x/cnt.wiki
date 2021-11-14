@@ -98,8 +98,8 @@ Beginnt immer mit #cloud-config
 **B3 Ich kann den Aufbau einer YAML Datei erklären**
 
 YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenserialisierung
-
-
+Jede YAML datei beginnt mit --- und ist als .yaml abgespeichert.
+YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende Werte und Sammlungen wie Arrays, Listen, die aus grundlegenden Datentypen erstellt werden.
 
 **B5: Ich kann die Cloud-init Scripte mit Dokumentation (z.B. als Markdown) in einem Git Repository ablegen**
 
