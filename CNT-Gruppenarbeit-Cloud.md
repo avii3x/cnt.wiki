@@ -72,6 +72,10 @@ Einige Beispiele für Linux befehle:
 Beispiel für den Command sudo apt-get -y upgrade
 ![](https://github.com/avii3x/cnt/blob/b5bcef624b7315da64ae896bdee6044119fee345/Kompetenz%20A/Terminal%20Upgrade.JPG)
 
+BefehL: sudo apt install apache 2 
+Bedeutung Code: Der Webserver Apache 2 wird installiert. 
+
+![](https://github.com/avii3x/cnt/blob/9da3c3127baafbcaf526a47eb33de5eefc0a2f68/Kompetenz%20A/GetImage.png)
 
 
 # Kompetenzbereich B
