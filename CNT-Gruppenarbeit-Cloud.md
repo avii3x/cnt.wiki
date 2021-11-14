@@ -4,10 +4,10 @@
 **A1  Ich kann VMs für Services einsetzen**
 Folgende Services wurde verwendet:
 
--apache2 (webserver)
--mySQL 
--BitVise
--Wireguard VPN
+* -apache2 
+* -mySQL 
+* -BitVise
+* -Wireguard VPN
 
 **A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
