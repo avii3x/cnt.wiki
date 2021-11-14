@@ -64,5 +64,5 @@ Beispiel für den Command sudo apt-get -y upgrade
 ![](https://github.com/avii3x/cnt/blob/b5bcef624b7315da64ae896bdee6044119fee345/Kompetenz%20A/Terminal%20Upgrade.JPG)
 
 
-****Kompetenzbereich B****
+# Kompetenzbereich B
 
