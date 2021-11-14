@@ -184,7 +184,15 @@ Sobald die VM bereit ist wird sie auf der Übersicht unter Virtuelle Computer au
 **TBZ MAAS**
 
 Mittels Wireguard VPN auf die TBZ MAAS verbinden. 
-Im Reiter KVM das prijext auswählen wo eine VM erstellt werden soll. Bei uns heisst das project cnt-24 itse21a.
+Im Reiter KVM das project auswählen wo eine VM erstellt werden soll. Bei uns heisst das project cnt-24 itse21a.
 
 ![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20KVM.JPG)
+
+Hier kommt man auf eine übersicht mit einem button für compose VM. 
+
+![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20Compose%20VM.JPG)
+
+In diesem Bereich werden die Parameter für die VM gesetzt. 
+
+![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20VM%20setup.JPG)
 
