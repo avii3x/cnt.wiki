@@ -163,7 +163,7 @@ sonstige nützliche Befehle:
 
 **C4: Ich kann VMs auf mindestens 3 Cloud erstellen**
 
-[Azure Cloud](    www.portal.azure.com )
+**[Azure Cloud](    www.portal.azure.com )**
 
 Auf der Azure Cloud unter Virtuelle Computer eine neue VM erstellen
 Je nach bedarf kann ein neuer SSH Key generiert werden, ein bestehender oder ein bereits zuvor abgespeicherten SSH Key verwendet werden. 
@@ -179,3 +179,12 @@ Optional kann noch ein Cloud-Init File hinzugefügt werden.
 Sobald die VM bereit ist wird sie auf der Übersicht unter Virtuelle Computer aufgelistet.
 
 ![](https://github.com/avii3x/cnt/blob/48a7793b059cf8af771aedfaa82495506bd9faf7/Kompetenz%20C/uebersicht%20Azure.png)
+
+
+**TBZ MAAS**
+
+Mittels Wireguard VPN auf die TBZ MAAS verbinden. 
+Im Reiter KVM das prijext auswählen wo eine VM erstellt werden soll. Bei uns heisst das project cnt-24 itse21a.
+
+![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20KVM.JPG)
+
