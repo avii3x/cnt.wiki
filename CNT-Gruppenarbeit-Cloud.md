@@ -18,6 +18,8 @@ Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zu
 
 ![](https://github.com/avii3x/cnt/blob/737e67829ccaff1a8190f0124403b5ed73fd19fe/Kompetenz%20A/Bitvise.JPG)
 
+Über den Client Key Manager kann ein neuer SSH Key erzeugt werden der dann über die export funktion auf einer VM abgespeichert werden kann. 
+
 ![](https://github.com/avii3x/cnt/blob/737e67829ccaff1a8190f0124403b5ed73fd19fe/Kompetenz%20A/Key%20Manager.JPG)
 
 
