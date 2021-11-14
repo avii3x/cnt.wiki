@@ -89,7 +89,7 @@ Dies geschieht in unserem Projekt mittel Cloud-Init Datei.
 
 **B2 Ich kann VMs mit eigenen Cloud-init Scripten aufsetzen**
 
-Wir haben ein bearbeitetes Beispiel Cloud-init File erstellt das automatisch ein apache2 WebServer mit einem Begrüssungstext erstellt. 
+Wir haben 2 Cloud-Init Files erstellt und damit 2 VMs auf 3 verschiedenen Clouds erstellt. 
 
 **B3 Ich habe Cloud-init mit Beispielen Dokumentiert**
 
