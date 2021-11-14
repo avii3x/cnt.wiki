@@ -20,6 +20,9 @@ Die hier verwendet SSH Keys haben wird mit dem Programm Bitvise erzeugt:
 
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Bitvise.PNG)
 
+Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öffnen, und denn Inhalt beim erstellen der VM auf [https://portal.azure.com/#home](Azure) mitgeben
+
+![](https://github.com/avii3x/cnt/blob/e23a0f4b99877460b026e1eafb5c934a8acc7a17/Kompetenz%20A/Bitvise2.PNG)
 
 **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
