@@ -166,6 +166,7 @@ sonstige nützliche Befehle:
 [Azure Cloud](    www.portal.azure.com )
 
 Auf der Azure Cloud unter Virtuelle Computer eine neue VM erstellen
+Je nach bedarf kann ein neuer SSH Key generiert werden, ein bestehender oder ein bereits zuvor abgespeicherten SSH Key verwendet werden. 
 
 ![](https://github.com/avii3x/cnt/blob/2ba4814750f5345abe34b1c2d09fc684c5af4711/Kompetenz%20C/Azure%20Setup.png)
 
