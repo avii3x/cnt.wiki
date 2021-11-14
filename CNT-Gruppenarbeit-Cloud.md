@@ -1,11 +1,11 @@
 **Kompetenzbereich A**
 
 
-A1
+**A1 Services**
 
 
 
-**A2**
+**A2 SSH Keys**
 
 Um SSH Key zu erzeugen wurde das Programm Bitvise verwendet. 
 Über den Key Manager kann ein neuer SSH Key erzeugt werden. 
