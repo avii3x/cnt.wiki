@@ -123,18 +123,16 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 B6 Ich kenne Git Funktionen zur Repository Pflege wie git pull, commit und push
 
+Die Grundlegenden Befehle für Git: 
+
+* git clone - nimmt das aktive repository und erstellt eine Kopie
+* git pull - nimmt Inhalte von einem 2. Repository und übernimmt diese in das Aktive Repository
+* git commit - änderungen werden mit diesem Befehl gesendet (commited)
+* git push - wird verwendet um änderungen lokale änderungen an ein Zentrales Repository zu senden
 
 # Kompetenzbereich C
 
 **CE1: Ich kann die Cloud Services einsetzen**
-
-Die Grundlegenden Befehle für Git: 
-
-git clone - nimmt das aktive repository und erstellt eine Kopie
-git pull - nimmt Inhalte von einem 2. Repository und übernimmt diese in das Aktive Repository
-git commit - änderungen werden mit diesem Befehl gesendet (commited)
-git push - wird verwendet um änderungen lokale änderungen an ein Zentrales Repository zu senden
-
 
 
 
