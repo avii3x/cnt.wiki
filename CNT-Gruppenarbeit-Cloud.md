@@ -14,9 +14,9 @@ Folgende Services wurde verwendet:
 
 Mittel SSH Key kann ein verschlüsselter Zugriff auf ein System hergestellt werden. SSH Keys bestehen immer aus einem Public Key und einem Private Key. Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zugriffsgerät.
 
-Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bitvise.com/ssh-client-download) erzeugt:
+Die hier verwendet SSH Keys haben wird mit dem Programm Bitvise erzeugt:
 
-Über den Client Key Manager (1/2) kann ein neuer SSH Key erzeugt werden der dann über die Export Funktion (3) auf einer VM abgespeichert werden kann. 
+Über den [Client](https://www.bitvise.com/ssh-client-download) Key Manager (1/2) kann ein neuer SSH Key erzeugt werden der dann über die Export Funktion (3) auf einer VM abgespeichert werden kann. 
 
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Bitvise.PNG)
 
@@ -42,6 +42,7 @@ Einige Beispiele für Linux befehle:
 * Sudo - Superuser command
 * sudo apt-get -y upgrade - führt ein softwareupdate durch falls vorhanden
 
+![](https://github.com/avii3x/cnt/blob/b5bcef624b7315da64ae896bdee6044119fee345/Kompetenz%20A/Terminal%20Upgrade.JPG)
 
 
 
