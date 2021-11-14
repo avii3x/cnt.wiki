@@ -136,5 +136,17 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 `sudo apt install apache2`
 
+sonstige nützliche Befehle:
+
+`sudo apt-get update-` Repositories aktualisieren
+
+`sudo apt-get -y upgrade- `bestehende Software aktualisieren
+
+`sudo apt-get -y autoremove -` Aufräumen, nicht mehr benötigte Software entfernen
+
+`sudo apt-cache search [keyword] - `Suchen nach einem bestimmen Programmpaket.
+
+`sudo dpkg -i [Programmpaket] -` Installieren eines vorher downloadeten Programmpaketes
+
 **CE3: Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
