@@ -134,6 +134,10 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 **CE1: Ich kann die Cloud Services einsetzen**
 
+
+
+**CE2: Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
+
 [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) auf dem lokalen CMD mit `az login` starten und über den Webserver Anmelden, danach zurück zum CMD Fenster
 
 `az login`
@@ -142,5 +146,5 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 `sudo apt install apache2`
 
-
+**CE3: Ich kann mittels Lift und Reshape Services in die Cloud verschieben, mit Dokumentation**
 
