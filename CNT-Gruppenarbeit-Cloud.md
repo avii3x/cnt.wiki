@@ -9,6 +9,7 @@ Folgende Services wurde verwendet:
 * mySQL 
 * BitVise
 * Wireguard VPN
+* Adminer
 
 **A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
