@@ -29,10 +29,10 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 ![](https://github.com/avii3x/cnt/blob/8285d4c9b88009f6c656a3b0d6cd1c3493b85e8c/Kompetenz%20A/Maas%20SSH%20key.JPG)
 
 
+Auf Bitviser die IP der zuvor erstellten VM eintragen (1), den User eingaben, und denn zuvor erstellten SSH publickey als auswählen (2), sich einlogen (3) und die cmd Coonsole (4) zur VM starten (5)
 
-![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/Bitvise%20to%20maas.JPG)
+![](https://github.com/avii3x/cnt/blob/303a1e71bd1e718af267f2233e3bb018cac78882/Kompetenz%20A/A3Bitvise.png)
 
-![](https://github.com/avii3x/cnt/blob/1d5059d70747415048a21e74f1ec6185b79dce20/Kompetenz%20A/A3Bitvise.png)
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
