@@ -124,9 +124,13 @@ Die Cloud-init Files sind auf Git-hub abgelegt.
 
 [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-windows?tabs=azure-cli) auf dem lokalen CMD mit `az login` starten und über den Webserver Anmelden, danach zurück zum CMD Fenster
 
-`az login`
+Mit `az login` verbinden, und auf dem Webinterface Anmelden
+
+Zurück zum CMD Fenster, eine Verbindung zur VM erstellen, mittels SSH Privatekey:
+
 `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165`
-`az vm create --resource-group mygroup --name myvm --image UbuntuLTS`
+
+und gewünschte Pakete installieren:
 
 `sudo apt install apache2`
 
