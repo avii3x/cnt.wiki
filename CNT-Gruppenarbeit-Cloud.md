@@ -24,6 +24,9 @@ Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zu
 Wir haben mittels Bitvise ein SSH Key erstellt und auf dem MAAS hinterlegt. 
 ![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/SSH%20Key%20MAAS.JPG)
 
+Dannach eine Machine erstellen und mit der gegeben IP Adresse und Bitvise verbinden. 
+
+![](https://github.com/avii3x/cnt/blob/cb38e552f99c4d69d116bf01489b156ee20a1897/Kompetenz%20A/MAAS.JPG)
 
 
 
