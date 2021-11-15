@@ -128,7 +128,7 @@ Die Grundlegenden Befehle für Git:
 * git clone - nimmt das aktive repository und erstellt eine Kopie
 * git pull - nimmt Inhalte von einem 2. Repository und übernimmt diese in das Aktive Repository
 * git commit - änderungen werden mit diesem Befehl gesendet (commited)
-* git push - wird verwendet um änderungen lokale änderungen an ein Zentrales Repository zu senden
+* git push - wird verwendet um lokale änderungen an ein Zentrales Repository zu senden
 
 # Kompetenzbereich C
 
