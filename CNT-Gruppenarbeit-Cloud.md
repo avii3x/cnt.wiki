@@ -106,14 +106,14 @@ Beginnt immer mit #cloud-config
 Mit diesem [Cloud-Init](https://github.com/avii3x/cnt/blob/df4ae4ba2613b208677943f0b4d8766b05f62e78/Config%20Files/apache.yaml) File wurde getestet.
 
 
-**Apache: **
+**Apache**
 
 
 Über die Öffentliche IP kann auf die VM zugegeriffen werden und mit folgendem Resultat:
 
 ![](https://github.com/avii3x/cnt/blob/e566b3f9e1428d4e32a89d4aa28f0a9df1b8ff32/Kompetenz%20B/Result%20cloud%20init.png)
 
-**SQL/Adminer:**
+**SQL/Adminer**
 
 Auf einer VM wurde mittel Cloud-Init File ein SQL Server erstellt. Auf einer zweiten VM mittels Cloud-Init das package Adminer zur Datenbankverwaltung. 
 Der Port 3306 muss zwingend für SQL offen sein. 
