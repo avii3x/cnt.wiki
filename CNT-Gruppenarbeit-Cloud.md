@@ -228,6 +228,10 @@ im Nächsten Abschnitt kann wenn gewünscht ein Cloud-Init Text hinzugefügt wer
 
 ![](https://github.com/avii3x/cnt/blob/70c2eaaf42b5dc02fb2a2653a7bf69fd4536083e/Kompetenz%20C/AWS%20Konfig.png)
 
+Im Abschnitt 6. Security Groupe gewünschte Port konfigurieren
+
+![](https://github.com/avii3x/cnt/blob/70c2eaaf42b5dc02fb2a2653a7bf69fd4536083e/Kompetenz%20C/AWS%20Ports.png)
+
 Wenn die VM bereits, wird sie in der Übersicht angezeigt.
 
 ![](https://github.com/avii3x/cnt/blob/70c2eaaf42b5dc02fb2a2653a7bf69fd4536083e/Kompetenz%20C/AWS%20Instance.png)
