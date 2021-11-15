@@ -77,14 +77,8 @@ Folgende Linux Pakete wurden mittels Cloud.Init installiert:
 Einige Beispiele für Linux befehle: 
 
 
-* Sudo - Superuser command
-* sudo apt-get -y upgrade - führt ein softwareupdate durch falls vorhanden
-* sudo apt-get remove - entfernt ein package, Konfiguration bleibt aber vorhanden für späteren gebrauch bei neuinstallation
-* sudo apt-get purge - entfernt ein package komplett mit Konfiguration
-* sudo apt-get changelog - zeigt das changelog
-* sudo apt update  - update von etc/apt/sources.list repository
-* sudo a2enconf    - start app and load new config
 
+`Sudo` - Superuser command
 
 `sudo apt install apache2` - installiert paket apache2
 
@@ -93,6 +87,8 @@ Einige Beispiele für Linux befehle:
 `sudo apt-get -y upgrade- ` -bestehende Software aktualisieren
 
 `sudo apt-get -y autoremove -` -Aufräumen, nicht mehr benötigte Software entfernen
+
+`sudo apt-get purge` - entfernt ein package komplett mit Konfiguration
 
 `sudo apt-cache search [keyword] - ` -Suchen nach einem bestimmen Programmpaket.
 
