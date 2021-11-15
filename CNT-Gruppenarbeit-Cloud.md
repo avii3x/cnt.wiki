@@ -210,7 +210,7 @@ Der status wechselt auf Deployed wenn alles fertig ist.
 ![](https://github.com/avii3x/cnt/blob/41dc2617d09b4a3d0109b420444b21e999e51db6/Kompetenz%20C/MAAS%20uebersicht.JPG)
 
 
-**AWS Cloud: **
+**AWS Cloud**
 
 Unter EC2 eine neue Instance starten
 
