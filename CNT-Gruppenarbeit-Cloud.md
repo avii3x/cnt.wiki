@@ -17,7 +17,12 @@ Folgende Services wurde verwendet:
 Mittel SSH Key kann ein verschlüsselter Zugriff auf ein System hergestellt werden. SSH Keys bestehen immer aus einem Public Key und einem Private Key. Der Public Key wird auf dem Cloud Service hinterlegt. Der Private Key auf dem Zugriffsgerät.
 [Beispiel](https://github.com/avii3x/cnt/blob/21c76c6f5646c05f37208ae9feab586d5d107177/SSH%20Key/keytest.pub.txt) wie ein SSH Key aussehen kann. 
 
+SSH Key können mittels `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165`
+
 Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bitvise.com/ssh-client-download) erzeugt:
+
+Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
+
 
 Über den Client Key Manager (1/2) kann ein neuer SSH Key erzeugt werden der dann über die Export Funktion (3) auf einer VM abgespeichert werden kann. 
 
