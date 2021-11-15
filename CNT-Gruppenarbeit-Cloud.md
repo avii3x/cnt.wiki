@@ -154,7 +154,7 @@ Die Grundlegenden Befehle für Git:
 
 **CE1: Ich kann die Cloud Services einsetzen**
 
-
+In diesem Projekt wurde TBZ MAAS, Microsoft Azure und Amazone AWS verwendet. 
 
 **CE2: Ich kann Cloud CLI Tools einsetzen und habe diese mit Beispielen Dokumentiert**
 
