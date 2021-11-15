@@ -192,7 +192,7 @@ In diesem Projekt wurde TBZ MAAS, Microsoft Azure und Amazone AWS verwendet.
 
 `az vm create --resource-group mygroup --name myvm --image UbuntuLTS`
 
-https://docs.microsoft.com/en-us/cli/azure/service-page/list%20a%20-%20z?view=azure-cli-latest
+![CLI Command List A - Z](https://docs.microsoft.com/en-us/cli/azure/service-page/list%20a%20-%20z?view=azure-cli-latest)
 
 
 **CE3: Ich kann mittels Lift und Shift/Reshape Services in die Cloud verschieben, mit Dokumentation**
