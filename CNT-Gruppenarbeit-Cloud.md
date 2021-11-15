@@ -182,20 +182,7 @@ sonstige nützliche Befehle:
 
 Lift & Shift verschiebt Anwendungen und Daten in die Cloud, ohne dass grössereVeränderungen an der Funktionsweise, dem Design und dem Code der Applikation vorgenommen werden. In unserem Fall wurden VM auf die Cloud AWS und Azure mittels Cloud-Init Code verschoben. 
 
-![](https://github.com/avii3x/cnt/blob/131106a44872ecbac8248a8fb26e5f800e85e1c4/Kompetenz%20C/Lift%20and%20shift.JPG)
-
-Lift & Reshape, erweitert „Lift & Shift“ dahingehend, dass bei der Migration eine Optimierung hinsichtlich der Infrastruktur (z.B. Anzahl der virtuellen CPUs in einer VM oder Update auf eine neuere Betriebssystemversion) vorgenommen wird.
-
-Gegebenenfalls sind kleinere Anpassungen an der Software notwendig oder muss eine Neuinstallation in der Zielplattform durchgeführt werden. In diesem Schritt werden – sofern sinnvoll – auch Datenbanken zu PaaS migriert. In diesem Zuge ist mitunter auch ein Wechsel der Datenbank-Engine möglich, um zukünftig Lizenzkosten zu sparen (z.B. von Oracle nach PostgreSQL)
-
-Ferner versteht man unter Lift & Reshape auch den Umzug einer bestehenden Applikation auf eine andere Plattform. Dies eröffnet neue Möglichkeiten wie Lastverteilung und automatische Skalierung bis zur Statusüberwachung der Anwendung, so dass sich Entwickler um die darunterliegenden Server nicht weiter kümmern müssen.
-
-
-
-
-
-
-
+![](https://github.com/avii3x/cnt/blob/5b07713b2440d79b8c001572f86483be8911a600/Kompetenz%20C/Lift%20and%20shift.JPG)
 
 **C4: Ich kann VMs auf mindestens 3 Cloud erstellen**
 
