@@ -10,6 +10,7 @@ Folgende Services wurde verwendet:
 * BitVise
 * Wireguard VPN
 * Adminer
+* PHP
 
 **A2 Ich kann selber (SSH) Public/Private Keys erstellen und einsetzen**
 
