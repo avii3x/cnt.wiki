@@ -116,25 +116,7 @@ YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenseria
 Jede YAML datei beginnt mit --- und ist als .yaml abgespeichert.
 YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende Werte und Sammlungen wie Arrays, Listen, die aus grundlegenden Datentypen erstellt werden.
 
-YAML Testdatei
-HTML:
-  Firma: "Voicepoint"
-
-  Gründungsjahr: 2000
-
-  Mitarbeiter: 40
-
-  unseriöse Firma: false
-  Geschäftsleitung:
-
-  - Blum
-
-  - Hauser
-
-  Beschreibung: /
-
-   Willkommen bei Voicepoint, dem marktführenden Anbieter für Spracherkennungs- und Diktatmanagement-Lösungen,
-   professionelle Diktiersysteme und medizinischen Schreibservice in der Schweiz.
+Hier ist ein Beispiel von einer YAML Datei die auch funktioniert. Das der Code richtig ist sieht man in der Überprüfung von YAML-Lint
 ![](https://github.com/avii3x/cnt/blob/1dadf1bd2ecfaa861677f06f757ec3cbd175691f/Kompetenz%20B/YAML.PNG)
 
 
