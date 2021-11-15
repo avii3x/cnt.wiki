@@ -145,7 +145,7 @@ Die VM mit Adminer per IP/Adminer aufrufen, Login daten eingeben.
 ![](https://github.com/avii3x/cnt/blob/e8c72674e449470c73105609cd32966a59bb6196/Kompetenz%20C/adminer%20start.png)
 
 
-**B3 Ich kann den Aufbau einer YAML Datei erklären**
+**B4 Ich kann den Aufbau einer YAML Datei erklären**
 
 YAML ist eine vereinfachte Auszeichnungssprache (markup language) zur Datenserialisierung.
 
