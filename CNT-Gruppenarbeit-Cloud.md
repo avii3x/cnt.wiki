@@ -212,5 +212,19 @@ Der status wechselt auf Deployed wenn alles fertig ist.
 
 **AWS Cloud: **
 
+Unter EC2 eine neue Instance starten
 
+![](https://github.com/avii3x/cnt/blob/c860a5781cc3c4a700d55fb3d647450960a1f4b6/Kompetenz%20C/AWS%20start.JPG)
+
+Image für die VM auswählen. In unserem Fall Ubuntu. 
+
+![](https://github.com/avii3x/cnt/blob/c860a5781cc3c4a700d55fb3d647450960a1f4b6/Kompetenz%20C/AWS%20IMage%20auswahl.png)
+
+Instance Typ auswählen
+
+![](https://github.com/avii3x/cnt/blob/70c2eaaf42b5dc02fb2a2653a7bf69fd4536083e/Kompetenz%20C/AWS%20Typ%20auswahl.JPG)
+
+im Nächsten Abschnitt kann wenn gewünscht ein Cloud-Init Text hinzugefügt werden.
+
+![](https://github.com/avii3x/cnt/blob/70c2eaaf42b5dc02fb2a2653a7bf69fd4536083e/Kompetenz%20C/AWS%20Konfig.png)
 
