@@ -186,9 +186,14 @@ Lift & Reshape, erweitert „Lift & Shift“ dahingehend, dass bei der Migration
 
 ![](https://github.com/avii3x/cnt/blob/5b07713b2440d79b8c001572f86483be8911a600/Kompetenz%20C/Lift%20and%20shift.JPG)
 
-Auf Microsoft Azure neue SQL Datenbank erstellt
+Lift&Shift wurde in C4 behandelt in dem VMs aus MaaS auf Cloud AWS und Azure mittels Cloud-Init Code verschoben wurden. 
+
+**Auf Microsoft Azure neue SQL Datenbank erstellt**
 
 ![](https://github.com/avii3x/cnt/blob/5b07713b2440d79b8c001572f86483be8911a600/Kompetenz%20C/DB%20Infos.png)
+
+![](https://github.com/avii3x/cnt/blob/5b07713b2440d79b8c001572f86483be8911a600/Kompetenz%20C/db%20login.png)
+
 
 **C4: Ich kann VMs auf mindestens 3 Cloud erstellen**
 
