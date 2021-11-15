@@ -119,14 +119,21 @@ YAML unterstützt unter anderem Zeichen, Zeichenfolgen, Ganzzahlen, schwebende W
 YAML Testdatei
 HTML:
   Firma: "Voicepoint"
+
   Gründungsjahr: 2000
+
   Mitarbeiter: 40
+
   unseriöse Firma: false
   Geschäftsleitung:
+
   - Blum
+
   - Hauser
+
   Beschreibung: /
-   Willkommen bei Voicepoint, dem marktführenden Anbieter für Spracherkennungs- und Diktatmanagement-Lösungen, 
+
+   Willkommen bei Voicepoint, dem marktführenden Anbieter für Spracherkennungs- und Diktatmanagement-Lösungen,
    professionelle Diktiersysteme und medizinischen Schreibservice in der Schweiz.
 ![](https://github.com/avii3x/cnt/blob/1dadf1bd2ecfaa861677f06f757ec3cbd175691f/Kompetenz%20B/YAML.PNG)
 
