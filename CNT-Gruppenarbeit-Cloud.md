@@ -86,6 +86,18 @@ Einige Beispiele für Linux befehle:
 * sudo a2enconf    - start app and load new config
 
 
+`sudo apt install apache2` - installiert paket apache2
+
+`sudo apt-get update-` -Repositories aktualisieren
+
+`sudo apt-get -y upgrade- ` -bestehende Software aktualisieren
+
+`sudo apt-get -y autoremove -` -Aufräumen, nicht mehr benötigte Software entfernen
+
+`sudo apt-cache search [keyword] - ` -Suchen nach einem bestimmen Programmpaket.
+
+`sudo dpkg -i [Programmpaket] -` -Installieren eines vorher downloadeten Programmpaketes
+
 
 
 Beispiel für den Command sudo apt-get -y upgrade
@@ -184,19 +196,8 @@ In diesem Projekt wurde TBZ MAAS, Microsoft Azure und Amazone AWS verwendet.
 
 `az vm create --resource-group mygroup --name myvm --image UbuntuLTS`
 
-`sudo apt install apache2`
+https://docs.microsoft.com/en-us/cli/azure/service-page/list%20a%20-%20z?view=azure-cli-latest
 
-sonstige nützliche Befehle:
-
-`sudo apt-get update-` Repositories aktualisieren
-
-`sudo apt-get -y upgrade- `bestehende Software aktualisieren
-
-`sudo apt-get -y autoremove -` Aufräumen, nicht mehr benötigte Software entfernen
-
-`sudo apt-cache search [keyword] - `Suchen nach einem bestimmen Programmpaket.
-
-`sudo dpkg -i [Programmpaket] -` Installieren eines vorher downloadeten Programmpaketes
 
 **CE3: Ich kann mittels Lift und Shift/Reshape Services in die Cloud verschieben, mit Dokumentation**
 
