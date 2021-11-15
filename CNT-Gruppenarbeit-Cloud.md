@@ -76,11 +76,17 @@ Folgende Linux Pakete wurden mittels Cloud.Init installiert:
 
 Einige Beispiele für Linux befehle: 
 
+
 * Sudo - Superuser command
 * sudo apt-get -y upgrade - führt ein softwareupdate durch falls vorhanden
 * sudo apt-get remove - entfernt ein package, Konfiguration bleibt aber vorhanden für späteren gebrauch bei neuinstallation
 * sudo apt-get purge - entfernt ein package komplett mit Konfiguration
 * sudo apt-get changelog - zeigt das changelog
+* sudo apt update  - etc/apt/sources.list repository
+* sudo apt upgrade 
+* sudo a2enconf    - load new config
+
+
 
 
 Beispiel für den Command sudo apt-get -y upgrade
