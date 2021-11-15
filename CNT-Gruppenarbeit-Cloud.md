@@ -44,7 +44,7 @@ Auf Bitviser, die IP der zuvor erstellten VM eintragen (1), Username und den zuv
 
 **A4 Ich kann Linux Pakete suchen und installieren**
 
-Die Linux Pakete, Task und Gruppen können Online gesucht werden, und mittels Cloud.Init installiert. 
+Die Linux Pakete, Task und Gruppen können Online gesucht werden, und mittels Cloud-Init installiert. 
 
 Alternativ auch mit den Befehlen `apt-cache pkgnames` oder `apt search` gesucht, und mit dem Befehl `apt install` installiert 
 
@@ -53,8 +53,8 @@ Folgende Linux Pakete wurden mittels Cloud.Init installiert:
 
 * apache2     webserver
 * nginx       webserver
-* adminer     Datenbankverwaltung
-* mysql-server
+* adminer     Datenbank
+* mysql       Datenbank
 
 
 **A5 Ich kann Linux Befehle einsetzen und deren Funktion erklären**
