@@ -82,9 +82,8 @@ Einige Beispiele für Linux befehle:
 * sudo apt-get remove - entfernt ein package, Konfiguration bleibt aber vorhanden für späteren gebrauch bei neuinstallation
 * sudo apt-get purge - entfernt ein package komplett mit Konfiguration
 * sudo apt-get changelog - zeigt das changelog
-* sudo apt update  - etc/apt/sources.list repository
-* sudo apt upgrade 
-* sudo a2enconf    - load new config
+* sudo apt update  - update von etc/apt/sources.list repository
+* sudo a2enconf    - start app and load new config
 
 
 
