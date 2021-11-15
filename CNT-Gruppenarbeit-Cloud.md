@@ -34,7 +34,6 @@ Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öff
 ![](https://github.com/avii3x/cnt/blob/e23a0f4b99877460b026e1eafb5c934a8acc7a17/Kompetenz%20A/Bitvise2.PNG)
 
 
-Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
 
 
 **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
@@ -50,6 +49,9 @@ Im Pop-Up fenster uplaod (2) auswählen und den SSH Key kopieren.
 Auf Bitviser, die IP der zuvor erstellten VM eintragen (1), Username und den zuvor erstellten SSH Schlüssel auswählen (2), sich einloggen (3) und die cmd Konsole(4) zur VM starten (5)
 
 ![](https://github.com/avii3x/cnt/blob/303a1e71bd1e718af267f2233e3bb018cac78882/Kompetenz%20A/A3Bitvise.png)
+
+
+Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
 
 
 **A4 Ich kann Linux Pakete suchen und installieren**
