@@ -19,8 +19,6 @@ Mittel SSH Key kann ein verschlüsselter Zugriff auf ein System hergestellt werd
 [Beispiel](https://github.com/avii3x/cnt/blob/21c76c6f5646c05f37208ae9feab586d5d107177/SSH%20Key/keytest.pub.txt) wie ein SSH Key aussehen kann. 
 
 
-Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
-
 
 
 Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bitvise.com/ssh-client-download) erzeugt:
@@ -34,6 +32,10 @@ Die hier verwendet SSH Keys haben wird mit dem Programm [Bitvise](https://www.bi
 Den zuvor auf dem lokalen Computer exportierten Schlüssel, mittels Notepad öffnen, und denn Inhalt beim erstellen der VM auf [Azure](https://portal.azure.com/home ) mitgeben
 
 ![](https://github.com/avii3x/cnt/blob/e23a0f4b99877460b026e1eafb5c934a8acc7a17/Kompetenz%20A/Bitvise2.PNG)
+
+
+Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
+
 
 **A3 Ich kann einen SSH Key erstellen und diesen für die Verbindung zur VM verwenden**
 
