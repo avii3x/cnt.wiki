@@ -54,6 +54,9 @@ Auf Bitviser, die IP der zuvor erstellten VM eintragen (1), Username und den zuv
 Alternative kann die VM übers CMD mit dem SSH Key zugegriffen werden: `ssh -i C:\Users\fjanu\Downloads\VM2test_key.pem azureuser@20.67.50.165` 
 
 
+
+
+
 **A4 Ich kann Linux Pakete suchen und installieren**
 
 Die Linux Pakete, Task und Gruppen können Online gesucht werden, und mittels Cloud-Init installiert. 
