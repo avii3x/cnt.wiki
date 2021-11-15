@@ -206,7 +206,7 @@ Lift & Reshape, erweitert „Lift & Shift“ dahingehend, dass bei der Migration
 Lift&Shift wurde in C4 behandelt in dem VMs aus MaaS auf Cloud AWS und Azure mittels Cloud-Init Code verschoben wurden.
 
  
-Im Lift&Reshape wurde der Service vom IAAS in PAAS verschoben:
+Im Lift&Reshape wurde der Datenbank-Service vom IAAS in PAAS verschoben:
 
 **Auf Microsoft Azure neue SQL Datenbank erstellt**
 
