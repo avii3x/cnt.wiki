@@ -304,7 +304,7 @@ Wenn die VM bereits, wird sie in der Übersicht angezeigt.
 
 
 
-# Kompetenzbreich E
+# Kompetenzbreiech E
 
 
 
