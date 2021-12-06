@@ -6,6 +6,8 @@
 
 **DE1  Ich kann Metal as a Service mit Beispielen erklären**
 
+![](Kompetenz D/C1.PNG)
+
 
 
 
