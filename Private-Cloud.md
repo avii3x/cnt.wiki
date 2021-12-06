@@ -12,11 +12,16 @@
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
 
+
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
+
+# Kompetenzbereich E
 
 
 **EE1: Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
 
+
+# Kompetenzbereich F
 
 **FE1: Ich kann Persistenz und Sicherung der Daten implementieren und dokumentieren**
