@@ -6,7 +6,7 @@
 
 **DE1  Ich kann Metal as a Service mit Beispielen erklären**
 
-In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware, dabei wird auf einem Rechner der Rack Control, Region Control und Ubuntu installiert, die mit drei weiteren Rechner verbunden sind, die als Ressourcen für die Cloud zur Verfügung gestellt werden.
+In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware, dabei wird anders als auf dem Bild auf einem! Rechner der Rack Control, Region Control und Ubuntu installiert, die drei weitere Rechner als Ressource für die Cloud zur Verfügung stellen.
 
 
 ![](https://github.com/avii3x/cnt/blob/3784f6c0c238318388d3912f81a8a8dadffbc2e6/Kompetenz%20D/C1.PNG)
