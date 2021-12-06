@@ -1,2 +1,22 @@
  Private Cloud 
 
+
+# Kompetenzbereich D
+
+
+**DE1  Ich kann Metal as a Service mit Beispielen erklären**
+
+
+**DE2: Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
+
+
+**DE3: Ich kann VPN mittels Metadata konfigurieren**
+
+**DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
+
+
+
+**EE1: Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
+
+
+**FE1: Ich kann Persistenz und Sicherung der Daten implementieren und dokumentieren**
