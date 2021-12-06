@@ -17,8 +17,7 @@ In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware,
 
 **DE2: Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
 
-In unserem Fall haben wir den VPN verwendet, indem wir denn Wireguard installiert und konfiguriert haben. 
-
+In unserem Fall haben wir den zwei verschiedne VLAN erstellt, um diese testhalber nutzen zu können, wurde mehrere VM`s erstellt, und an die zwei zuvor erstellte VLAN zugewiesen. 
 
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
