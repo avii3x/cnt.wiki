@@ -63,8 +63,7 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 ![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20E/E3.PNG)
 
 
-
-
+`http://<VPN IP Adresse Rack Server>:8080  `
 
 # Kompetenzbereich F
 
