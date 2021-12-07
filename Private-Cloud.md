@@ -31,6 +31,36 @@ In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nut
 
 **EE1: Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
 
+NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert) 
+
+`sudo sysctl net.ipv4.ip_forward=1`
+
+
+NAchdme wir die IP der der VM`s samt dem RackServer ermittelt haben, werden folgende Befehle für die Einrichtung er Port Erweiterung angepasst, und auf MAAS über den WIreguard, mit Bitvise eingegeben. 
+
+Für VM order:
+
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 8080 -j DNAT --to-destination 10.0.43.21:80`
+`sudo iptables -t nat -A POSTROUTING -p tcp -d 10.0.43.21 --dport 80 -j SNAT --to-source 10.0.38.8`
+
+Für VM customer:
+ 
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 8081 -j DNAT --to-destination 10.0.43.22:80`
+`sudo iptables -t nat -A POSTROUTING -p tcp -d 10.0.43.22 --dport 80 -j SNAT --to-source 10.3.38.8`
+
+Für VM catalog:
+
+`sudo iptables -t nat -A PREROUTING -p tcp --dport 8082 -j DNAT --to-destination 10.0.43.23:80`
+`sudo iptables -t nat -A POSTROUTING -p tcp -d 10.0.43.23 --dport 80 -j SNAT --to-source 10.3.38.8`
+
+
+Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender Befehl ausgeführt:
+ 
+`sudo iptables -t nat -L -n`
+
+
+
+
 
 # Kompetenzbereich F
 
