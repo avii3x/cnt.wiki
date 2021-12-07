@@ -31,6 +31,11 @@ In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nut
 
 **EE1: Ich kann die Service Discovery Umsetzungen einsetzen und dokumentieren**
 
+Mittels Service-Discovery können  Dienste von verschiedenen Clients  anhand Registry und Protokolle sich finden und miteinander kommunizieren
+
+In unserem Test Fall, werden die Port-Informationen, welche für die Dienstnutzung dienen, in unserem Server gespeichert:
+
+
 NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert) 
 
 `sudo sysctl net.ipv4.ip_forward=1`
