@@ -36,7 +36,9 @@ NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert
 `sudo sysctl net.ipv4.ip_forward=1`
 
 
-NAchdme wir die IP der der VM`s samt dem RackServer ermittelt haben, werden folgende Befehle für die Einrichtung er Port Erweiterung angepasst, und auf MAAS über den WIreguard, mit Bitvise eingegeben. 
+Folgende Befehlewerden für die Einrichtung der Port Erweiterung angepasst, und auf MAAS über den Wireguard, mit Bitvise eingegeben. 
+
+![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20E/E1.PNG)
 
 Für VM order:
 
@@ -57,6 +59,8 @@ Für VM catalog:
 Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender Befehl ausgeführt:
  
 `sudo iptables -t nat -L -n`
+
+![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20E/E3.PNG)
 
 
 
