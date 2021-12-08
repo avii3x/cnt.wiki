@@ -93,7 +93,11 @@ Borg kann mittel apt install borgbackup installiert werden.
 
 ![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20F/Instllation%20backup.JPG)
 
-Mittel mkdir backup wurde ein neues direcotry erstellt und dann mit $ borg init --encryption=repokey /backup initialisiert. 
+Mittel mkdir Borg wurde ein neues direcotry erstellt und dann mit $ borg init --encryption=repokey /Borg initialisiert. 
+
+![](https://github.com/avii3x/cnt/blob/41d41ef1558afe2090323df3753d992aacaa66e3/Kompetenz%20F/Borg%20init.JPG)
+
+
 Mit dem Befehl borg create /backup::Monday ~/Data
 
 
