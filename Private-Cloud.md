@@ -21,9 +21,20 @@ In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware,
 
 In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
 
-Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, dazu muss man CLI erst noch installieren:
 
-`sudo apt install maas-cli`
+In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
+
+Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, wir haben es mit dem UI erstellt
+
+Vlan werden über den Subnet task erstellt, indem man einen beliebigen Namen und eine VID vergibt
+
+![](https://github.com/avii3x/cnt/blob/608b51b085a8e8be6ede744fc975476bda904749/Kompetenz%20D/DE2_2.PNG)
+
+
+Im zweiten Schritt wird ein Subnetz erstellt, worin die IP samt Maskierung eingegeben wird, und mit dem zuvor erstellten Vlan verbunden. 
+
+![](https://github.com/avii3x/cnt/blob/357ec05b4c9d401bc724f3313ca53e41d3549d23/Kompetenz%20D/DE2_3.PNG)
+
 
 Ich habe es über die UI erstellt
 
