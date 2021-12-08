@@ -21,8 +21,15 @@ In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware,
 
 In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
 
-CLI wird benötigt
- 
+Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, dazu muss man CLI erst noch installieren:
+
+`sudo apt install maas-cli`
+
+Ich habe es über die UI erstellt
+
+
+
+CLI benötigt  
 `sudo apt install maas-cli`
 
 
