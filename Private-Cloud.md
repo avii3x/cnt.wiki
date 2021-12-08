@@ -9,9 +9,7 @@
 In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware, dabei wird anders als auf dem Bild auf einem! Rechner der Rack Control, Region Control und Ubuntu installiert, die drei weitere Rechner als Ressource für die Cloud zur Verfügung stellen.
 
 
-CLI wird benötigt
- 
-`sudo apt install maas-cli`
+
 
 ![](https://github.com/avii3x/cnt/blob/3784f6c0c238318388d3912f81a8a8dadffbc2e6/Kompetenz%20D/C1.PNG)
 
@@ -22,6 +20,10 @@ CLI wird benötigt
 **DE2: Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
 
 In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
+
+CLI wird benötigt
+ 
+`sudo apt install maas-cli`
 
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
