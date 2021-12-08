@@ -35,13 +35,7 @@ Im zweiten Schritt wird ein Subnetz erstellt, worin die IP samt Maskierung einge
 
 ![](https://github.com/avii3x/cnt/blob/357ec05b4c9d401bc724f3313ca53e41d3549d23/Kompetenz%20D/DE2_3.PNG)
 
-
-Ich habe es über die UI erstellt
-
-
-
-CLI benötigt  
-`sudo apt install maas-cli`
+Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewiesen. Nachträglich können die VM nicht an verscheidene Vlan verschoben werden
 
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
