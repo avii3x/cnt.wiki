@@ -47,7 +47,11 @@ Multi-Cloud beschreibt die Nutzung von zwei oder mehreren verschiedenen Cloud-Di
 
 Redundanz und Herstellerbindung sind heute die Hauptgründe für den Einsatz von Multi-Cloud.
 
-![](https://github.com/avii3x/cnt/blob/46ade6d27811a8796e12ea8fabb16f99569c8641/Kompetenz%20D/Ping_MAAS_Azure.png)
+Vergleich Single Cloud und Multicloud
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Multicloud.PNG)
+Bei Single Cloud benützt man nur die Cloud von einem Provider. Anderst ist es bei der Multicloud dort greift man auf mehrere Cloud Anbieter zu wie in unserem Fall auf MAAS, Azure und AWS.
+
+
 
 # Kompetenzbereich E
 
