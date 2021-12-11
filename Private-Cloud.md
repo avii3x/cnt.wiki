@@ -43,7 +43,7 @@ Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewi
 
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
-Kompetenz D/Bitvise_AWS.png
+Multi-Cloud beschreibt die Nutzung von zwei oder mehreren verschiedenen Cloud-Diensten gleichzeitig. Während sich der Begriff Multi-Cloud technisch auf jede Implementierung von mehreren Software-as-a-Service- oder Platform-as-a-Service-Angeboten (Software/Platform as a Service) beziehen kann, ist damit meist konkret eine Kombination verschiedener Infrastructure-as-a-Service-Umgebungen (IaaS)-, wie zum Beispiel Amazon Web Services (AWS) und Microsoft Azure.
 
 
 # Kompetenzbereich E
