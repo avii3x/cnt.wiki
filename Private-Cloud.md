@@ -47,7 +47,7 @@ Multi-Cloud beschreibt die Nutzung von zwei oder mehreren verschiedenen Cloud-Di
 
 Redundanz und Herstellerbindung sind heute die Hauptgründe für den Einsatz von Multi-Cloud.
 
-https://github.com/avii3x/cnt/blob/46ade6d27811a8796e12ea8fabb16f99569c8641/Kompetenz%20D/Ping_MAAS_Azure.png
+![](https://github.com/avii3x/cnt/blob/46ade6d27811a8796e12ea8fabb16f99569c8641/Kompetenz%20D/Ping_MAAS_Azure.png)
 
 # Kompetenzbereich E
 
