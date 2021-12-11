@@ -43,7 +43,7 @@ Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewi
 
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
-https://github.com/avii3x/cnt/blob/main/Kompetenz%20D/Bitvise_MAAS.png
+Kompetenz D/Bitvise_MAAS.png
 
 
 # Kompetenzbereich E
