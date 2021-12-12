@@ -43,7 +43,7 @@ Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewi
 
 Was sind Metadaten?
 
-Als Metadaten bzw. Metainformationen werden strukturierte Daten bezeichnet, die Informationen über andere Informationsressourcen enthalten. Metadaten beschreiben also die eigentlichen Daten auf eine Art und Weise. Metainformationen werden erforderlich, wenn es größere Datenmengen zu verwalten gibt. Ein ausgesprochenes Merkmal von Metadaten ist daher oft, dass sie maschinell lesbar und auswertbar sind.
+Metadaten sind strukturierte Daten über Daten oder Datenblöcke, also Informationen über Merkmale anderer Daten oder Beschreibungen von Daten. Diese Metadaten oder Metainformationen erleichtern das Archivieren und Auffinden von Daten. Wenn große Datenmengen erfasst und übersichtlich zusammengefasst werden müssen, sind Metadaten notwendig. Alle größeren Datensammlungen wie Dokumente oder Datenbanken benötigen Metadaten zur Strukturierung.
 
 Bespiel Metadaten bei einem Buch:
 
