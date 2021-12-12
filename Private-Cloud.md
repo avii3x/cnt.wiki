@@ -155,6 +155,8 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 
 **FE1: Ich kann Persistenz und Sicherung der Daten implementieren und dokumentieren**
 
+**Backup mit Borg auf MAAS**
+
 Datensicherung wurde mittel Borgbackup auf dem MAAS verwirklicht. 
 
 Borg kann mittel apt install borgbackup installiert werden. 
@@ -174,6 +176,20 @@ Dies kann mit dem command borg list /Borg überprüft werden.
 
 ![](https://github.com/avii3x/cnt/blob/0e8962c046d4efe1e02f35983be22063d618753c/Kompetenz%20F/Borg%20List.JPG)
 
+**Backup auf Azure**
+
+Backups auf Azure werden über das Backupcenter erstellt. 
+
+![](https://github.com/avii3x/cnt/blob/3ab4b524268ba23c41127d57614830535da2db59/Kompetenz%20F/Azure%20Backup/Backup%20Center.JPG)
+
+Im Backup center kann ein Vault erstellt werden und die VMs in diesem Vault können die VMs gesichert werden. 
+
+Erstellen eines Vault:
+![](https://github.com/avii3x/cnt/blob/3ab4b524268ba23c41127d57614830535da2db59/Kompetenz%20F/Azure%20Backup/Backup%20selection.JPG)
+
+Sicherung der VM starten: 
+
+![](https://github.com/avii3x/cnt/blob/3ab4b524268ba23c41127d57614830535da2db59/Kompetenz%20F/Azure%20Backup/VM%20selection.JPG)
 
 
 
