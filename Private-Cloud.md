@@ -179,6 +179,8 @@ Dies kann mit dem command borg list /Borg überprüft werden.
 Mit borg extract /Borg::Monday kann ein Backup in das aktuelle Direcotry extrahiert werden. 
 Falls ein Backup nicht mehr benötigt wird kann es mit borg delete /Borg::Monday gelsöcht werden. 
 
+![](https://github.com/avii3x/cnt/blob/5a2388e9920d29ea5e873a020d4c84be0c9017e1/Kompetenz%20F/Borg%20delete.JPG)
+
 **Backup auf Azure**
 
 Backups auf Azure werden über das Backupcenter erstellt. 
