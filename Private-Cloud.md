@@ -53,6 +53,7 @@ Vergleich Single Cloud und Multicloud
 Bei Single Cloud benützt man nur die Cloud von einem Provider. Anderst ist es bei der Multicloud dort greift man auf mehrere Cloud Anbieter zu wie in unserem Fall auf MAAS, Azure und AWS.
 
 Multicloud Funktionen
+
 ![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Multicloud_Funktionen.PNG)
 
 Die Multicloud kommt auch oft zum Einsatz wenn man mehrere Dienste von verschiedenen CLoudanbietern braucht. 
