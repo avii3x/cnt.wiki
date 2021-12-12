@@ -154,7 +154,7 @@ NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert
 
 Portmapping
 
-![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
+
 
 
 Folgende Befehle werden für die Einrichtung der Port Erweiterung angepasst, und auf MAAS über den Wireguard, mit Bitvise eingegeben. 
@@ -181,7 +181,7 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
  
 `sudo iptables -t nat -L -n`
 
-![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20E/E3.PNG)
+![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
 
 
 `http://<VPN IP Adresse Rack Server>:8080  `
