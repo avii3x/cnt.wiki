@@ -56,25 +56,16 @@ ZU testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. D
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
 
+Eine VPN ist einfach ausgedrückt, eine Verbindung zwischen zwei verschiedenen Netze, die in unserem Fall durch Wireguard erstellt wird.
 
-Was sind Metadaten?
+Dazu wird mittels Metadaten oder Cloud init  
 
-Metadaten sind strukturierte Daten über Daten oder Datenblöcke, also Informationen über Merkmale anderer Daten oder Beschreibungen von Daten. Diese Metadaten oder Metainformationen erleichtern das Archivieren und Auffinden von Daten. Wenn große Datenmengen erfasst und übersichtlich zusammengefasst werden müssen, sind Metadaten notwendig. Alle größeren Datensammlungen wie Dokumente oder Datenbanken benötigen Metadaten zur Strukturierung.
+Mittels Metadaten oder Cloud init können VPN eingebunden werden, wir haben uns für die Cloud Init Methode entschieden. 
 
-Bespiel Metadaten bei einem Buch:
-
-Autor
-
-Titel
-
-Verlag
-
-Erscheinungsjahr
-
-Anzahl der Seiten
+Dabei werden die VPN Information für WireGuard im Cloud-init Script mitgegeben
 
 
-Wir haben uns für die Variante mit dem Cloud init entschieden da durch die Verwendung von lernMAAS bzw. deren Konfiguration die Metadaten bereits integriert sind. Dabei werden die VPN-Informationen für WireGuard im Cloud-init Script mitgegeben.
+ren Konfiguration die Metadaten bereits integriert sind. Dabei werden die VPN-Informationen für WireGuard im Cloud-init Script mitgegeben.
 
 
 Cloud-Init
