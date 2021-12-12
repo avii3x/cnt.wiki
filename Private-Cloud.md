@@ -58,7 +58,7 @@ Erscheinungsjahr
 Anzahl der Seiten
 
 
-Wir haben uns für die Varinate mit dem Cloud init entschieden da durch die Verwendung von lernMAAS bzw. deren Konfiguration die Metadaten bereits integriert sind.
+Wir haben uns für die Varinate mit dem Cloud init entschieden da durch die Verwendung von lernMAAS bzw. deren Konfiguration die Metadaten bereits integriert sind. Dabei werden die VPN-Informationen für WireGuard im Cloud-init Script mitgegeben.
 
 
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
