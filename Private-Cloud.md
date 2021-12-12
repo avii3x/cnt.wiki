@@ -159,7 +159,7 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 
 Datensicherung wurde mittel Borgbackup auf dem MAAS verwirklicht. 
 
-Borg kann mittel apt install borgbackup installiert werden. 
+Borg kann mittels apt install borgbackup installiert werden. 
 
 ![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20F/Instllation%20backup.JPG)
 
@@ -167,8 +167,8 @@ Mittels mkdir Borg wurde ein neues direcotry erstellt und dann mit  borg init --
 
 ![](https://github.com/avii3x/cnt/blob/41d41ef1558afe2090323df3753d992aacaa66e3/Kompetenz%20F/Borg%20init.JPG)
 
-
-Mit dem Befehl borg create /Borg::Monday ~/backup wird im DIrecotry Borg ein Backup von backup mit dem namem Monday erstellt. 
+Mit dem Befehl borg create /Borg::Monday ~/backup wird im DIrecotry Borg ein Backup vom Ordner namens backup erstellt. 
+Das Backup in Borg wird als Monday bezeichnet. 
 
 ![](https://github.com/avii3x/cnt/blob/0e8962c046d4efe1e02f35983be22063d618753c/Kompetenz%20F/Borg%20create.JPG)
 
