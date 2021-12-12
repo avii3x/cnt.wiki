@@ -58,24 +58,18 @@ ZU testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. D
 
 Eine VPN ist einfach ausgedrückt, eine Verbindung zwischen zwei verschiedenen Netze, die in unserem Fall durch Wireguard erstellt wird.
 
-Dazu wird mittels Metadaten oder Cloud init  
-
 Mittels Metadaten oder Cloud init können VPN eingebunden werden, wir haben uns für die Cloud Init Methode entschieden. 
 
 Dabei werden die VPN Information für WireGuard im Cloud-init Script mitgegeben.
 
-Der Begriff bezieht sich auf Informationen, welche die eigentlichen Daten ergänzen. Oftmals liefern Metadaten nähere Details über den Kontext des Inhalts oder geben Anweisungen zum Umgang mit Daten. Auf diese Weise spielen Metadaten sowohl in der EDV als auch in der traditionellen Datenverarbeitung (wie etwas Bibliothekskatalogen oder dem Postwesen) eine große Rolle.
+Der Begriff Metadaten bezieht sich auf Informationen, welche die eigentlichen Daten ergänzen. Oftmals liefern Metadaten nähere Details über den Kontext des Inhalts oder geben Anweisungen zum Umgang mit Daten. Auf diese Weise spielen Metadaten sowohl in der EDV als auch in der traditionellen Datenverarbeitung (wie etwas Bibliothekskatalogen oder dem Postwesen) eine große Rolle.
 
-
-ren Konfiguration die Metadaten bereits integriert sind. Dabei werden die VPN-Informationen für WireGuard im Cloud-init Script mitgegeben.
 
 
 Cloud-Init
 
-In unsrem Fall werden die VPN Informationen für das Wireguard im Cloud-Init Script mitgegeben. 
-Jedoch ist auf dem lernMAAS eine Konfiguration schon installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
+Auf dem lernMAAS ist bereits eine Konfiguration installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
 Man muss jedoch aufpassen die Nummer 01 ist schon für den Gateway reserviert.
-
 
 
 Jede Cloud gibt Metadaten zur Verfügung das sind z.B Cloud Region, Computer Name, Betriebssystem und noch vieles mehr. Diese Daten können benutzt werden um z.B das VPN einzurichten.)
