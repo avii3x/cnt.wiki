@@ -33,9 +33,27 @@ Vlan werden über den Subnet task erstellt, indem man einen beliebigen Namen und
 
 Im zweiten Schritt wird ein Subnetz erstellt, worin die IP samt Maskierung eingegeben wird, und mit dem zuvor erstellten Vlan verbunden. 
 
+Die Vlan werden anhand Änderung der zwei-letzten IP-Oktete voneinander getrennt  
+
 ![](https://github.com/avii3x/cnt/blob/357ec05b4c9d401bc724f3313ca53e41d3549d23/Kompetenz%20D/DE2_3.PNG)
 
-Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewiesen. Nachträglich können die VM nicht an verscheidene Vlan verschoben werden
+Im letzten Schritt werden die VM kommissioniert, und den zuvor erstellten Vlans zugewiesen und anschliessend deployed. 
+
+Nachträglich können die VM nicht an verschiedene Vlan verschoben werden
+
+![](https://github.com/avii3x/cnt/blob/927c50f7dc689575a3a1ba998bb62982f3fc22fa/Kompetenz%20D/DE1_1.PNG)
+
+Dies Zuweisung geschieht über die Netzwerkkarte
+
+![](https://github.com/avii3x/cnt/blob/a3df5227da59808986bd77235f109ed513df99ee/Kompetenz%20D/DE1_2.PNG)
+
+Dabei wird das Vlan ausgewählt, den dazu gehörige Subnetz und der VM eine statische IP vergeben. DHCP wäre möglich, doch dazu müsste man zuvor in m Subnetz dies in der IP Range definieren. 
+
+![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_3.PNG)
+
+ZU testzwecken, wurden hier drei VM`s an drei zuvor erstellte VLAN`s zugewiesen. Die IP verrät bestätigt dass sie in verschiedenen Netze befinden. 
+
+![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_7.png)
 
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
