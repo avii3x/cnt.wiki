@@ -149,6 +149,11 @@ Ping AWS --> MAAS
 
 ![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_AWS_MAAS.png)
 
+
+Ping AWS --> Azure
+
+![](https://github.com/avii3x/cnt/blob/c590a5479f3ae8cdc98c0fa74b6a118da99261e7/Kompetenz%20D/Ping_AWS_Azure.png)
+
 # Kompetenzbereich E
 
 
