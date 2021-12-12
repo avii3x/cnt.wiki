@@ -51,7 +51,7 @@ Dabei wird das Vlan ausgewählt, das dazu gehörige Subnetz,  und der VM eine st
 
 ZU testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. Die IP bestätigt die verschiedenen Netze 
 
-![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_7.png)
+![](https://github.com/avii3x/cnt/blob/c9d8c535a7b24ba0e4aa3945828f61cd5f748223/Kompetenz%20D/DE2_7.png)
 
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
