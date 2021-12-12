@@ -62,7 +62,9 @@ Dazu wird mittels Metadaten oder Cloud init
 
 Mittels Metadaten oder Cloud init können VPN eingebunden werden, wir haben uns für die Cloud Init Methode entschieden. 
 
-Dabei werden die VPN Information für WireGuard im Cloud-init Script mitgegeben
+Dabei werden die VPN Information für WireGuard im Cloud-init Script mitgegeben.
+
+Der Begriff bezieht sich auf Informationen, welche die eigentlichen Daten ergänzen. Oftmals liefern Metadaten nähere Details über den Kontext des Inhalts oder geben Anweisungen zum Umgang mit Daten. Auf diese Weise spielen Metadaten sowohl in der EDV als auch in der traditionellen Datenverarbeitung (wie etwas Bibliothekskatalogen oder dem Postwesen) eine große Rolle.
 
 
 ren Konfiguration die Metadaten bereits integriert sind. Dabei werden die VPN-Informationen für WireGuard im Cloud-init Script mitgegeben.
