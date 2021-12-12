@@ -82,22 +82,6 @@ In unsrem Fall werden die VPN Informationen für das Wireguard im Cloud-Init Scr
 Jedoch ist auf dem lernMAAS eine Konfiguration schon installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
 Man muss jedoch aufpassen die Nummer 01 ist schon für den Gateway reserviert.
 
-Startseite
-
-![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/My%20Applikation%20Seite.png)
-
-
-Ordner Seite
-
-![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testseite.png)
-
-Katalog Seite
-
-![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Katalog%20Testseite.png)
-
-Ordner Testdatei
-
-![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testdatei.png)
 
 Cloud Metadata
 Jede Cloud gibt Metadaten zur Verfügung das sind z.B Cloud Region, Computer Name, Betriebssystem und noch vieles mehr. Diese Daten können benutzt werden um z.B das VPN einzurichten.)
@@ -171,7 +155,9 @@ NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert
 
 Folgende Befehlewerden für die Einrichtung der Port Erweiterung angepasst, und auf MAAS über den Wireguard, mit Bitvise eingegeben. 
 
-![](https://github.com/avii3x/cnt/blob/ea213a79ba7d56633f53baa5ce1a7925de5f66a2/Kompetenz%20E/E1.PNG)
+Portmapping
+
+![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
 
 Für VM order:
 
@@ -197,6 +183,24 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 
 
 `http://<VPN IP Adresse Rack Server>:8080  `
+
+Startseite
+
+![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/My%20Applikation%20Seite.png)
+
+
+Ordner Seite
+
+![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testseite.png)
+
+Katalog Seite
+
+![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Katalog%20Testseite.png)
+
+Ordner Testdatei
+
+![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testdatei.png)
+
 
 # Kompetenzbereich F
 
