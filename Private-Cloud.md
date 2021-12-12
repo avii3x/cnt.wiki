@@ -47,11 +47,11 @@ Dies Zuweisung geschieht über die Netzwerkkarte
 
 ![](https://github.com/avii3x/cnt/blob/a3df5227da59808986bd77235f109ed513df99ee/Kompetenz%20D/DE1_2.PNG)
 
-Dabei wird das Vlan ausgewählt, den dazu gehörige Subnetz und der VM eine statische IP vergeben. DHCP wäre möglich, doch dazu müsste man zuvor in m Subnetz dies in der IP Range definieren. 
+Dabei wird das Vlan ausgewählt, das dazu gehörige Subnetz,  und der VM eine statische IP vergeben. Für DHCP müsste man die IP Range der Subnetzes definieren. 
 
 ![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_3.PNG)
 
-ZU testzwecken, wurden hier drei VM`s an drei zuvor erstellte VLAN`s zugewiesen. Die IP verrät bestätigt dass sie in verschiedenen Netze befinden. 
+ZU testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. Die IP bestätigt die verschiedenen Netze 
 
 ![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_7.png)
 
