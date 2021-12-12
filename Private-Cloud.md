@@ -56,7 +56,36 @@ Multicloud Funktionen
 
 ![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Multicloud_Funktionen.PNG)
 
-Die Multicloud kommt auch oft zum Einsatz wenn man mehrere Dienste von verschiedenen CLoudanbietern braucht. 
+Die Multicloud kommt auch oft zum Einsatz wenn man mehrere Dienste von verschiedenen Cloudanbietern braucht. 
+
+
+Damit wir eine Multicloud einrichten konnten mussten wird das Cloud init File bei jeder VM anpassen. Genauer gesagt musste man die IP Adresse und de Private Key anpassen damit das ganze funktionieren kann. 
+Die IP Adressen wurden wie folgt vergeben: MAAS VM 10.3.38.20, Azure VM 10.3.38.21, AWS 10.3.38.22
+
+Das Ziel war es das die verschiedenen VMs der verschiedenen Clouds sich gegenseitig erreichen bzw. anpingen können. Dies testeten wir aus indem wir uns mit den verschiedenen IP Adressen der VMs beim Bitvise anmeldeten. Anschliessend wurde das Terminal gestartet und dort dann ein ping auf eine andere Cloud VM getätigt.
+
+
+Bitvise AWS
+
+[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_AWS.png)
+
+
+Bitvise MAAS
+
+[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_MAAS.png)
+
+
+Ping MAAS --> Azure
+
+[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_MAAS_Azure.png)
+
+Ping Azure --> MAAS
+
+[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_Azure_MAAS.png)
+
+Ping AWS --> MAAS
+
+[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_AWS_MAAS.png)
 
 # Kompetenzbereich E
 
