@@ -183,11 +183,7 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 
 ![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
 
-
-
-
-
-
+Der Reverse Proxy ist ein Proxy, der Ressourcen für einen Client von einem oder mehreren Servern holt. Die Adressumsetzung wird in der entgegengesetzten Richtung vorgenommen, wodurch die wahre Adresse des Zielsystems dem Client verborgen bleibt. Während ein typischer Proxy dafür verwendet werden kann, mehreren Clients eines internen (privaten – in sich geschlossenen) Netzes den Zugriff auf ein externes Netz zu gewähren, funktioniert ein Reverse Proxy genau andersherum.
 
 Der Zugang mittels Port Angabe
 
