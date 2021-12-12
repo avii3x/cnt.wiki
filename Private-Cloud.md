@@ -19,10 +19,8 @@ In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware,
 
 **DE2: Ich kann weitergehende Konzepte von Maas.io einsetzen, wie Region Controller, VLANs, Monitoring etc.**
 
-In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
+In unserem Fall haben wir drei verschiedne VLAN, Subnetz erstellt, und ihre zu testzwecken an drei verschiedene VMs zugeordnet. 
 
-
-In unserem Fall haben wir zwei verschiedne VLAN erstellt.  Um sie testhalber nutzen zu können, wurden mehrere VM`s erstellt, und jeweils an die zwei zuvor erstellte VLAN zugewiesen. 
 
 Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, wir haben es mit dem UI erstellt
 
