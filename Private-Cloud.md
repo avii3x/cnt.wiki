@@ -66,14 +66,20 @@ In unsrem Fall werden die VPN Informationen für das Wireguard im Cloud-Init Scr
 Jedoch ist auf dem lernMAAS eine Konfiguration schon installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
 Man muss jedoch aufpassen die Nummer 01 ist schon für den Gateway reserviert.
 
+Startseite
+
 ![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/My%20Applikation%20Seite.png)
 
 
+Ordner Seite
+
 ![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testseite.png)
 
+Katalog Seite
 
 ![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Katalog%20Testseite.png)
 
+Ordner Testdatei
 
 ![](https://github.com/avii3x/cnt/blob/59a3df1281b70efade163c9d8de1d3486fc97746/Kompetenz%20D/Ordner%20Testdatei.png)
 
