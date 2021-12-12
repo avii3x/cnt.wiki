@@ -67,25 +67,25 @@ Das Ziel war es das die verschiedenen VMs der verschiedenen Clouds sich gegensei
 
 Bitvise AWS
 
-[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_AWS.png)
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_AWS.png)
 
 
 Bitvise MAAS
 
-[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_MAAS.png)
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Bitvise_MAAS.png)
 
 
 Ping MAAS --> Azure
 
-[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_MAAS_Azure.png)
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_MAAS_Azure.png)
 
 Ping Azure --> MAAS
 
-[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_Azure_MAAS.png)
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_Azure_MAAS.png)
 
 Ping AWS --> MAAS
 
-[](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_AWS_MAAS.png)
+![](https://github.com/avii3x/cnt/blob/62600353837c0523cf8f718e743fa9c69d877fd8/Kompetenz%20D/Ping_AWS_MAAS.png)
 
 # Kompetenzbereich E
 
