@@ -40,6 +40,21 @@ Im letzten Schritt werden die VM erstellt, und den zuvor erstellten Vlans zugewi
 
 **DE3: Ich kann VPN mittels Metadata konfigurieren**
 
+Autor
+Titel
+Verlag
+Erscheinungsjahr
+Anzahl der Seiten
+
+Was sind Metadaten?
+
+Als Metadaten bzw. Metainformationen werden strukturierte Daten bezeichnet, die Informationen über andere Informationsressourcen enthalten. Metadaten beschreiben also die eigentlichen Daten auf eine Art und Weise. Metainformationen werden erforderlich, wenn es größere Datenmengen zu verwalten gibt. Ein ausgesprochenes Merkmal von Metadaten ist daher oft, dass sie maschinell lesbar und auswertbar sind.
+
+Bespiel Metadaten bei einem Buch:
+
+
+Wir haben uns für die Varinate mit dem Cloud init entschieden da durch die Verwendung von lernMAAS bzw. deren Konfiguration die Metadaten bereits integriert sind.
+
 
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
