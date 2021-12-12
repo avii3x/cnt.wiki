@@ -184,7 +184,15 @@ Um zu zu überprüfen, ob die Port Erweiterung erfolgreich war, wird folgender B
 ![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
 
 
-`http://<VPN IP Adresse Rack Server>:8080  `
+
+
+
+
+
+Der Zugang mittels Port Angabe
+
+`http://<VPN IP Adresse Rack Server>:8080 
+
 
 Startseite
 
