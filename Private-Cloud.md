@@ -152,12 +152,14 @@ NAT Port Weiterleitung aktivieren (ist beim rackserver standardmässig aktiviert
 
 `sudo sysctl net.ipv4.ip_forward=1`
 
-
-Folgende Befehlewerden für die Einrichtung der Port Erweiterung angepasst, und auf MAAS über den Wireguard, mit Bitvise eingegeben. 
-
 Portmapping
 
 ![](https://github.com/avii3x/cnt/blob/a0be2b98b8c1d6dfface15f4495294358b856c1f/Kompetenz%20E/Portmapping1.png)
+
+
+Folgende Befehle werden für die Einrichtung der Port Erweiterung angepasst, und auf MAAS über den Wireguard, mit Bitvise eingegeben. 
+
+
 
 Für VM order:
 
