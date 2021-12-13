@@ -22,22 +22,22 @@ In unserem Fall verwenden wir die von der TBZ zur Verfügung gestellte Hardware,
 In unserem Fall haben wir drei verschiedne VLAN, Subnetz erstellt, und ihre zu testzwecken an drei verschiedene VMs zugeordnet. 
 
 
-Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, wir haben es mit dem UI erstellt
+Die Vlan können im User Interface, oder per Command Line Interface per befehle erstellt werden, wir haben es mit dem UI erstellt.
 
-Vlan werden über den Subnet task erstellt, indem man einen beliebigen Namen und eine VID vergibt
+Vlan werden über den Subnet task erstellt, indem man einen beliebigen Namen und eine VID vergibt.
 
 ![](https://github.com/avii3x/cnt/blob/608b51b085a8e8be6ede744fc975476bda904749/Kompetenz%20D/DE2_2.PNG)
 
 
 Im zweiten Schritt wird ein Subnetz erstellt, worin die IP und Maskierung eingegeben wird, und mit dem zuvor erstellten Vlan verbunden. 
 
-Die Vlan werden anhand Änderung der zwei-letzten IP-Oktete voneinander getrennt  
+Die Vlan werden anhand Änderung der zwei-letzten IP-Oktete voneinander getrennt.
 
 ![](https://github.com/avii3x/cnt/blob/357ec05b4c9d401bc724f3313ca53e41d3549d23/Kompetenz%20D/DE2_3.PNG)
 
 Im letzten Schritt werden die VM kommissioniert, und den zuvor erstellten Vlans zugewiesen und anschliessend deployed. 
 
-Nachträglich können die VM nicht an verschiedene Vlan verschoben werden
+Nachträglich können die VM nicht an verschiedene Vlan verschoben werden.
 
 ![](https://github.com/avii3x/cnt/blob/927c50f7dc689575a3a1ba998bb62982f3fc22fa/Kompetenz%20D/DE1_1.PNG)
 
@@ -49,7 +49,7 @@ Dabei wird das Vlan ausgewählt, das dazu gehörige Subnetz,  und der VM eine st
 
 ![](https://github.com/avii3x/cnt/blob/bdbd98eb86871eea0a14b389032ea86ec883f8c6/Kompetenz%20D/DE1_3.PNG)
 
-ZU testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. Die IP bestätigt die verschiedenen Netze 
+Zu Testzwecken, wurden hier drei VMs an drei zuvor erstellte VLANs zugewiesen. Die IP bestätigt die verschiedenen Netze 
 
 ![](https://github.com/avii3x/cnt/blob/c9d8c535a7b24ba0e4aa3945828f61cd5f748223/Kompetenz%20D/DE2_7.png)
 
