@@ -202,7 +202,7 @@ Ordner Testdatei
 
 **Backup mit Borg auf MAAS**
 
-Datensicherung wurde mittel Borgbackup auf dem MAAS verwirklicht. 
+Datensicherung wurde mittels Borgbackup auf dem MAAS verwirklicht. 
 
 Borg kann mittels apt install borgbackup installiert werden. 
 
