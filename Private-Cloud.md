@@ -62,18 +62,18 @@ Mittels Metadaten oder Cloud init können VPN eingebunden werden, wir haben uns 
 
 Dabei werden die VPN Information für WireGuard im Cloud-init Script mitgegeben.
 
+Im Cloud-Init Script wird der privat/public key und die ziel und erlaubten IP-Adressen angegeben. Danach muss man auf seiner Maschine das WireGuard Config file anpassen, mit dem private key und der ziel IP-Adresse.
+
+![](https://github.com/avii3x/cnt/blob/main/Kompetenz%20D/wireguard_cloud-init.PNG)    
+
+![](https://github.com/avii3x/cnt/blob/main/Kompetenz%20D/wireguard_config.PNG)
+
+Metadaten-MAAS
+
 Der Begriff Metadaten bezieht sich auf Informationen, welche die eigentlichen Daten ergänzen. Oftmals liefern Metadaten nähere Details über den Kontext des Inhalts oder geben Anweisungen zum Umgang mit Daten. Auf diese Weise spielen Metadaten sowohl in der EDV als auch in der traditionellen Datenverarbeitung (wie etwas Bibliothekskatalogen oder dem Postwesen) eine große Rolle.
 
-
-
-Cloud-Init
-
-Auf dem lernMAAS ist bereits eine Konfiguration installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
+Auf dem MAAS ist bereits eine Konfiguration installiert die es ermöglicht durch ein (- und eine Zahl) bei der Benennung einer VM die VPN IP für diese VM zu vergeben. Doch zuerst muss die VM zu einem AZ hinzugefügt werden, das ermöglicht der VM die WireGuard Konfiguration zu übernehmen. 
 Man muss jedoch aufpassen die Nummer 01 ist schon für den Gateway reserviert.
-
-
-Jede Cloud gibt Metadaten zur Verfügung das sind z.B Cloud Region, Computer Name, Betriebssystem und noch vieles mehr. Diese Daten können benutzt werden um z.B das VPN einzurichten.)
-
 
 **DE4: Ich kann eine abgesicherte Multicloud Umgebung aufsetzen**
 
