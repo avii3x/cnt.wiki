@@ -29,7 +29,7 @@ Vlan werden über den Subnet task erstellt, indem man einen beliebigen Namen und
 ![](https://github.com/avii3x/cnt/blob/608b51b085a8e8be6ede744fc975476bda904749/Kompetenz%20D/DE2_2.PNG)
 
 
-Im zweiten Schritt wird ein Subnetz erstellt, worin die IP samt Maskierung eingegeben wird, und mit dem zuvor erstellten Vlan verbunden. 
+Im zweiten Schritt wird ein Subnetz erstellt, worin die IP und Maskierung eingegeben wird, und mit dem zuvor erstellten Vlan verbunden. 
 
 Die Vlan werden anhand Änderung der zwei-letzten IP-Oktete voneinander getrennt  
 
