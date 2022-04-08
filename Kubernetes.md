@@ -1,1 +1,6 @@
-# HF1: Ich kenne die Technologien hinter Container
+# Kompetenz H
+# Kompetenz I
+# Kompetenz J
+# Kompetenz K
+# Kompetenz L
+
