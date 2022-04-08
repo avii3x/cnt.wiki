@@ -46,7 +46,7 @@ Arten von Namespaces
 **KE1: Ich kann die Merkmale von Kubernetes erklären**
 
 
-*KE2: Ich kann einen Kubernetes Cluster installieren**
+**KE2: Ich kann einen Kubernetes Cluster installieren**
 
 
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
