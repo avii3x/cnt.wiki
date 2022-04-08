@@ -2,7 +2,7 @@
 
 **HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
 
-Namspaces ist die Technologie hinter den Containern.  Deren Aufgabe ist es die Ressourcen des Kernsystems (Linux Kernels) voneinander zu isolieren. 
+Namspaces ist die Technologie hinter den Containern.  Deren Aufgabe ist es die Ressourcen des Kernsystems (Linux Kernels) voneinander zu isolieren. Sie Unterteilen den gesamten K8s Cluster in logische Partitionen bzw. Bereiche. Vergleichbar mit Subdomains.
 
  
 
