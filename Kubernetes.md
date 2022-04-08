@@ -28,15 +28,32 @@ Arten von Namespaces
 **IE1: Ich kann Container Laufzeitumgebungen für verschiedene Anwendungsfälle aufsetzen**
 
 
+**IE2: Ich kann Container Images erstellen**
+
+
+**IE3: Ich kann unterschiedliche Container Registries verwenden**
+
+
 # Kompetenzbereich J
+
+**JE1: Ich kann Microservices erstellen**
 
 
 
 
 # Kompetenzbereich K
 
+**KE1: Ich kann die Merkmale von Kubernetes erklären**
+
+
+*KE2: Ich kann einen Kubernetes Cluster installieren**
+
+
+**KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
 
 
 # Kompetenzbereich L
+
+**LE1: Ich kann Continuous Integration / Delivery einsetzen**
 
