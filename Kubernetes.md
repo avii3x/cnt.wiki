@@ -10,15 +10,15 @@ Arten von Namespaces
 
  
 
-IPC- Interprozess Kommunikation 
+*IPC- Interprozess Kommunikation 
 
-NET- Netzwerkressourcen 
+*NET- Netzwerkressourcen 
 
-PID- Prozess IDs 
+*PID- Prozess IDs 
 
-USER- Benutzer/Gruppen IDs 
+*USER- Benutzer/Gruppen IDs 
 
-UTS- Systemidentifikation, Über diesen Namespace kann jeder Container einen eigenen Host und Domänenamen erhalten. * 
+*UTS- Systemidentifikation, Über diesen Namespace kann jeder Container einen eigenen Host und Domänenamen erhalten. * 
 
 
 # Kompetenzbereich I
