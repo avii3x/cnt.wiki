@@ -45,6 +45,8 @@ Arten von Namespaces
 
 **KE1: Ich kann die Merkmale von Kubernetes erklären**
 
+Mit Kubernetes erhalten Sie eine Plattform, auf der Sie Container in Clustern auf physischen oder virtuellen Maschinen planen und ausführen können. 
+
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
 
