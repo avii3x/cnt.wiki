@@ -18,12 +18,14 @@ Arten von Namespaces
 
 *USER- Benutzer/Gruppen IDs 
 
-*UTS- Systemidentifikation, Über diesen Namespace kann jeder Container einen eigenen Host und Domänenamen erhalten. * 
+*UTS- Systemidentifikation, Über diesen Namespace kann jeder Container einen eigenen Host und Domänenamen erhalten.
+
+
 
 
 # Kompetenzbereich I
 
-
+**IE1: Ich kann Container Laufzeitumgebungen für verschiedene Anwendungsfälle aufsetzen**
 
 
 # Kompetenzbereich J
