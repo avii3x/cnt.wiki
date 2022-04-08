@@ -1,6 +1,6 @@
-# Kompetenz H
-# Kompetenz I
-# Kompetenz J
-# Kompetenz K
-# Kompetenz L
+# Kompetenzbereich H
+# Kompetenzbereich I
+# Kompetenzbereich J
+# Kompetenzbereich K
+# Kompetenzbereich L
 
