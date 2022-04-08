@@ -1,6 +1,6 @@
 # Kompetenzbereich H
 
-** HE1: Ich kann die Technologien hinter Container mit Beispielen erklären*
+** HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
 
 Namspaces ist die Technologie hinter den Containern.  Deren Aufgabe ist es die Ressourcen des Kernsystems (Linux Kernels) voneinander zu isolieren. 
 
