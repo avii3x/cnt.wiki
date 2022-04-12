@@ -75,15 +75,15 @@ Das Ziel der kontinuierlichen Integration ist die Steigerung der Softwarequalit�
 
 Grundsätze
 
-*Gemeinsame Codebasis
-*Automatisierte Übersetzung
-*Kontinuierliche Test-Entwicklung
-*Häufige Integration
-*Integration in den Hauptbranch
-*Kurze Testzyklen
-*Gespiegelte Produktionsumgebung
-*Einfacher Zugriff
-*Automatisiertes Reporting
+* Gemeinsame Codebasis
+* Automatisierte Übersetzung
+* Kontinuierliche Test-Entwicklung
+* Häufige Integration
+* Integration in den Hauptbranch
+* Kurze Testzyklen
+* Gespiegelte Produktionsumgebung
+* Einfacher Zugriff
+* Automatisiertes Reporting
 
 Continuous Delivery bezeichnet eine Sammlung von Techniken, Prozessen und Werkzeugen, die den Softwareauslieferungsprozess verbessern.
 
