@@ -68,3 +68,22 @@ Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hard
 
 **LE1: Ich kann Continuous Integration / Delivery einsetzen**
 
+
+Kontinuierliche Integration bedeutet das Zusammenfügen von Komponenten zu einer Anwendung.
+Das Ziel der kontinuierlichen Integration ist die Steigerung der Softwarequalität.
+
+
+Grundsätze
+
+*Gemeinsame Codebasis
+*Automatisierte Übersetzung
+*Kontinuierliche Test-Entwicklung
+*Häufige Integration
+*Integration in den Hauptbranch
+*Kurze Testzyklen
+*Gespiegelte Produktionsumgebung
+*Einfacher Zugriff
+*Automatisiertes Reporting
+
+Continuous Delivery bezeichnet eine Sammlung von Techniken, Prozessen und Werkzeugen, die den Softwareauslieferungsprozess verbessern.
+
