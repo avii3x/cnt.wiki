@@ -15,7 +15,7 @@ Zuerst wird dazu eine VM mit folgender cloud-init Konfiguration erstellt
 
 ![](https://github.com/avii3x/cnt/blob/cd70f010527c8dba842ac6980a1ddf5d78d2ae57/Kompetenz%20H/mitCloudInit.PNG)
 
-Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont: 
+Danach wird die Web-Appikation aus der Quelle GIt-Repository mit folgenden Befehlen geklont: 
 
 `git clone https://gitlab.com/ser-cal/Container-CAL-webapp_v1.git`
 
@@ -23,6 +23,8 @@ Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont:
 
 
 ![](https://github.com/avii3x/cnt/blob/147603c63acca0d1e8c0fb348b45aaf53a2986f3/Kompetenz%20H/mitWebbAppClone.PNG)
+
+Danach laden wir das Docker-Image herunter, und packetieren unsere 
 
 
 
