@@ -13,7 +13,7 @@ VM mit paketierter Web-Applikation:
 
 Zuerst wird dazu eine VM mit folgender cloud-init Konfiguration erstellt
 
-![](Kompetenz H/mitCloudInit.PNG)
+![](https://github.com/avii3x/cnt/blob/cd70f010527c8dba842ac6980a1ddf5d78d2ae57/Kompetenz%20H/mitCloudInit.PNG)
 
 Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont: 
 
