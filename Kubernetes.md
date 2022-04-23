@@ -9,29 +9,16 @@ VM ohne paketierte Web-Applikation:
 
 
 
-
-
-
 VM mit paketierter Web-Applikation:
 
 Zuerst wird dazu eine VM mit folgender cloud-init Konfiguration erstellt
 
-`#cloud-config
-users:
-  - name: ubuntu
-    sudo: ALL=(ALL) NOPASSWD:ALL
-    groups: users, admin
-    home: /home/ubuntu
-    shell: /bin/bash
-    lock_passwd: false
-    plain_text_passwd: 'password'        `
-# login ssh and console with password
-ssh_pwauth: true
-disable_root: false    `
+![](Kompetenz H/mitCloudInit.PNG)
 
 Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont: 
 
 `git clone https://gitlab.com/ser-cal/Container-CAL-webapp_v1.git`
+
 `cd Container-CAL-webapp_v1/App`
 
 
@@ -40,7 +27,7 @@ Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont:
 
 
 
-ZUerst wurde eine VM mittels der Cloud Init erstellt
+Zuerst wurde eine VM mittels der Cloud Init erstellt
 
 
 # Kompetenzbereich I
