@@ -2,23 +2,20 @@
 
 **HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
 
-Namspaces ist die Technologie hinter den Containern.  Deren Aufgabe ist es die Ressourcen des Kernsystems (Linux Kernels) voneinander zu isolieren. Sie Unterteilen den gesamten K8s Cluster in logische Partitionen bzw. Bereiche. Vergleichbar mit Subdomains.
+Um ein Beispiel zu demonstrieren, wurden zwei VM erstellt, die beide über eine Webapplikation verfügen. 
+Damit wir die Unterschiede demonstrieren können, wurde auf einer VM die Webapplikation in einem Container paketiert, und beim anderen VM nicht. 
 
- 
+VM ohne paketierte Web-Applikation:
 
-Arten von Namespaces 
 
- 
 
-* IPC- Interprozess Kommunikation 
 
-* NET- Netzwerkressourcen 
 
-* PID- Prozess IDs 
 
-* USER- Benutzer/Gruppen IDs 
+VM mit paketierter Web-Applikation:
 
-* UTS- Systemidentifikation, Über diesen Namespace kann jeder Container einen eigenen Host und Domänenamen erhalten.
+
+
 
 
 
