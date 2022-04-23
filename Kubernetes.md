@@ -16,18 +16,18 @@ VM mit paketierter Web-Applikation:
 
 Zuerst wird dazu eine VM mit folgender cloud-init Konfiguration erstellt
 
-`#cloud-config`
-`users:`
-  `- name: ubuntu`
-    `sudo: ALL=(ALL) NOPASSWD:ALL`
-    `groups: users, admin`
-    `home: /home/ubuntu`
-    `shell: /bin/bash`
-    `lock_passwd: false`
-    `plain_text_passwd: 'password'        `
-`# login ssh and console with password`
-`ssh_pwauth: true`
-`disable_root: false    `
+`#cloud-config
+users:
+  - name: ubuntu
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    groups: users, admin
+    home: /home/ubuntu
+    shell: /bin/bash
+    lock_passwd: false
+    plain_text_passwd: 'password'        `
+# login ssh and console with password
+ssh_pwauth: true
+disable_root: false    `
 
 Danach wird die Web-Appikation aus der Quelle GIt-Repository geklont: 
 
