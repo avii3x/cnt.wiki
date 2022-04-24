@@ -96,7 +96,9 @@ Ein blick in die Prozess Hierarchie mittels dem Befehl `pstree -p -T` zeigt die 
 Fazit: Jeder Container verfügt, vereinfacht, über:
 
 ein eigenes Dateisystem (darum mussten wir zuerst SW installieren)
+
 einen eigenen Netzwerk-Adapter
+
 eine eigene Prozesshierarchie.
 
 
