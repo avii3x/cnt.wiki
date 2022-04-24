@@ -37,12 +37,42 @@ Danach wird die Web-Appikation aus der Quelle GIt-Repository mit folgenden Befeh
 
 ![](https://github.com/avii3x/cnt/blob/147603c63acca0d1e8c0fb348b45aaf53a2986f3/Kompetenz%20H/mitWebbAppClone.PNG)
 
-Danach laden wir das Docker-Image herunter, und packetieren unsere 
+Danach laden wir das Docker-Image herunter, und paketieren unsere WebbApplikation
+ 
+![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/Apppacketieren.PNG)
+
+Und nun sehen wir die Grösse unserer paketierten Webb Applikation und können nun mit der nicht-paketierten Webbapplikation vergleichen: 
+
+WebbApp ohne docker contenierung:
+
+
+WebbApp mit docker contenierung:
+
+![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/mitgr%C3%B6sse.PNG)
+
+
+Fazit: (1zu1 kopiert) "Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), nur 195 MB."
 
 
 
+Um unseren WebbApp zu starten, geben wir folgenden Befehl ein: 
 
-Zuerst wurde eine VM mittels der Cloud Init erstellt
+`docker container run -d --name app1 -p 8080:8080 marcellocalisto/webapp_one:1.0
+curl localhost:8080`
+
+Und überprüfen, mittels `docker container ps` ob der Container gestartet ist:
+
+![](https://github.com/avii3x/cnt/blob/f5769789a9640f16cca0bd2e631c1ee7b25c281c/Kompetenz%20H/%C3%BCberpr%C3%BCfen.PNG)
+
+alternativ können wir auch die Prozess-Hierarchie anschauen, dazu geben wir den Befehl `pstree -n -p -T -A` ein:
+
+![](https://github.com/avii3x/cnt/blob/b1897d78459ce18fa18e3b8686420e48dfab693f/Kompetenz%20H/prozesshirarchie.PNG)
+
+Wir können auch eine weitere Instanz starten lassen, dabei verändert sich die App selbst nicht, sondern delegieren dem COntainer RUntime (Docker) die Portmapping, mittels folgendem Befehl: `docker container run -d --name app2 -p 8081:8080 marcellocalisto/webapp_one:1.0
+curl localhost:8081`, und kontrollieren mittels Iptables über dne Befehl `sudo iptables -t nat -L -n`, und erhalten folgende Liste:
+
+![](https://github.com/avii3x/cnt/blob/e60133101f95fdd0ae184e0e4611cabf5deabce9/Kompetenz%20H/Iptable.PNG)
+
 
 
 # Kompetenzbereich I
