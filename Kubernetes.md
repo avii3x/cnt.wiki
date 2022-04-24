@@ -2,8 +2,16 @@
 
 **HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
 
+Bevor wir uns den Container zuwenden, schauen wir uns zunächst die zugrunde liegende Technologie und Standards für die Container an: 
+
+Die Open Container Initiative ist eine offene Governance-Struktur die 2015 geschaffen wurde, um offene Industriestandards für das Container Image Format und Laufzeitumgebungen (Runtime) zu schaffen.
+
+Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird. Und wie ein "Container (OCI) Image" heruntergeladen, entpackt und aus Container ausgeführt wird.
+
+In unserem fall, haben wir das Image aus asu einer von der Lehrperson empfohlene Quelle 
 
 Was sind Container`?
+
 
 
 Wie funktioniert Container?
@@ -11,6 +19,8 @@ Wie funktioniert Container?
 
 
 Wofür Container?
+
+
 
 
 
