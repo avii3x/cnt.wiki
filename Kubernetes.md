@@ -8,7 +8,7 @@ Die Open Container Initiative ist eine offene Governance-Struktur die 2015 gesch
 
 Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird. Und wie ein "Container (OCI) Image" heruntergeladen, entpackt und aus Container ausgeführt wird.
 
-In unserem fall, haben wir das Image aus asu einer von der Lehrperson empfohlene Quelle 
+In unserem fall, haben wir das Image aus aus dem Gitrepository von Marcelino geclont
 
 
 Was sind Container`?
