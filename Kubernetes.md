@@ -7,6 +7,19 @@ Damit wir die Unterschiede demonstrieren können, wurde auf einer VM die Webappl
 
 VM ohne paketierte Web-Applikation:
 
+Der Nachteile nicht paketierter web-Applikation sind die grossen Datenmengen. Sogennante monolithische  applikation. 
+Um dies zu testen haben wir eine VM erstellt. und dort Node.js installiert.
+
+CLone Git Repository
+
+![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/FV_Git%20Clone.JPG)
+
+Und dann mit dem Befehlt `sudo apt-get install -y nodejs npm ` Nohe.js installiert
+
+![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/FV_Install%20NodeJS%20finish.JPG)
+
+
+
 
 
 VM mit paketierter Web-Applikation:
