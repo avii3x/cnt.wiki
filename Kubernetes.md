@@ -10,6 +10,7 @@ Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt u
 
 In unserem fall, haben wir das Image aus asu einer von der Lehrperson empfohlene Quelle 
 
+
 Was sind Container`?
 
 
@@ -20,7 +21,7 @@ Wie funktioniert Container?
 
 Wofür Container?
 
-
+zum abklären: Wie zeige ich die grösse von node.js auf, die nicht packetiert wurde
 
 
 
