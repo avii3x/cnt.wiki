@@ -68,11 +68,36 @@ alternativ können wir auch die Prozess-Hierarchie anschauen, dazu geben wir den
 
 ![](https://github.com/avii3x/cnt/blob/b1897d78459ce18fa18e3b8686420e48dfab693f/Kompetenz%20H/prozesshirarchie.PNG)
 
-Wir können auch eine weitere Instanz starten lassen, dabei verändert sich die App selbst nicht, sondern delegieren dem COntainer RUntime (Docker) die Portmapping, mittels folgendem Befehl: `docker container run -d --name app2 -p 8081:8080 marcellocalisto/webapp_one:1.0
-curl localhost:8081`, und kontrollieren mittels Iptables über dne Befehl `sudo iptables -t nat -L -n`, und erhalten folgende Liste:
+Wir können auch eine weitere Instanz starten lassen, dabei verändert sich die App selbst nicht, sondern delegieren dem Container Runtime (Docker) das Portmapping, mittels folgendem Befehl: `docker container run -d --name app2 -p 8081:8080 marcellocalisto/webapp_one:1.0
+curl localhost:8081`, und kontrollieren mittels Iptables über den Befehl `sudo iptables -t nat -L -n`, und erhalten folgende Liste, worauf wir die zwei gestarteten Instanzen mit eigener Port sehen:
 
 ![](https://github.com/avii3x/cnt/blob/e60133101f95fdd0ae184e0e4611cabf5deabce9/Kompetenz%20H/Iptable.PNG)
 
+
+Frage: (Warum kann ich die App aber mehrmals starten? Nur am Portmapping kann es nicht liegen, siehe Linux Namespaces.)
+
+Wir wechseln in den ersten Container mittel dem Befehl `docker exec -it app1 bash` und schauen uns die Netzwerk-Adapter an.
+
+Jetzt sind wir im Container, dort fehlen aber einige Befehle, welche wir zuerst installieren müssen. Der Hintergrund ist, dass im Container nur die Dateien seines Images sichtbar sind:
+`apt update`
+`apt install -y iproute2 psmisc`
+
+Nachdem wir nun in den Container befinden, welchen wir updatet haben, können wir mittel dem Befehle `ip addr` uns die Netzwerkadapter anschauen: 
+
+Wenn wir nun die Ip unseers Dockers. hier 172.17.0.2 mit der IP der VM 10.0.43.49 vergleichen, sehen wir, dass sie unterschiedlich ist
+
+![](https://github.com/avii3x/cnt/blob/1afb7f1827f4fe63e10d4b7de60ca4714dc6cd86/Kompetenz%20H/Netzwerkadapter.PNG)
+
+
+Ein blick in die Prozess Hierarchie mittels dem Befehl `pstree -p -T` zeigt die abgespeckte Hierarchie im Container
+
+![](https://github.com/avii3x/cnt/blob/a07d9a958a2f0df6bc5bd47d5bfa91a4edbe3ae3/Kompetenz%20H/prozesshierarchiecontainer.PNG)
+
+Fazit: Jeder Container verfügt, vereinfacht, über:
+
+ein eigenes Dateisystem (darum mussten wir zuerst SW installieren)
+einen eigenen Netzwerk-Adapter
+eine eigene Prozesshierarchie.
 
 
 # Kompetenzbereich I
