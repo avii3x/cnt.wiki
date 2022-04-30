@@ -5,6 +5,7 @@
 Bevor wir uns den Container zuwenden, schauen wir uns zunächst die zugrunde liegende Technologie und Standards für die Container an: 
 
 Die Open Container Initiative ist eine offene Governance-Struktur die 2015 geschaffen wurde, um offene Industriestandards für das Container Image Format und Laufzeitumgebungen (Runtime) zu schaffen.
+Mit Containern kann der Anwendungscode von der zugrunde liegenden Infrastruktur abgekoppelt werden. Das erleichtert auch das Management unterschiedlicher Versionen einer Software. Außerdem lassen sich Anwendungen so schneller und leichter auf andere Deployment-Umgebungen migrieren.
 
 Die Runtime Specification beschreibt, wie ein "Container (OCI) Image" erstellt und auf die Festplatte entpackt wird. Und wie ein "Container (OCI) Image" heruntergeladen, entpackt und aus Container ausgeführt wird.
 
