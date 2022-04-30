@@ -41,29 +41,9 @@ Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle:
 
 
 
-
-
-
-In unserem fall, haben wir das Image aus aus dem Gitrepository von Marcelino geclont
-
-
-Was sind Container`?
-
-
-
-Wie funktioniert Container?
-
-
-
 Wofür Container?
 
 zum abklären: Wie zeige ich die grösse von node.js auf, die nicht packetiert wurde
-
-
-
-
-
-
 
 
 # Kompetenzbereich H.2
