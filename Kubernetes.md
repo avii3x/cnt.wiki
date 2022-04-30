@@ -11,11 +11,11 @@ Mit Containern kann der Anwendungscode von der zugrunde liegenden Infrastruktur 
 
 Es gibt 7 Namespaces, in unserem Fall schauen wir uns die 5 wichtigsten an
 
-IPC -Interprozess-Kommunikation
-NET - Netzwerkressourcen
-PID -Prozess-IDs
-USER - Benutzer/Gruppen-Ids
-(UTS - Systemidentifikation): Über diesen Namespace kann jeder Container einen eigenen Host- und Domänennamen erhalten.
+* IPC -Interprozess-Kommunikation
+* NET - Netzwerkressourcen
+* PID -Prozess-IDs
+* USER - Benutzer/Gruppen-Ids
+* (UTS - Systemidentifikation): Über diesen Namespace kann jeder Container einen eigenen Host- und Domänennamen erhalten.
 
 
 
