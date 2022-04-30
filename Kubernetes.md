@@ -22,6 +22,24 @@ Es gibt 7 Namespaces, in unserem Fall schauen wir uns die 5 wichtigsten an
 * USER - Benutzer/Gruppen-Ids
 * (UTS - Systemidentifikation): Über diesen Namespace kann jeder Container einen eigenen Host- und Domänennamen erhalten.
 
+* IPC Um die IPC aufzuzeigen, wechseln wir mittels dem Befehl `sudo unshare -n  -p --fork  --mount-proc sh` (Anschauen!) auf einen eigenen Netzwerk- und Prozess-ID
+
+Und testen dieses mit folgenden Befehlen: 
+
+pstree -p               # zeigt nur Prozess in meinem Namespace
+ping google.com         # kann nicht aufgelöst werden, weil Netzwerk fehlt
+ip addr                 # nur loopback Netzwerkadapter vorhanden
+
+Dabei erhalten wir die gewünschten Resultaten: 
+
+![](https://github.com/avii3x/cnt/blob/af50761ea3ae2ea318443f1d41d3e1144c0250a7/Kompetenz%20H/IPC.PNG)
+
+
+Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle: (ANSCHAUEN!)
+
+![](https://github.com/avii3x/cnt/blob/db388263487aa83d29e372591aa7ec5604f2b572/Kompetenz%20H/IPC2.PNG)
+
+
 
 
 
