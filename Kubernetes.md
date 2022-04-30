@@ -9,6 +9,14 @@ Die Laufzeitumgebung (Runtime) beschreibt, wie ein Container Image (OCI) erstell
 Mit Containern kann der Anwendungscode von der zugrunde liegenden Infrastruktur abgekoppelt werden. Das erleichtert auch das Management unterschiedlicher Versionen einer Software. Außerdem lassen sich Anwendungen so schneller und leichter auf andere Deployment-Umgebungen migrieren.
 
 
+Es gibt 7 Namespaces, in unserem Fall schauen wir uns die 5 wichtigsten an
+
+IPC -Interprozess-Kommunikation
+NET - Netzwerkressourcen
+PID -Prozess-IDs
+USER - Benutzer/Gruppen-Ids
+(UTS - Systemidentifikation): Über diesen Namespace kann jeder Container einen eigenen Host- und Domänennamen erhalten.
+
 
 
 
