@@ -16,7 +16,7 @@ Namespaces erreichen diese Isolation auf Kernel-Ebene. Ähnlich wie die Anwendun
 
 Es gibt 7 Namespaces, in unserem Fall schauen wir uns die 5 wichtigsten an
 
-* IPC -Interprozess-Kommunikation: Dieser Namespace steuert, ob Prozesse direkt miteinander kommunizieren können.
+* IPC -Interprozess-Kommunikation: Dieser Namespace steuert, ob Prozesse direkt miteinander kommunizieren können. (Beispiel, Screenshot?)
 * NET - Netzwerkressourcen
 * PID -Prozess-IDs
 * USER - Benutzer/Gruppen-Ids
