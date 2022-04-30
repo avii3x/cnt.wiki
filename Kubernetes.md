@@ -154,6 +154,8 @@ eine eigene Prozesshierarchie.
 
 **IE1: Ich kann Container Laufzeitumgebungen für verschiedene Anwendungsfälle aufsetzen**
 
+(Warum haben wir gleiche IDS bei zwei erstellten Images?) Screenshot Nr. 8
+
 
 **IE2: Ich kann Container Images erstellen**
 
