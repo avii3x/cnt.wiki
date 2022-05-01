@@ -174,6 +174,19 @@ Um das Image für weitere Anwendungen und in anderen Umgebungen nutzen zu könne
 
 ![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/6.PNG)
 
+weitere nützliche Befehle: 
+
+*  `docker image ls | grep -i fitimj`  Checken, ob Images mit dem Namen "Calisto" vorhanden sind
+*  `docker image inspect <ID>`  Image-Details inspizieren
+*  `docker container run -d --name cal-web -p 8080:8080 fitimj/webapp_one:1.0`  Docker Container starten
+
+*  `docker container ls -a | grep -i fitimj`  Checken, ob Container mit dem Namen "Calisto" läuft
+*  `docker container stop 055`  Container mit der ID 055* stoppen
+*  `docker container start 055`  Container mit der ID 055* starten
+*  `docker container stop cal-web01`  Container mit dem Containernamen "cal-web01 stoppen
+*  `docker container rm 055`  Container mit der ID 055* löschen
+
+(was ist dre UNterschied zwischen container run und container start?)
 
 
 Und mittels dem Befehl `docker image push fitimj/webapp_one:1.0` das Image auf Docker-Hub raufladen
