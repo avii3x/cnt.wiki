@@ -200,9 +200,13 @@ weitere nützliche Befehle:
 
 **IE3: Ich kann unterschiedliche Container Registries verwenden**
 
+
 (wie können wir marcelos repository  auf unserem gitlab repository clonen)
 
+
 (die zwei alternativen funktionieren nicht, wir haben ein repository manuel erstellt und marcelos repository geladen)
+
+
 ![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab.PNG)
 
 ![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab2.PNG)
