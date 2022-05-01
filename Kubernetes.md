@@ -206,6 +206,7 @@ weitere nützliche Befehle:
 
 (die zwei alternativen funktionieren nicht, wir haben ein repository manuel erstellt und marcelos repository geladen)
 
+![](https://github.com/avii3x/cnt/blob/dcdeb3a817827ec0b2d7a6fee79da98b498c53b1/Kompetenz%20I/Gitlabrepository.PNG)
 
 ![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab.PNG)
 
@@ -213,7 +214,7 @@ weitere nützliche Befehle:
 
 ![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab3.PNG)
 
-![](https://github.com/avii3x/cnt/blob/dcdeb3a817827ec0b2d7a6fee79da98b498c53b1/Kompetenz%20I/Gitlabrepository.PNG)
+
 
 # Kompetenzbereich J
 
