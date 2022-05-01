@@ -174,6 +174,15 @@ Um das Image für weitere Anwendungen und in anderen Umgebungen nutzen zu könne
 
 ![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/6.PNG)
 
+
+Und mittels dem Befehl `docker image push fitimj/webapp_one:1.0` das Image auf Docker-Hub raufladen
+![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/7.PNG)
+
+
+
+Wenn wir nun unser account auf DockerHub  ansehen, so finden wir unser zuvor raufgeladenes Image
+![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/imageaufdockerhub.PNG)
+
 weitere nützliche Befehle: 
 
 *  `docker image ls | grep -i fitimj`  Checken, ob Images mit dem Namen "Calisto" vorhanden sind
@@ -189,17 +198,18 @@ weitere nützliche Befehle:
 (was ist dre UNterschied zwischen container run und container start?)
 
 
-Und mittels dem Befehl `docker image push fitimj/webapp_one:1.0` das Image auf Docker-Hub raufladen
-![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/7.PNG)
-
-
-
-
-Wenn wir nun unser account auf DockerHub  ansehen, so finden wir unser zuvor raufgeladenes Image
-![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/imageaufdockerhub.PNG)
-
 **IE3: Ich kann unterschiedliche Container Registries verwenden**
 
+(wie können wir marcelos repository  auf unserem gitlab repository clonen)
+
+(die zwei alternativen funktionieren nicht, wir haben ein repository manuel erstellt und marcelos repository geladen)
+![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab.PNG)
+
+![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab2.PNG)
+
+![](https://github.com/avii3x/cnt/blob/368a32a2ae7403fe5dffab52557966326901ec00/Kompetenz%20I/cloneausGitLab3.PNG)
+
+![](https://github.com/avii3x/cnt/blob/dcdeb3a817827ec0b2d7a6fee79da98b498c53b1/Kompetenz%20I/Gitlabrepository.PNG)
 
 # Kompetenzbereich J
 
