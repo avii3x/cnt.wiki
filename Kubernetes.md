@@ -251,10 +251,13 @@ Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hard
 > Bei Problemen bei der neuen Versionen, kann man einfach die alte Versionen wieder verwenden, da sie auch unberührt sind
 
 > Nachteile:
-Man kann bestehende Kubernetis-infrastrukturen nicht modifizieren, im Falle von Problemen, muss eine neue Kubernetes-Infrastrktur erstellt werde
+> Man kann bestehende Kubernetis-infrastrukturen nicht modifizieren, im Falle von Problemen, muss eine neue Kubernetes-Infrastrktur erstellt werden
+> Man kann Kubernetes-infrasktruktur nicht lokal abspeichern, sondern muss der externen Datenspeicher (Cloud?) erweitern werden
          
 
 * Deklarative statt Imperative (Ausführen von Anweisungen) Konfiguration.
+
+
 * Selbstheilende Systeme - Neustart bei Absturz.
 * Entkoppelte APIs – LoadBalancer / Ingress (Reverse Proxy).
 * Skalieren der Services durch Änderung der Deklaration.
