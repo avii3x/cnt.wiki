@@ -256,13 +256,25 @@ Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hard
          
 
 * Deklarative statt Imperative (Ausführen von Anweisungen) Konfiguration.
+> Deklarative: Anstatt jeden Schritt/Anweisung aufzuführen, entscheidet eine zugrunde liegende Software, wie genau dies passieren soll. 
+> (Frage: Wo am Kubernetes-infrastruktur ist die Deklarative Arbeitsweise, Konfiguration, FUnktion?)
 
 
 * Selbstheilende Systeme - Neustart bei Absturz.
+> Nach einem Absturz wird die gleiche Infrastruktur wieder geladen, ohne fremdeinwirkung
+
+
 * Entkoppelte APIs – LoadBalancer / Ingress (Reverse Proxy).
+>  Nicht klar was INgress (Reverse Proxy) ist, und warum "entkoppelte APIS" wenn der LOadbalacaner in Kubernetes verwendet wird
+
 * Skalieren der Services durch Änderung der Deklaration.
+>  Kann jederzeit erweitert werden (mit Marcel anschauen)
+
 * Anwendungsorientiertes statt Technik (z.B. Route 53 bis AWS) Denken.
+> Wird nur Ressourcen die gebraucht werden (mit Marcel anschauen)
+
 * Abstraktion der Infrastruktur statt in Rechnern Denken.
+> Kubernetes im Aufbau als digitale Infrasktruktur, anstatt zahlendaten (Mit Marcel prüfen)
 
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
