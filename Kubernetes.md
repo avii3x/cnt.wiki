@@ -241,6 +241,26 @@ Der Altbekannte Weg zur Bereitstellung von Anwendungen war die Installation der 
 
 Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hardware-Virtualisierung bereitzustellen. Diese Container sind voneinander und vom Host isoliert: Sie haben ihre eigenen Dateisysteme, sie können die Prozesse des anderen nicht sehen, und ihr Ressourcenverbrauch kann begrenzt werden. Sie sind einfacher zu erstellen als VMs, und da sie von der zugrunde liegenden Infrastruktur und dem Host-Dateisystem entkoppelt sind, sind sie über Clouds und Betriebssystem-Distributionen hinweg portabel.
 
+**KE1.1  
+
+* Immutable (Unveränderlich) statt Mutable.
+> Wenn die Kubernetes-infrastruktur mal erstellt wird, ist es unveränderbar. 
+> Vorteile: 
+> Unabhängig von anderen, jede Version ist ein eigener Kubernetes-Infrastruktur und es laufen nicht zwei gleiche Versionen in der gleichen Zeit
+> Jedes Update, wird als neue Version erstellt, das mehr Übersicht liefert und eine bessere Übersehbarkeit der Probleme
+> Bei Problemen bei der neuen Versionen, kann man einfach die alte Versionen wieder verwenden, da sie auch unberührt sind
+
+> Nachteile:
+Man kann bestehende Kubernetis-infrastrukturen nicht modifizieren, im Falle von Problemen, muss eine neue Kubernetes-Infrastrktur erstellt werde
+         
+
+* Deklarative statt Imperative (Ausführen von Anweisungen) Konfiguration.
+* Selbstheilende Systeme - Neustart bei Absturz.
+* Entkoppelte APIs – LoadBalancer / Ingress (Reverse Proxy).
+* Skalieren der Services durch Änderung der Deklaration.
+* Anwendungsorientiertes statt Technik (z.B. Route 53 bis AWS) Denken.
+* Abstraktion der Infrastruktur statt in Rechnern Denken.
+
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
 
