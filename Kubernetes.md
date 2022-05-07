@@ -220,6 +220,9 @@ weitere nützliche Befehle:
 
 **JE1: Ich kann Microservices erstellen**
 
+(Frage: Order, Catalog usw.  ist als eigener Microservices erstellt worden, oder eigene Container?)
+ fehlermeldung siehe fotos
+
 
 
 
