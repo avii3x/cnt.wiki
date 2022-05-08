@@ -279,6 +279,24 @@ Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hard
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
 
+(frage, was ist unterschied zwischen normalen join und worker join in den cluster)
+(frage. join 39 hat nicht funktioniert)
+(frage: unterschied wen man die VM ohne cloudinit als worker verwendt)
+
+Vm erstellt : cluster-35, cluster-36, cluster-38
+![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.1.PNG)
+
+Cluster-35 ist matser, die anderen zwei worker
+![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.2.PNG)
+
+mit Befehl `microk8s add-node` die VM cluster-35 zum Master erklärt, und die ausgegeben informationen `microk8s join 10.0.43.59:25000/1e54986e0ff03b9647117af2b5ef4af0/c162e05f8f96 --worker`   dazu verwendet die andreen zwei VM als seine worker/slave zu verbinden
+![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.3.PNG)
+
+
+mit dem Befehl `microk8s kubectl get no` den Cluster anschauen, bzw.- die nun in einem Cluster  erbundenen VM`s, das geht nur über den masters
+![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.6.PNG)
+
+
 
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
