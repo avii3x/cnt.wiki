@@ -299,6 +299,8 @@ mit dem Befehl `microk8s kubectl get no` den Cluster anschauen, bzw.- die nun in
 
 
 
+dashborad-view funktioniert nicht
+
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
 
