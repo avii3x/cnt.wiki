@@ -281,6 +281,7 @@ Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hard
 
 (frage, was ist unterschied zwischen normalen join und worker join in den cluster)
 (frage. join 39 hat nicht funktioniert)
+(frage: weiteres 39 hat nicht funktioniert
 (frage: unterschied wen man die VM ohne cloudinit als worker verwendt)
 
 Vm erstellt : cluster-35, cluster-36, cluster-38
