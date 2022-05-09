@@ -157,7 +157,9 @@ eine eigene Prozesshierarchie.
 (Warum haben wir gleiche IDS bei zwei erstellten Images?) Screenshot Nr. 8
 
 Container-d
+
 cri-o
+
 Docker
 
 **IE2: Ich kann Container Images erstellen**
@@ -202,12 +204,6 @@ weitere nützliche Befehle:
 
 
 **IE3: Ich kann unterschiedliche Container Registries verwenden**
-
-
-(wie können wir marcelos repository  auf unserem gitlab repository clonen)
-
-
-(die zwei alternativen funktionieren nicht, wir haben ein repository manuel erstellt und marcelos repository geladen)
 
 ![](https://github.com/avii3x/cnt/blob/dcdeb3a817827ec0b2d7a6fee79da98b498c53b1/Kompetenz%20I/Gitlabrepository.PNG)
 
