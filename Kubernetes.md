@@ -222,7 +222,7 @@ weitere nützliche Befehle:
 (Frage: Order, Catalog usw.  ist als eigener Microservices erstellt worden, oder eigene Container?)
  fehlermeldung siehe fotos
 
-![image](Kompetenz J/MicrosoftTeams-image (3).png)
+![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(3).png)
 
 
 
