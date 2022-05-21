@@ -222,19 +222,43 @@ weitere nützliche Befehle:
 (Frage: Order, Catalog usw.  ist als eigener Microservices erstellt worden, oder eigene Container?)
  fehlermeldung siehe fotos
 
-![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(3).png)
 
-![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(4).png)
-
-![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(5).png)
+Zuerst brauchen wir eine HTML Seite die wir angezeigt haben wollen. Dazu nehmen wir unsere Seite vom Modul IG2.
 
 ![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(6).png)
 
+
+Nun müssen wir eine neue Docker Datei im Visual Studio Code erstellen. In diesem brauchen wir die zwei Variabeln From und Copy. Bei From geben wir nginx:alpine ein damit unsere Datei auf den nginx Webserver zugreifen kann. Bei Copy geben wir den Pfad unserer HTML Datei an.
+
 ![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(7).png)
 
-[![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(8).png)]
 
-[![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(9).png)]
+Hier erstellen wir ein docker image mit dem Namen testappwebseite3.
+
+![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(5).png)
+
+
+Anschliessend starten wir das image welches wir erstellt haben mit dem run Befehl.
+
+![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(3).png)
+
+
+Da wir den Port 80:80 beim run mitgegeben haben können wir unsere HTML Seite aufrufen indem wir lediglich localhost im Browser eingeben.
+
+![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(4).png)
+
+
+Hier kann man unsere verschiedenen images sehen und diese auch bei Bedarf von hier aus starten, indem man auf run drückt.
+
+![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(8).png)
+
+
+Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser öffnen.
+
+![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(9).png)
+
+
+
 
 
 
