@@ -232,10 +232,9 @@ weitere nützliche Befehle:
 
 ![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(7).png)
 
+[![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(8).png)]
 
 [![image](https://github.com/avii3x/cnt/blob/afcbea4b494b188bc66e300da1ff05c7f96e26ad/Kompetenz%20J/MicrosoftTeams-image%20(9).png)]
-
-![image](https://github.com/avii3x/cnt/blob/a0651310a49faec7eaeb622a6ddfa7ddeed2378a/Kompetenz%20J/MicrosoftTeams-image%20(9).png)
 
 
 
