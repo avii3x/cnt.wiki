@@ -374,5 +374,6 @@ Grundsätze
 
 Continuous Delivery bezeichnet eine Sammlung von Techniken, Prozessen und Werkzeugen, die den Softwareauslieferungsprozess verbessern.
 
-![](https://github.com/avii3x/cnt/blob/9f325e19f90bc67e439bfdd90c43d367c847ed72/Kompetenz%20L/c-i-100.jpg)
+
+![](https://github.com/avii3x/cnt/blob/4380bd27e71c0e42500a9f9d73594df00ffc8389/Kompetenz%20L/hero-banner.png)
 
