@@ -152,7 +152,7 @@ eine eigene Prozesshierarchie.
 
 # Kompetenzbereich I
 
-**IE1: Ich kann Container Laufzeitumgebungen für verschiedene Anwendungsfälle aufsetzen**
+**IF1: Ich kann eine Container Laufzeitumgebungen aufsetzen**
 
 Die Laufzeitumgebung ist die Umgebung, in der ein Programm oder eine Anwendung ausgeführt wird. In dieser Umgebung wird kein komplettes Betriebssystem installiert, sondern nur ein Hostsystem und die  benötigten Komponenten damit ein System funktioniert. Dadurch kann sehr viel Platz gespart werden
 
