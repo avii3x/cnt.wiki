@@ -35,7 +35,7 @@ Dabei erhalten wir die gewünschten Resultaten:
 ![](https://github.com/avii3x/cnt/blob/af50761ea3ae2ea318443f1d41d3e1144c0250a7/Kompetenz%20H/IPC.PNG)
 
 
-Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle: 
+Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle: (ANSCHAUEN!)
 
 ![](https://github.com/avii3x/cnt/blob/db388263487aa83d29e372591aa7ec5604f2b572/Kompetenz%20H/IPC2.PNG)
 
@@ -43,111 +43,12 @@ Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle:
 
 Wofür Container?
 
-zum abklären: Wie zeige ich die grösse von node.js auf, die nicht packetiert wurde
-
-
-# Kompetenzbereich H.2
-
-**HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
-
-Um ein Beispiel zu demonstrieren, wurden zwei VM erstellt, die beide über eine Webapplikation verfügen. 
-Damit wir die Unterschiede demonstrieren können, wurde auf einer VM die Webapplikation in einem Container paketiert, und beim anderen VM nicht. 
-
-VM ohne paketierte Web-Applikation:
-
-Der Nachteile nicht paketierter web-Applikation sind die grossen Datenmengen. Sogennante monolithische  applikation. 
-Um dies zu testen haben wir eine VM erstellt. und dort Node.js installiert.
-
-CLone Git Repository
-
-![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/FV_Git%20Clone.JPG)
-
-Und dann mit dem Befehlt `sudo apt-get install -y nodejs npm ` Node.js installiert
-
-![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/FV_Install%20NodeJS%20finish.JPG)
-
-
-
-
-
-VM mit paketierter Web-Applikation:
-
-Zuerst wird dazu eine VM mit folgender cloud-init Konfiguration erstellt
-
-![](https://github.com/avii3x/cnt/blob/cd70f010527c8dba842ac6980a1ddf5d78d2ae57/Kompetenz%20H/mitCloudInit.PNG)
-
-Danach wird die Web-Appikation aus der Quelle GIt-Repository mit folgenden Befehlen geklont: 
-
-`git clone https://gitlab.com/ser-cal/Container-CAL-webapp_v1.git`
-
-`cd Container-CAL-webapp_v1/App`
-
-
-![](https://github.com/avii3x/cnt/blob/147603c63acca0d1e8c0fb348b45aaf53a2986f3/Kompetenz%20H/mitWebbAppClone.PNG)
-
-Danach laden wir das Docker-Image herunter, und paketieren unsere WebbApplikation
- 
-![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/Apppacketieren.PNG)
-
-Und nun sehen wir die Grösse unserer paketierten Webb Applikation und können nun mit der nicht-paketierten Webbapplikation vergleichen: 
-
-WebbApp ohne docker contenierung:
-
-
-WebbApp mit docker contenierung:
+Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), nur 195 MB.
 
 ![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/mitgr%C3%B6sse.PNG)
 
 
 Fazit: (1zu1 kopiert) "Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), nur 195 MB."
-
-
-
-Um unseren WebbApp zu starten, geben wir folgenden Befehl ein: 
-
-`docker container run -d --name app1 -p 8080:8080 marcellocalisto/webapp_one:1.0
-curl localhost:8080`
-
-Und überprüfen, mittels `docker container ps` ob der Container gestartet ist:
-
-![](https://github.com/avii3x/cnt/blob/f5769789a9640f16cca0bd2e631c1ee7b25c281c/Kompetenz%20H/%C3%BCberpr%C3%BCfen.PNG)
-
-alternativ können wir auch die Prozess-Hierarchie anschauen, dazu geben wir den Befehl `pstree -n -p -T -A` ein:
-
-![](https://github.com/avii3x/cnt/blob/b1897d78459ce18fa18e3b8686420e48dfab693f/Kompetenz%20H/prozesshirarchie.PNG)
-
-Wir können auch eine weitere Instanz starten lassen, dabei verändert sich die App selbst nicht, sondern delegieren dem Container Runtime (Docker) das Portmapping, mittels folgendem Befehl: `docker container run -d --name app2 -p 8081:8080 marcellocalisto/webapp_one:1.0
-curl localhost:8081`, und kontrollieren mittels Iptables über den Befehl `sudo iptables -t nat -L -n`, und erhalten folgende Liste, worauf wir die zwei gestarteten Instanzen mit eigener Port sehen:
-
-![](https://github.com/avii3x/cnt/blob/e60133101f95fdd0ae184e0e4611cabf5deabce9/Kompetenz%20H/Iptable.PNG)
-
-
-Frage: (Warum kann ich die App aber mehrmals starten? Nur am Portmapping kann es nicht liegen, siehe Linux Namespaces.)
-
-Wir wechseln in den ersten Container mittel dem Befehl `docker exec -it app1 bash` und schauen uns die Netzwerk-Adapter an.
-
-Jetzt sind wir im Container, dort fehlen aber einige Befehle, welche wir zuerst installieren müssen. Der Hintergrund ist, dass im Container nur die Dateien seines Images sichtbar sind:
-`apt update`
-`apt install -y iproute2 psmisc`
-
-Nachdem wir nun in den Container befinden, welchen wir updatet haben, können wir mittel dem Befehle `ip addr` uns die Netzwerkadapter anschauen: 
-
-Wenn wir nun die Ip unseers Dockers. hier 172.17.0.2 mit der IP der VM 10.0.43.49 vergleichen, sehen wir, dass sie unterschiedlich ist
-
-![](https://github.com/avii3x/cnt/blob/1afb7f1827f4fe63e10d4b7de60ca4714dc6cd86/Kompetenz%20H/Netzwerkadapter.PNG)
-
-
-Ein blick in die Prozess Hierarchie mittels dem Befehl `pstree -p -T` zeigt die abgespeckte Hierarchie im Container
-
-![](https://github.com/avii3x/cnt/blob/a07d9a958a2f0df6bc5bd47d5bfa91a4edbe3ae3/Kompetenz%20H/prozesshierarchiecontainer.PNG)
-
-Fazit: Jeder Container verfügt, vereinfacht, über:
-
-ein eigenes Dateisystem (darum mussten wir zuerst SW installieren)
-
-einen eigenen Netzwerk-Adapter
-
-eine eigene Prozesshierarchie.
 
 
 # Kompetenzbereich I
