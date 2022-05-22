@@ -48,7 +48,6 @@ Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), 
 ![](https://github.com/avii3x/cnt/blob/2710b63b1e642e5d29bf8343464a2a2a2503ef77/Kompetenz%20H/mitgr%C3%B6sse.PNG)
 
 
-Fazit: (1zu1 kopiert) "Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), nur 195 MB."
 
 
 # Kompetenzbereich I
@@ -65,27 +64,38 @@ Die Laufzeitumgebung ist die Umgebung, in der ein Programm oder eine Anwendung a
 
 Zunächst wurde das Repository, (App, Dockerfile) aus dem gitlab auf einen lokales zuvor erstelltes Verzeichnis geklont
 
+
 Danach wird ein Image mittels dem Befehl `docker image build -t fitimj/webapp_one:1.0 .` aus das geklonte Repository ( APP samt Dockerfile) erstellt
 ![](https://github.com/avii3x/cnt/blob/ed12497c0efdae0c2584654dbb3ad361a95cf056/Kompetenz%20I/2.1.PNG)
 
 Wenn wir es mit dem Inhalt des Dockerfile vergleichen, so sehen wir, dass Docker das Image, wie durch die Image-Spezifikation der OCI vorgeschrieben in 6 Schritten erstellt hat. 
+
+
 ![](https://github.com/avii3x/cnt/blob/18c29145c6c31bd9a3b1e6e4015dd7e658d2175b/Kompetenz%20I/dockerfile.PNG)
 
+
 mittels dem Befehl `docker image ls` werden unsere Images aufgelistet
+
 ![](https://github.com/avii3x/cnt/blob/ed12497c0efdae0c2584654dbb3ad361a95cf056/Kompetenz%20I/4.PNG)
 
+
 Um das Image für weitere Anwendungen und in anderen Umgebungen nutzen zu können, speichern wir es zu Testzwecken auf dem dem Repository von Docker Hub, dazu müssen wir einen Account erstellen, und uns mittels dem account über den Befehl docker login --username=fitimj einlogen
+
 
 ![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/6.PNG)
 
 
 Und mittels dem Befehl `docker image push fitimj/webapp_one:1.0` das Image auf Docker-Hub raufladen
+
 ![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/7.PNG)
 
 
 
 Wenn wir nun unser account auf DockerHub  ansehen, so finden wir unser zuvor raufgeladenes Image
+
 ![](https://github.com/avii3x/cnt/blob/93af1bde1862d99c3a996f89a5b9814cb73d5a41/Kompetenz%20I/imageaufdockerhub.PNG)
+
+
 
 weitere nützliche Befehle: 
 
