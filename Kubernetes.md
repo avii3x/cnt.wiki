@@ -342,6 +342,8 @@ dashborad-view funktioniert nicht
 
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
+Die wichtigsten Ressourcen:
+
 Pods - Eine Gruppe von Container
 
 Service - steuert den Zugriff auf einen Pod
