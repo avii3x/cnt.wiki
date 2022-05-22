@@ -35,7 +35,7 @@ Dabei erhalten wir die gewünschten Resultaten:
 ![](https://github.com/avii3x/cnt/blob/af50761ea3ae2ea318443f1d41d3e1144c0250a7/Kompetenz%20H/IPC.PNG)
 
 
-Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle: (ANSCHAUEN!)
+Verwendung von docker statt sudo unshare und Ausführen der drei obigen Befehle: 
 
 ![](https://github.com/avii3x/cnt/blob/db388263487aa83d29e372591aa7ec5604f2b572/Kompetenz%20H/IPC2.PNG)
 
