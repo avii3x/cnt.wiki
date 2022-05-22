@@ -1,4 +1,4 @@
-# Kompetenzbereich H.1
+# Kompetenzbereich H
 
 **HE1: Ich kann die Technologien hinter Container mit Beispielen erklären**
 
