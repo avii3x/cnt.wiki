@@ -109,10 +109,11 @@ weitere nützliche Befehle:
 *  `docker container stop cal-web01`  Container mit dem Containernamen "cal-web01 stoppen
 *  `docker container rm 055`  Container mit der ID 055* löschen
 
-(was ist dre UNterschied zwischen container run und container start?)
+
 
 
 **IE3: Ich kann unterschiedliche Container Registries verwenden**
+
 
 ![](https://github.com/avii3x/cnt/blob/dcdeb3a817827ec0b2d7a6fee79da98b498c53b1/Kompetenz%20I/Gitlabrepository.PNG)
 
@@ -128,8 +129,6 @@ weitere nützliche Befehle:
 
 **JE1: Ich kann Microservices erstellen**
 
-(Frage: Order, Catalog usw.  ist als eigener Microservices erstellt worden, oder eigene Container?)
- fehlermeldung siehe fotos
 
 
 Zuerst brauchen wir eine HTML Seite die wir angezeigt haben wollen. Dazu nehmen wir unsere Seite vom Modul IG2.
@@ -176,20 +175,8 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 
 # Kompetenzbereich K
 
-**KE1: Ich kann die Merkmale von Kubernetes erklären**
 
-Mit Kubernetes erhalten Sie eine Plattform, auf der Sie Container in Clustern auf physischen oder virtuellen Maschinen planen und ausführen können. 
-Kubernetes ist ein Begriff, der sich aus dem altgriechischen abgeleitet hat und Steuermann oder Pilot bedeutet.
-Stellen Sie sich vor, der Entwickler sagt dem Steuermann: „Ich will eine skalierbare App, wie eine digitale Workstation, aber ich will nicht die Infrastruktur berücksichtigen müssen“, das ist die Rolle, die Kubernetes spielt. Kubernetes ist eine portable, erweiterbare und skalierbare Open-Source-Containercluster-Management-Lösung. K8s automatisiert die Bereitstellung, Skalierung und Verwaltung von containerisierten Anwendungen vollständig. Es synchronisiert die Computer-, Netzwerk- und Speicherinfrastruktur entsprechend den Workloads der Benutzer.
-
-
-![](https://github.com/avii3x/cnt/blob/d2770cddcd642075aea60692c3d0c8204effd943/Kubernaters1.PNG)
-
-Der Altbekannte Weg zur Bereitstellung von Anwendungen war die Installation der Anwendungen auf einem Host mit dem Betriebssystempaketmanager. Dies hatte den Nachteil, dass die ausführbaren Dateien, Konfigurationen, Bibliotheken und Lebenszyklen der Anwendungen untereinander und mit dem Host-Betriebssystem verwoben waren. Man könnte unveränderliche Virtual-Machine-Images erzeugen, um vorhersehbare Rollouts und Rollbacks zu erreichen, aber VMs sind schwergewichtig und nicht portierbar.
-
-Der Neue Weg besteht darin, Container auf Betriebssystemebene und nicht auf Hardware-Virtualisierung bereitzustellen. Diese Container sind voneinander und vom Host isoliert: Sie haben ihre eigenen Dateisysteme, sie können die Prozesse des anderen nicht sehen, und ihr Ressourcenverbrauch kann begrenzt werden. Sie sind einfacher zu erstellen als VMs, und da sie von der zugrunde liegenden Infrastruktur und dem Host-Dateisystem entkoppelt sind, sind sie über Clouds und Betriebssystem-Distributionen hinweg portabel.
-
-**KE1.1  
+**KE1 
 
 * Immutable (Unveränderlich) statt Mutable.
 > Wenn die Kubernetes-infrastruktur mal erstellt wird, ist es unveränderbar. 
