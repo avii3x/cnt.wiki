@@ -54,6 +54,8 @@ Statt 1 GB für NodeJS und npm sind es jetzt, inkl. unserer App (Microservice), 
 
 **IF1: Ich kann eine Container Laufzeitumgebungen aufsetzen**
 
+![](https://github.com/avii3x/cnt/blob/e48506f26a47ecccd377bacb286c676dbe2442ac/Kompetenz%20I/14.png)
+
 Die Laufzeitumgebung ist die Umgebung, in der ein Programm oder eine Anwendung ausgeführt wird. In dieser Umgebung wird kein komplettes Betriebssystem installiert, sondern nur ein Hostsystem und die  benötigten Komponenten damit ein System funktioniert. Dadurch kann sehr viel Platz gespart werden
 
 ![](https://github.com/avii3x/cnt/blob/ed9c4babfc88ba1c4aa6cffb66308c077a444f20/Kompetenz%20I/15.PNG)
@@ -176,7 +178,7 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 # Kompetenzbereich K
 
 
-**KE1 
+**KE1: Ich kann die Merkmale von Kubernetes erklären**
 
 * Immutable (Unveränderlich) statt Mutable.
 > Wenn die Kubernetes-infrastruktur mal erstellt wird, ist es unveränderbar. 
@@ -214,27 +216,30 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
 
-(frage, was ist unterschied zwischen normalen join und worker join in den cluster)
-(frage. join 39 hat nicht funktioniert)
-(frage: weiteres 39 hat nicht funktioniert
-(frage: unterschied wen man die VM ohne cloudinit als worker verwendt)
+
 
 Vm erstellt : cluster-35, cluster-36, cluster-38
+
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.1.PNG)
 
+
 Cluster-35 ist matser, die anderen zwei worker
+
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.2.PNG)
 
+
 mit Befehl `microk8s add-node` die VM cluster-35 zum Master erklärt, und die ausgegeben informationen `microk8s join 10.0.43.59:25000/1e54986e0ff03b9647117af2b5ef4af0/c162e05f8f96 --worker`   dazu verwendet die andreen zwei VM als seine worker/slave zu verbinden
+
+
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.3.PNG)
 
 
 mit dem Befehl `microk8s kubectl get no` den Cluster anschauen, bzw.- die nun in einem Cluster  erbundenen VM`s, das geht nur über den masters
+
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.6.PNG)
 
 
 
-dashborad-view funktioniert nicht
 
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
