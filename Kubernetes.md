@@ -343,9 +343,13 @@ dashborad-view funktioniert nicht
 **KE3: Ich kann Kubernetes Ressourcen deren Einsatzzweck zuordnen**
 
 Pods - Eine Gruppe von Container
+
 Service - steuert den Zugriff auf einen Pod
+
 Ingress - ermöglicht den Zugriff auf einen Service über einen URL (Reverse Proxy)
+
 ReplicaSet - Bestimmt die anzahl Pods und stellt diese zur Verfügung, kann neue nach Template erstellen damit gewünschte Anzahl Verfügbar ist
+
 Deployment - für deklarative Updates von Container Images
 
 
