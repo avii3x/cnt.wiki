@@ -156,23 +156,8 @@ eine eigene Prozesshierarchie.
 
 Die Laufzeitumgebung ist die Umgebung, in der ein Programm oder eine Anwendung ausgeführt wird. In dieser Umgebung wird kein komplettes Betriebssystem installiert, sondern nur ein Hostsystem und die  benötigten Komponenten damit ein System funktioniert. Dadurch kann sehr viel Platz gespart werden
 
+![](https://github.com/avii3x/cnt/blob/ed9c4babfc88ba1c4aa6cffb66308c077a444f20/Kompetenz%20I/15.PNG)
 
-`            #cloud-config
-            users:
-            - name: ubuntu
-            sudo: ALL=(ALL) NOPASSWD:ALL
-            groups: users, admin
-            home: /home/ubuntu
-            shell: /bin/bash
-            lock_passwd: false
-            plain_text_passwd: 'password'        
-            # login ssh and console with password
-            ssh_pwauth: true
-            disable_root: false    
-            packages:
-            - docker.io
-            runcmd:
-            - sudo usermod -aG docker ubuntu `
 
 
 **IE2: Ich kann Container Images erstellen**
@@ -395,3 +380,5 @@ Continuous Delivery bezeichnet eine Sammlung von Techniken, Prozessen und Werkze
 
 ![](https://github.com/avii3x/cnt/blob/4380bd27e71c0e42500a9f9d73594df00ffc8389/Kompetenz%20L/hero-banner.png)
 
+
+***
