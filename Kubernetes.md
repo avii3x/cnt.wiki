@@ -194,7 +194,7 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 
 * Deklarative statt Imperative (Ausführen von Anweisungen) Konfiguration.
 > Deklarative: Anstatt jeden Schritt/Anweisung aufzuführen, entscheidet eine zugrunde liegende Software, wie genau dies passieren soll. 
-> (Frage: Wo am Kubernetes-infrastruktur ist die Deklarative Arbeitsweise, Konfiguration, FUnktion?)
+
 
 
 * Selbstheilende Systeme - Neustart bei Absturz.
