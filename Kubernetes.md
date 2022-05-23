@@ -205,13 +205,13 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 >  Nicht klar was INgress (Reverse Proxy) ist, und warum "entkoppelte APIS" wenn der LOadbalacaner in Kubernetes verwendet wird
 
 * Skalieren der Services durch Änderung der Deklaration.
->  Kann jederzeit erweitert werden (mit Marcel anschauen)
+>  Kann jederzeit erweitert werden 
 
 * Anwendungsorientiertes statt Technik (z.B. Route 53 bis AWS) Denken.
-> Wird nur Ressourcen die gebraucht werden (mit Marcel anschauen)
+> Wird nur Ressourcen die gebraucht werden 
 
 * Abstraktion der Infrastruktur statt in Rechnern Denken.
-> Kubernetes im Aufbau als digitale Infrasktruktur, anstatt zahlendaten (Mit Marcel prüfen)
+> Kubernetes im Aufbau als digitale Infrasktruktur, anstatt zahlendaten 
 
 
 **KE2: Ich kann einen Kubernetes Cluster installieren**
