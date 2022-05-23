@@ -189,7 +189,7 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 
 > Nachteile:
 > Man kann bestehende Kubernetis-infrastrukturen nicht modifizieren, im Falle von Problemen, muss eine neue Kubernetes-Infrastrktur erstellt werden
-> Man kann Kubernetes-infrasktruktur nicht lokal abspeichern, sondern muss der externen Datenspeicher (Cloud?) erweitern werden
+> Man kann Kubernetes-infrasktruktur nicht lokal abspeichern, sondern muss der externen Datenspeicher erweitern werden
          
 
 * Deklarative statt Imperative (Ausführen von Anweisungen) Konfiguration.
@@ -223,7 +223,7 @@ Vm erstellt : cluster-35, cluster-36, cluster-38
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.1.PNG)
 
 
-Cluster-35 ist matser, die anderen zwei worker
+Cluster-35 ist master, die anderen zwei worker
 
 ![](https://github.com/avii3x/cnt/blob/eb2ecdf412d814c0ceefe4a7285880d9437f3ac6/Kompetenz%20K/ke2.2.PNG)
 
