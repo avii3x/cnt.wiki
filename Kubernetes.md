@@ -278,10 +278,18 @@ Grundsätze
 * Einfacher Zugriff
 * Automatisiertes Reporting
 
+![](https://github.com/avii3x/cnt/blob/4380bd27e71c0e42500a9f9d73594df00ffc8389/Kompetenz%20L/hero-banner.png)
+
 Continuous Delivery bezeichnet eine Sammlung von Techniken, Prozessen und Werkzeugen, die den Softwareauslieferungsprozess verbessern (test user usw..)
 
+Continuous Delivery und Continuous Deployment sind miteinander verwandte Konzepte, die manchmal separat verwendet werden, um den Grad der Automatisierung anzugeben.
 
-![](https://github.com/avii3x/cnt/blob/4380bd27e71c0e42500a9f9d73594df00ffc8389/Kompetenz%20L/hero-banner.png)
+Continuous Delivery bedeutet üblicherweise, dass App-Änderungen eines Entwicklerteams automatisch auf Bugs getestet und in ein Repository (wie GitHub oder eine  hochgeladen werden, von wo aus sie vom Operations-Team in einer Live-Produktivumgebung bereitgestellt werden können. Auf diese Weise können Transparenz- und Kommunikationsprobleme zwischen Dev- und Business-Teams schneller gelöst werden. 
+
+Mit Continuous Delivery soll also sichergestellt werden, dass neuer Code mit minimalem Aufwand bereitgestellt werden kann.
+
+
+
 
 
 ***
