@@ -202,7 +202,7 @@ Nun kann man alle Containers sehen sowie starten und anschliessend im Brwoser ö
 
 
 * Entkoppelte APIs – LoadBalancer / Ingress (Reverse Proxy).
->  Nicht klar was INgress (Reverse Proxy) ist, und warum "entkoppelte APIS" wenn der LOadbalacaner in Kubernetes verwendet wird
+>  Ingress stellt HTTP- und HTTPS-Routen von außerhalb des Clusters für Dienste innerhalb des Clusters bereit.
 
 * Skalieren der Services durch Änderung der Deklaration.
 >  Kann jederzeit erweitert werden 
