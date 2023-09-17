@@ -2,6 +2,31 @@
 1. Zunächst wurde eine [Kubernetes Umgebung erstellt](https://gitlab.com/ch-tbz-hf/Stud/cnt/-/blob/main/2_Unterrichtsressourcen/K/kubernetes.md)
 
 
+2. folgenden Code als .yaml Datei erstellt 
+
+`apiVersion: batch/v1
+kind: CronJob
+metadata:
+name: hello
+spec:
+schedule: "* * * * *"
+jobTemplate:
+    spec:
+    template:
+        spec:
+        containers:
+        - name: hello
+            image: busybox:1.28
+            imagePullPolicy: IfNotPresent
+            command:
+            - /bin/sh
+            - -c
+            - date; echo Hello from the Kubernetes cluster
+        restartPolicy: OnFailure
+`
+
+
+
 ![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20CLI.JPG)
 
 
