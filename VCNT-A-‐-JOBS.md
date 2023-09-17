@@ -32,7 +32,7 @@ jobTemplate:
 
 ( Bilder fehlen)
 
-4. Danach per CLI der Kubernetes VM den Job starten mittels folgenden Befehl starten
+4. Danach per CLI der Kubernetes VM mittels folgenden Befehl starten:
 
 ```
 kubectl apply -f https://k8s.io/examples/application/job/cronjob.yaml`
