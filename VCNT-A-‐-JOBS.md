@@ -2,7 +2,7 @@
 1. Zunächst wurde eine [Kubernetes Umgebung erstellt](https://gitlab.com/ch-tbz-hf/Stud/cnt/-/blob/main/2_Unterrichtsressourcen/K/kubernetes.md)
 
 
-2. folgenden Code als .yaml Datei erstellt 
+2. folgender Code als .yaml Datei gespeichert 
 
 ```
 apiVersion: batch/v1
