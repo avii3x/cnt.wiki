@@ -55,3 +55,10 @@ kubectl get jobs --watch
 ![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20Jobs.JPG)
 
 ![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20Z%C3%A4hler.JPG)
+
+
+6. Am schluss räumen wir noch auf und löschen den Job
+
+```
+kubectl delete -f https://k8s.io/examples/application/job/cronjob.yaml
+```
