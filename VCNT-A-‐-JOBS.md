@@ -28,6 +28,15 @@ jobTemplate:
 
 
 
+3. Nun auf der Weboberfläche der zuvor erstellten Kubernetes unter "neue Ressourcen" die .yaml datei hochladen
+
+( Bilder fehlen)
+
+4. Danach per CLI der Kubernetes VM den Job starten mittels folgenden Befehl starten
+
+```
+kubectl apply -f https://k8s.io/examples/application/job/cronjob.yaml`
+```
 ![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20CLI.JPG)
 
 
