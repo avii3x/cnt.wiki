@@ -4,7 +4,8 @@
 
 2. folgenden Code als .yaml Datei erstellt 
 
-`apiVersion: batch/v1
+```
+apiVersion: batch/v1
 kind: CronJob
 metadata:
 name: hello
@@ -23,7 +24,7 @@ jobTemplate:
             - -c
             - date; echo Hello from the Kubernetes cluster
         restartPolicy: OnFailure
-`
+```
 
 
 
