@@ -85,3 +85,5 @@ spec:
 
 
 ## Startup Test
+
+Die "Startup Probe" überprüft, ob eine Anwendung innerhalb ihres Pods erfolgreich gestartet wurde. Wenn die Startup-Probe erfolgreich ist, werden alle anderen Probes (Liveness und Readiness) aktiviert. Wenn die Startup-Probe jedoch fehlschlägt, wird der Container von Kubernetes neu gestartet.
