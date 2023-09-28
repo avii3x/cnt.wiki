@@ -49,30 +49,27 @@ Beispiel:
 apiVersion: v1
 kind: Pod
 metadata:
-  name: readiness-sample
+  labels:
+    test: liveness
+  name: liveness-exec
 spec:
   containers:
-  - name: readiness-container
-    image: k8s.gcr.io/busybox
+  - name: liveness
+    image: registry.k8s.io/busybox
     args:
     - /bin/sh
     - -c
-    - touch /tmp/ready; sleep 600
-    readinessProbe:
+    - touch /tmp/healthy; sleep 30; rm -f /tmp/healthy; sleep 600
+    livenessProbe:
       exec:
         command:
         - cat
-        - /tmp/ready
+        - /tmp/healthy
       initialDelaySeconds: 5
       periodSeconds: 5
 
-```
 
-Der Container erstellt beim Start eine Datei /tmp/ready.
-Die Readiness-Probe führt den Befehl cat /tmp/ready aus.
-Wenn der Befehl erfolgreich (Rückgabewert 0) ausgeführt wird, wird der Container als bereit gemeldet.
-Die initialDelaySeconds gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
-periodSeconds gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
+```
 
 
 
