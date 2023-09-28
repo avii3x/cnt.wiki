@@ -4,7 +4,7 @@ Dies ist nützlich, um Anwendungen wiederherzustellen, die in einen fehlerhaften
 
 Es gibt verschiedene Arten von Liveness-Proben:
 
-HTTP-Get-Probe: Diese Probe führt einen HTTP GET-Aufruf an die angegebene Adresse und den Port des Containers durch. Der Container gilt als lebendig, wenn der Aufruf einen Statuscode zwischen 200 und 399 zurückgibt.
+HTTP-Get-Probe: Diese Probe führt einen HTTP GET-Aufruf an die angegebene Adresse und den Port des Containers durch. Der Container gilt als lebendig, wenn der Aufruf einen Statuscode zwischen 200 und 400 zurückgibt.
 
 TCP-Socket-Probe: Hierbei wird versucht, eine TCP-Verbindung zum angegebenen Port des Containers herzustellen. Ist das erfolgreich, gilt der Container als lebendig.
 
