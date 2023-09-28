@@ -53,37 +53,14 @@ Ein Readiness Test überprüft, ob ein Pod bereit ist, abfragen zu erhalten. Wä
 Beispiel:
 
 ```
-apiVersion: v1
-kind: Pod
-metadata:
-  labels:
-    test: liveness
-  name: liveness-exec
-spec:
-  containers:
-  - name: liveness
-    image: registry.k8s.io/busybox
-    args:
-    - /bin/sh
-    - -c
-    - touch /tmp/healthy; sleep 30; rm -f /tmp/healthy; sleep 600
-    livenessProbe:
-      exec:
-        command:
-        - cat
-        - /tmp/healthy
-      initialDelaySeconds: 5
-      periodSeconds: 5
-
-
+readinessProbe:
+  exec:
+    command:
+    - cat
+    - /tmp/healthy
+  initialDelaySeconds: 5
+  periodSeconds: 5
 ```
-* Der Container erstellt beim Start eine Datei `/tmp/ready`.
-* Die Readiness-Probe führt den Befehl `cat /tmp/read`y aus.
-* Wenn der Befehl erfolgreich (Rückgabewert 0) ausgeführt wird, wird der Container als bereit gemeldet.
-* Die `initialDelaySeconds` gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
-* `periodSeconds` gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
-
-
 
 ## Startup Test
 
@@ -92,30 +69,11 @@ Die "Startup Probe" überprüft, ob eine Anwendung innerhalb ihres Pods erfolgre
 Startup Test wird verwendet mit Pods mit langer Startzeit verwendet.
 
 ```
-apiVersion: v1
-kind: Pod
-metadata:
-  name: startup-sample
-spec:
-  containers:
-  - name: startup-container
-    image: k8s.gcr.io/busybox
-    args:
-    - /bin/sh
-    - -c
-    - sleep 60; touch /tmp/started
-    startupProbe:
-      exec:
-        command:
-        - test
-        - -e
-        - /tmp/started
-      initialDelaySeconds: 5
-      periodSeconds: 5
+startupProbe:
+  httpGet:
+    path: /healthz
+    port: liveness-port
+  failureThreshold: 30
+  periodSeconds: 10
 ```
 
-* Der Container wartet 60 Sekunden und erstellt dann eine Datei `/tmp/started`.
-* Die Startup-Probe überprüft die Existenz dieser Datei mit dem Befehl `test -e /tmp/started`.
-* Wenn die Datei existiert (der Befehl gibt den Wert 0 zurück), wird die Startup-Probe als erfolgreich betrachtet.
-* Die `initialDelaySeconds` gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
-* `periodSeconds` gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
