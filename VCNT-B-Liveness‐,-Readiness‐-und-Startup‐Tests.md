@@ -10,26 +10,25 @@ TCP-Socket-Probe: Hierbei wird versucht, eine TCP-Verbindung zum angegebenen Por
 
 Exec-Probe: Bei dieser Probe wird ein angegebener Befehl im Container ausgeführt. Der Container gilt als lebendig, wenn der Befehl den Exit-Code 0 zurückgibt.
 
-
-`apiVersion: v1
-kind: Pod
-metadata:
-  labels:
-    test: liveness
-  name: liveness-exec
-spec:
-  containers:
-  - name: liveness
-    image: registry.k8s.io/busybox
-    args:
-    - /bin/sh
-    - -c
-    - touch /tmp/healthy; sleep 30; rm -f /tmp/healthy; sleep 600
-    livenessProbe:
-      exec:
-        command:
-        - cat
-        - /tmp/healthy
-      initialDelaySeconds: 5
-      periodSeconds: 5
-`
+1. `apiVersion: v1
+1. kind: Pod
+1. metadata:
+1.   labels:
+1.     test: liveness
+1.   name: liveness-exec
+1. spec:
+1.   containers:
+1.   - name: liveness
+1.     image: registry.k8s.io/busybox
+1.     args:
+1.     - /bin/sh
+1.     - -c
+1.     - touch /tmp/healthy; sleep 30; rm -f /tmp/healthy; sleep 600
+1.     livenessProbe:
+1.       exec:
+1.         command:
+1.         - cat
+1.         - /tmp/healthy
+1.       initialDelaySeconds: 5
+1.       periodSeconds: 5
+1. `
