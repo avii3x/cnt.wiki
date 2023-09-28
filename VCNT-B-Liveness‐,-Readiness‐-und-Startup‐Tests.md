@@ -67,9 +67,11 @@ spec:
       periodSeconds: 5
 
 ```
-    Der Container erstellt beim Start eine Datei /tmp/ready.
 
-    Die Readiness-Probe führt den Befehl cat /tmp/ready aus.
+
+    Der Container erstellt beim Start eine Datei `/tmp/ready`.
+
+    Die Readiness-Probe führt den Befehl cat `/tmp/ready` aus.
 
     Wenn der Befehl erfolgreich (Rückgabewert 0) ausgeführt wird, wird der Container als bereit gemeldet.
 
