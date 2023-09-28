@@ -13,7 +13,7 @@ TCP-Socket-Probe: Hierbei wird versucht, eine TCP-Verbindung zum angegebenen Por
 Exec-Probe: Bei dieser Probe wird ein angegebener Befehl im Container ausgeführt. Der Container gilt als lebendig, wenn der Befehl den Exit-Code 0 zurückgibt.
 
 Als Voraussetzung muss folgendes bereit sein: 
-* minikube 1.10
+* minikube 
 * kubectl
 * Kubernetes cluster
 
