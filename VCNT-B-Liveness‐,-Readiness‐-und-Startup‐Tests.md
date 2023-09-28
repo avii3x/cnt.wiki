@@ -89,3 +89,32 @@ spec:
 Die "Startup Probe" überprüft, ob eine Anwendung innerhalb ihres Pods erfolgreich gestartet wurde. Wenn die Startup-Probe erfolgreich ist, werden alle anderen Probes (Liveness und Readiness) aktiviert. Wenn die Startup-Probe jedoch fehlschlägt, wird der Container von Kubernetes neu gestartet.
 
 Startup Test wird verwendet mit Pods mit langer Startzeit verwendet.
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: startup-sample
+spec:
+  containers:
+  - name: startup-container
+    image: k8s.gcr.io/busybox
+    args:
+    - /bin/sh
+    - -c
+    - sleep 60; touch /tmp/started
+    startupProbe:
+      exec:
+        command:
+        - test
+        - -e
+        - /tmp/started
+      initialDelaySeconds: 5
+      periodSeconds: 5
+```
+
+* Der Container wartet 60 Sekunden und erstellt dann eine Datei `/tmp/started`.
+* Die Startup-Probe überprüft die Existenz dieser Datei mit dem Befehl `test -e /tmp/started`.
+* Wenn die Datei existiert (der Befehl gibt den Wert 0 zurück), wird die Startup-Probe als erfolgreich betrachtet.
+* Die `initialDelaySeconds` gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
+* `periodSeconds` gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
