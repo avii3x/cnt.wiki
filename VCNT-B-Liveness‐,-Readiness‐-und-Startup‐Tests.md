@@ -70,11 +70,11 @@ spec:
 
 
 ```
-Der Container erstellt beim Start eine Datei /tmp/ready.
-Die Readiness-Probe führt den Befehl cat /tmp/ready aus.
-Wenn der Befehl erfolgreich (Rückgabewert 0) ausgeführt wird, wird der Container als bereit gemeldet.
-Die initialDelaySeconds gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
-periodSeconds gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
+* Der Container erstellt beim Start eine Datei /tmp/ready.
+* Die Readiness-Probe führt den Befehl cat /tmp/ready aus.
+* Wenn der Befehl erfolgreich (Rückgabewert 0) ausgeführt wird, wird der Container als bereit gemeldet.
+* Die initialDelaySeconds gibt an, dass das kubelet 5 Sekunden warten soll, bevor es die erste Probe durchführt.
+* periodSeconds gibt an, dass das kubelet alle 5 Sekunden eine Prüfung durchführen sollte.
 
 
 
