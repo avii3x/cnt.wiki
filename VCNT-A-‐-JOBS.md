@@ -30,8 +30,6 @@ jobTemplate:
 
 3. Nun auf der Weboberfläche der zuvor erstellten Kubernetes unter "neue Ressourcen" die .yaml datei hochladen
 
-( Bilder fehlen)
-
 4. Danach per CLI der Kubernetes VM mittels folgenden Befehl starten:
 
 ```
