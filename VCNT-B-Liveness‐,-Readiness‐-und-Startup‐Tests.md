@@ -37,3 +37,38 @@ spec:
 
 
 ```
+
+
+## Readiness Test
+
+Ein Readiness Test überprüft, ob ein Pod bereit ist, abfragen zu erhalten. Während die Liveness-Prüfung (Liveness Probe) überwacht, ob der Container noch läuft, stellt die Readiness-Prüfung sicher, dass der Container nicht nur läuft, sondern auch funktioniert, d.h. er kann seinen beabsichtigten Zweck erfüllen. Wenn ein Container nicht den Readiness-Test besteht, wird er von den Service-Load-Balancern nicht berücksichtigt und erhält keine eingehenden Anfragen, bis er wieder als "bereit" gemeldet wird.
+
+Beispiel:
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: readiness-sample
+spec:
+  containers:
+  - name: readiness-container
+    image: k8s.gcr.io/busybox
+    args:
+    - /bin/sh
+    - -c
+    - touch /tmp/ready; sleep 600
+    readinessProbe:
+      exec:
+        command:
+        - cat
+        - /tmp/ready
+      initialDelaySeconds: 5
+      periodSeconds: 5
+
+```
+
+
+
+
+## Startup Test
