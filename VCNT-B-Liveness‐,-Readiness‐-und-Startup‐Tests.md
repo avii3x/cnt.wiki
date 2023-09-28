@@ -1,5 +1,7 @@
 # Liveness‐, Readiness‐ und Startup‐Tests
 
+## Liveness Test
+
 Kubernetes "Liveness-Probes" (auf Deutsch etwa: "Lebendigkeits-Prüfungen") sind Mechanismen, um festzustellen, ob eine laufende Anwendung in einem Container weiterhin funktioniert. Wenn die Liveness-Probe für einen Container feststellt, dass die Anwendung nicht mehr reagiert oder nicht mehr korrekt arbeitet, wird Kubernetes diesen Container automatisch neu starten.
 
 Dies ist nützlich, um Anwendungen wiederherzustellen, die in einen fehlerhaften Zustand geraten sind, sich aufgehängt haben oder aus irgendeinem anderen Grund nicht mehr korrekt reagieren.
@@ -17,7 +19,6 @@ Als Voraussetzung muss folgendes bereit sein:
 * kubectl
 * Kubernetes cluster
 
-## Liveness Test
 ```
 apiVersion: v1
 kind: Pod
