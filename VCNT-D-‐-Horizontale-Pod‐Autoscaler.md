@@ -1,1 +1,0 @@
-# Horizontale Pod-Autoscaler
