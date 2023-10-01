@@ -8,3 +8,31 @@ Init-Container sind genau wie normale Container, außer:
 * Jeder Init-Container muss erfolgreich abgeschlossen sein, bevor der nächste startet.
 
 Wenn der Init-Container eines Pods fehlschlägt, startet der kubelet diesen Init-Container wiederholt neu, bis er erfolgreich ist. Wenn jedoch der Pod eine `restartPolicy` von `Never` hat und ein Init-Container beim Start dieses Pods fehlschlägt, behandelt Kubernetes den gesamten Pod als fehlgeschlagen.
+
+Handson von M.Ben
+
+Pod mit zwei Container wird mittels yaml auf dem Dashboard hochgeladen: 
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp-pod
+  labels:
+    app: myapp
+spec:
+  containers:
+  - name: myapp-container
+    image: busybox:1.28
+    command: ['sh', '-c', 'echo The app is running! && sleep 3600']
+  initContainers:
+  - name: init-myservice
+    image: busybox:1.28
+    command: ['sh', '-c', 'until nslookup myservice; do echo waiting for myservice; sleep 2; done;']
+  - name: init-mydb
+    image: busybox:1.28
+    command: ['sh', '-c', 'until nslookup mydb; do echo waiting for mydb; sleep 2; done;']
+```
+mittels `kubectl get pods/myapp-pod` kann der Pod angezeigt werden
+
+![](https://github.com/avii3x/cnt/blob/81f4726cb2d17b15adc30dc27e0907da892fe7d0/Vertiefung%20Komp%20C/Init%20Container%20pod.JPG)
