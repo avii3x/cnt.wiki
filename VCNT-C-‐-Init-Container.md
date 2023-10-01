@@ -9,7 +9,7 @@ Init-Container sind genau wie normale Container, außer:
 
 Wenn der Init-Container eines Pods fehlschlägt, startet der kubelet diesen Init-Container wiederholt neu, bis er erfolgreich ist. Wenn jedoch der Pod eine `restartPolicy` von `Never` hat und ein Init-Container beim Start dieses Pods fehlschlägt, behandelt Kubernetes den gesamten Pod als fehlgeschlagen.
 
-Handson von M.Ben
+## Handson von M.Ben
 
 Pod mit zwei Container wird mittels yaml auf dem Dashboard hochgeladen: 
 
