@@ -71,4 +71,36 @@ spec:
 
 Sobald der letzte Container aktiv ist, startet auch der pod. 
 
+## 2. Hands On
+
+Das zweite Hands on von Kubernetes verlief gleich ab wie das erste. Mittel yaml file wurde der Pod hochgeladen und aktiviert. 
+
+Hier das script: 
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp-pod
+  labels:
+    app.kubernetes.io/name: MyApp
+spec:
+  containers:
+  - name: myapp-container
+    image: busybox:1.28
+    command: ['sh', '-c', 'echo The app is running! && sleep 3600']
+  initContainers:
+  - name: init-myservice
+    image: busybox:1.28
+    command: ['sh', '-c', "until nslookup myservice.$(cat /var/run/secrets/kubernetes.io/serviceaccount/namespace).svc.cluster.local; do echo waiting for myservice; sleep 2; done"]
+  - name: init-mydb
+    image: busybox:1.28
+    command: ['sh', '-c', "until nslookup mydb.$(cat /var/run/secrets/kubernetes.io/serviceaccount/namespace).svc.cluster.local; do echo waiting for mydb; sleep 2; done"]
+```
+Darin werden zwei container erstellet udn zwar `init-myservice` und `init-mydb`. sobald beide container gestartet sind, startet auch der Pod. 
+
+Hier sind alle ersichtlich:
+
+![](https://github.com/avii3x/cnt/blob/81f4726cb2d17b15adc30dc27e0907da892fe7d0/Vertiefung%20Komp%20C/Dashboard%20pods%202.0.JPG)
+
 
