@@ -34,5 +34,41 @@ spec:
     command: ['sh', '-c', 'until nslookup mydb; do echo waiting for mydb; sleep 2; done;']
 ```
 mittels `kubectl get pods/myapp-pod` kann der Pod angezeigt werden
+Man sieht das der Pod existiert aber 0/2 init und ebenfalls 0/1 ready. SPrich der Pod ist da aber nicht bereit.
 
 ![](https://github.com/avii3x/cnt/blob/81f4726cb2d17b15adc30dc27e0907da892fe7d0/Vertiefung%20Komp%20C/Init%20Container%20pod.JPG)
+
+Nun kann der zweite Container hochgeladen werden. Dies geschieht wieder über das Dashboard. 
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: myservice
+spec:
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 9376
+```
+![](https://github.com/avii3x/cnt/blob/81f4726cb2d17b15adc30dc27e0907da892fe7d0/Vertiefung%20Komp%20C/Init%20container%20pod%202.JPG)
+
+Und noch der letzte Container
+
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: mydb
+spec:
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 9377
+```
+
+![](https://github.com/avii3x/cnt/blob/81f4726cb2d17b15adc30dc27e0907da892fe7d0/Vertiefung%20Komp%20C/Init%20container%20pod%20%203.JPG)
+
+Sobald der letzte Container aktiv ist, startet auch der pod. 
+
+
