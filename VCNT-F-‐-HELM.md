@@ -6,7 +6,8 @@ Charts: Ein Helm-Paket wird als "Chart" bezeichnet. Ein Chart ist eine Sammlung 
 
 Repositories: Dies sind Orte, an denen Charts gespeichert und freigegeben werden können. Sie können als Analogie zu Paket-Repositories für Linux-Distributionen betrachtet werden.
 
-
+Templating:
+Helm verwendet die Go-Template-Sprache für das Templating. Dies ermöglicht die dynamische Generierung von Kubernetes-Ressourcen-Dateien basierend auf den in values.yaml angegebenen Werten.
 
 Installation von Helm mittels der [Installationsanleitung](https://helm.sh/docs/intro/install/). 
 
