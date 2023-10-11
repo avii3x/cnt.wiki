@@ -1,0 +1,6 @@
+Das "Operator-Pattern" in Kubernetes bezieht sich auf eine Methode zur Erweiterung der Fähigkeiten von Kubernetes, indem es benutzerdefinierte Ressourcen und Controller verwendet, um Anwendungsdomänen-spezifische Logik innerhalb des Clusters zu verwalten. Kurz gesagt, ein Operator ermöglicht es, die Automatisierung und das Management von Anwendungen und deren Komponenten, die in Kubernetes laufen, zu kodifizieren.
+
+Komponenten:
+Benutzerdefinierte Ressourcen (Custom Resources, CRs): Dies sind Erweiterungen der Kubernetes-API, die eine neue Art von Ressource für den Cluster definieren. Mit benutzerdefinierten Ressourcen können eigenen "Objekte" in Kubernetes erstellen, die Ihre spezielle Anwendungslogik oder Infrastrukturkomponente repräsentieren.
+
+Benutzerdefinierte Controller (Custom Controllers): Dies sind Event-Listener, die auf Änderungen an den benutzerdefinierten Ressourcen oder anderen Kubernetes-Ressourcen reagieren und daraufhin Aktionen im Cluster ausführen, basierend auf dem gewünschten Zustand und dem tatsächlichen Zustand.
