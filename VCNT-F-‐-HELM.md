@@ -1,6 +1,12 @@
 # HELM
 
-Helm ist ein Paketmanager für Kubernetes. Ähnlich wie apt für Debian-basierte Systeme oder yum für RPM-basierte Systeme können mit Helm Anwendungen (als "Charts" bezeichnet) in Kubernetes bereitgestellt, verwaltet und paketiert werden. Hier sind einige der Hauptfunktionen und Vorteile von Helm:
+Helm ist ein Paketmanager für Kubernetes. Ähnlich wie apt für Debian-basierte Systeme oder yum für RPM-basierte Systeme können mit Helm Anwendungen (als "Charts" bezeichnet) in Kubernetes bereitgestellt, verwaltet und paketiert werden.
+
+Charts: Ein Helm-Paket wird als "Chart" bezeichnet. Ein Chart ist eine Sammlung von vorgefertigten Kubernetes Ressourcen. Es kann Services, Deployments, ConfigMaps und viele andere Kubernetes-Objekte enthalten. Charts sind in einer bestimmten Verzeichnisstruktur organisiert, die den Aufbau und die Konfiguration der Anwendung definiert.
+
+Repositories: Dies sind Orte, an denen Charts gespeichert und freigegeben werden können. Sie können als Analogie zu Paket-Repositories für Linux-Distributionen betrachtet werden.
+
+
 
 Installation von Helm mittels der [Installationsanleitung](https://helm.sh/docs/intro/install/). 
 
