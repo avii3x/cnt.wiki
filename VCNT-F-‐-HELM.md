@@ -18,7 +18,7 @@ Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstar
 
 HELM Chart Repository:
 
-Installation: 
+Repository hinzufügen: 
 
 `helm repo add bitnami https://charts.bitnami.com/bitnami`
 
