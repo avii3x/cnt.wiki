@@ -34,7 +34,16 @@ Chart installieren:
 
 `helm install bitnami/mysql --generate-name`
 
-Mit `helm list` können charts die deployed wurden angeschaut werden. 
+![](https://github.com/avii3x/cnt/blob/402de071f358a1a384ab8ec7c1c859dfce1014e0/Vertiefung%20Komp%20H/HELM%20SQL.JPG)
+
+Mit `helm list` können charts die deployed wurden angeschaut werden. Ersichtlich ist, dass diese SQL Beispiel seit kurzem aktiv ist. 
+
+![](https://github.com/avii3x/cnt/blob/402de071f358a1a384ab8ec7c1c859dfce1014e0/Vertiefung%20Komp%20H/HELM%20List.JPG)
+
+Mit `helm uninstall "name"` kann ein release wieder gelöscht werden. In unserem fall wäre das: 
+
+`helm uninstall mysql-1612624192`
+
 
 
 
