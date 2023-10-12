@@ -42,7 +42,9 @@ Mit `helm list` können charts die deployed wurden angeschaut werden. Ersichtlic
 
 Mit `helm uninstall "name"` kann ein release wieder gelöscht werden. Falls die History nicht gelöscht werden soll, kann mit dem Flag `--keep-history` deklariert werden. In unserem fall wäre das: 
 
-`helm uninstall mysql-1612624192`
+`helm uninstall mysql-1697132979`
+
+![](https://github.com/avii3x/cnt/blob/f054860b7c53b3b6813732d96d1fd36c3c63396c/Vertiefung%20Komp%20H/HELM%20l%C3%B6schen.JPG)
 
 
 
