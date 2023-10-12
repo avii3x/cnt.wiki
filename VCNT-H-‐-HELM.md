@@ -52,7 +52,7 @@ Wenn ohne `keep-history` gelöscht wird, findet HELM nachher nichts mehr. Wenn m
 
 ![](https://github.com/avii3x/cnt/blob/e94ee79d68a6e10c6e198e37cb867a7f2addd246/Vertiefung%20Komp%20H/HELM%20not%20found.JPG)
 
-Wenn `keep-history` hinzugefügt wird, kommt beim selben Befehl folgedne Meldung: 
+Wenn `keep-history` hinzugefügt wird, kommt beim selben Befehl folgedne Meldung: `Uninstalled`. Man weiss aber, dass er mal installiert war.
 
 ![](https://github.com/avii3x/cnt/blob/e94ee79d68a6e10c6e198e37cb867a7f2addd246/Vertiefung%20Komp%20H/HELM%20History.JPG)
 
