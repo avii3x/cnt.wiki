@@ -14,7 +14,10 @@ Installation von Helm mittels der [Installationsanleitung](https://helm.sh/docs/
 ![](https://github.com/avii3x/cnt/blob/c680cf0e9b1fa4e7e7842ccf48dbf87bcf247242/Vertiefung%20Komp%20H/HELM%20inst.JPG)
 
 
-## Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstart/)
+## Chart Repository
+
+Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstart/)
+Auf [Artifacthub](https://artifacthub.io/packages/search?kind=0) ist ersichtlich was für repos alles verfügbar sind.
 
 HELM Chart Repository:
 
