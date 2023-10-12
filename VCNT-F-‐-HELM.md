@@ -27,6 +27,8 @@ Chart anschauen:
 `helm search repo bitnami`
 
 
+![](https://github.com/avii3x/cnt/blob/d8f163fb438923a01d13f1c56b915a6b8a347150/Vertiefung%20Komp%20H/HELM%20Bitnami.JPG)
+
 
 
 
