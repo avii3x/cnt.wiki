@@ -16,7 +16,7 @@ Installation von Helm mittels der [Installationsanleitung](https://helm.sh/docs/
 
 ## Chart Repository
 
-Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstart/)
+Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstart/).
 Auf [Artifacthub](https://artifacthub.io/packages/search?kind=0) ist ersichtlich was für repos alles verfügbar sind.
 
 HELM Chart Repository:
