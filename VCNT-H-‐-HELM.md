@@ -71,6 +71,11 @@ Diese neu erstellt haben wir dann kurz überprüft um zu sehen was da drinn ist.
 
 ![](https://github.com/avii3x/cnt/blob/774a427c8d6f1f7be5f7332876bfbc05c5cc45cc/Vertiefung%20Komp%20H/HELM%20Chart.JPG)
 
+Dieser Inhalt kann mit gelöscht werden, damit wir diesen chart selber mit eigenen beispielen befüllen können. 
+
+`rm -rf mychart/templates/*`
+
+![](https://github.com/avii3x/cnt/blob/a0ef910b02843198ba2b1bab6a8c16f21b50b551/Vertiefung%20Komp%20H/HELM%20remove%20chart.JPG)
 
 
 
