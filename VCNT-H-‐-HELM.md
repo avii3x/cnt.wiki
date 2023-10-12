@@ -61,7 +61,15 @@ Wenn `keep-history` hinzugefügt wird, kommt beim selben Befehl folgedne Meldung
 
 Es wäre sogar möglich einen bereits gelöschten release so wieder zu installieren. 
 
+## Chart Beispiel
 
+Mit `helm create mychart`wird ein chart namen mychart erstellt.
+
+![](https://github.com/avii3x/cnt/blob/269ac02e3639926827e68b8e8d9b458f4a55170f/Vertiefung%20Komp%20H/HELM%20create%20chart.JPG)
+
+Diese neu erstellt haben wir dann kurz überprüft um zu sehen was da drinn ist. 
+
+![](https://github.com/avii3x/cnt/blob/774a427c8d6f1f7be5f7332876bfbc05c5cc45cc/Vertiefung%20Komp%20H/HELM%20Chart.JPG)
 
 
 
