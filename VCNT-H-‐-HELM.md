@@ -46,6 +46,18 @@ Mit `helm uninstall "name"` kann ein release wieder gelöscht werden. Falls die 
 
 ![](https://github.com/avii3x/cnt/blob/f054860b7c53b3b6813732d96d1fd36c3c63396c/Vertiefung%20Komp%20H/HELM%20l%C3%B6schen.JPG)
 
+Zur Veranschaulichung
+
+Wenn ohne `keep-history` gelöscht wird, findet HELM nachher nichts mehr. Wenn mit `helm status "name"` gepürft wird ob er existiert, kommt die meldung "release not found"
+
+![](https://github.com/avii3x/cnt/blob/e94ee79d68a6e10c6e198e37cb867a7f2addd246/Vertiefung%20Komp%20H/HELM%20not%20found.JPG)
+
+Wenn `keep-history` hinzugefügt wird, kommt beim selben Befehl folgedne Meldung: 
+
+![](https://github.com/avii3x/cnt/blob/e94ee79d68a6e10c6e198e37cb867a7f2addd246/Vertiefung%20Komp%20H/HELM%20History.JPG)
+
+Es wäre sogar möglich einen bereits gelöschten release so wieder zu installieren. 
+
 
 
 
