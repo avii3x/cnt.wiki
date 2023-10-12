@@ -11,7 +11,7 @@ Helm verwendet die Go-Template-Sprache für das Templating. Dies ermöglicht die
 
 Installation von Helm mittels der [Installationsanleitung](https://helm.sh/docs/intro/install/). 
 
-![](https://github.com/avii3x/cnt/blob/05763e9998f387522b6e835e9d0124fb8b0d8d43/Vertiefung%20Komp%20H/HELM%20inst.JPG)
+![](https://github.com/avii3x/cnt/blob/c680cf0e9b1fa4e7e7842ccf48dbf87bcf247242/Vertiefung%20Komp%20H/HELM%20inst.JPG)
 
 
 Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstart/)
@@ -27,7 +27,7 @@ Chart anschauen:
 `helm search repo bitnami`
 
 
-![](https://github.com/avii3x/cnt/blob/d8f163fb438923a01d13f1c56b915a6b8a347150/Vertiefung%20Komp%20H/HELM%20Bitnami.JPG)
+![](https://github.com/avii3x/cnt/blob/c680cf0e9b1fa4e7e7842ccf48dbf87bcf247242/Vertiefung%20Komp%20H/HELM%20Bitnami.JPG)
 
 
 
