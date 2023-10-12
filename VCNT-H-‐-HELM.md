@@ -18,7 +18,7 @@ Verwendet wurde der HELM [Quickstart guide](https://helm.sh/docs/intro/quickstar
 
 HELM Chart Repository:
 
-Repository hinzufügen: 
+Chart Repository hinzufügen: 
 
 `helm repo add bitnami https://charts.bitnami.com/bitnami`
 
@@ -28,6 +28,14 @@ Chart anschauen:
 
 
 ![](https://github.com/avii3x/cnt/blob/c680cf0e9b1fa4e7e7842ccf48dbf87bcf247242/Vertiefung%20Komp%20H/HELM%20Bitnami.JPG)
+
+
+Chart installieren:
+
+`helm install bitnami/mysql --generate-name`
+
+Mit `helm list` können charts die deployed wurden angeschaut werden. 
+
 
 
 
