@@ -5,58 +5,40 @@
 2. folgender Code als .yaml Datei gespeichert 
 
 ```
-apiVersion: batch/v1
-kind: CronJob
+apiVersion: apps/v1
+kind: Deployment
 metadata:
-name: hello
+  name: php-apache
 spec:
-schedule: "* * * * *"
-jobTemplate:
+  selector:
+    matchLabels:
+      run: php-apache
+  template:
+    metadata:
+      labels:
+        run: php-apache
     spec:
-    template:
-        spec:
-        containers:
-        - name: hello
-            image: busybox:1.28
-            imagePullPolicy: IfNotPresent
-            command:
-            - /bin/sh
-            - -c
-            - date; echo Hello from the Kubernetes cluster
-        restartPolicy: OnFailure
-```
+      containers:
+      - name: php-apache
+        image: registry.k8s.io/hpa-example
+        ports:
+        - containerPort: 80
+        resources:
+          limits:
+            cpu: 500m
+          requests:
+            cpu: 200m
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: php-apache
+  labels:
+    run: php-apache
+spec:
+  ports:
+  - port: 80
+  selector:
+    run: php-apache
 
-
-
-3. Nun auf der Weboberfläche der zuvor erstellten Kubernetes unter "neue Ressourcen" die .yaml datei hochladen
-
-4. Danach per CLI der Kubernetes VM mittels folgenden Befehl starten:
-
-```
-kubectl apply -f https://k8s.io/examples/application/job/cronjob.yaml`
-
-```
-
-5. mittels folgenden Befehl sehen wir nun den gestarteten Job, beenden mit Ctrl+c:
-
-```
-kubectl get jobs --watch
-```
-
-
-![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20CLI.JPG)
-
-
-![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20Job%20List.JPG)
-
-
-![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20Jobs.JPG)
-
-![](https://github.com/avii3x/cnt/blob/a7ab678b8ba64d27c008ae8a257325c43a208574/Vertiefung%20Komp%20A/Komp%20A%20Z%C3%A4hler.JPG)
-
-
-6. Am schluss räumen wir noch auf und löschen den Job
-
-```
-kubectl delete -f https://k8s.io/examples/application/job/cronjob.yaml
 ```
