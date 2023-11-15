@@ -47,6 +47,8 @@ Im Dashboard ist nun ersichtlich das ein Job gestartet wurde aber noch nicht abg
 
 ![](https://github.com/avii3x/cnt/blob/1f9301c58de55daf30522ee2764bdca62e2e8107/Vertiefung%20Komp%20A/Komp%20A%20Jobs.JPG)
 
+![](https://github.com/avii3x/cnt/blob/f6ea4cb7ab46f49b9bbf5c4c254f0af6b033159d/Vertiefung%20Komp%20A/Namen.JPG)
+
 Ein weiteres Beispiel: 
 
 ```
