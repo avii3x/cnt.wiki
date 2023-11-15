@@ -47,3 +47,5 @@ Nun erhöhen wir die Last.
 `kubectl run -i --tty load-generator --rm --image=busybox:1.28 --restart=Never -- /bin/sh -c "while sleep 0.01; do wget -q -O- http://php-apache; done"`
 
 ![](https://github.com/avii3x/cnt/blob/1f9301c58de55daf30522ee2764bdca62e2e8107/Vertiefung%20Komp%20D/Load%20Generator.JPG)
+
+Leider hat sich in diesem Beispiel die Last nicht verändert. Genauso sollte beim ersten Bild auch nicht unknown bei Target stehen sondern 0%.
