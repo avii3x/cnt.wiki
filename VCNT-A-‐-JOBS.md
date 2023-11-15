@@ -42,3 +42,32 @@ spec:
     run: php-apache
 
 ```
+
+Im Dashboard ist nun ersichtlich das ein Job gestartet wurde aber noch nicht abgeschlossen ist. 
+
+![](https://github.com/avii3x/cnt/blob/1f9301c58de55daf30522ee2764bdca62e2e8107/Vertiefung%20Komp%20A/Komp%20A%20Jobs.JPG)
+
+Ein weiteres Beispiel: 
+
+```
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: example-job
+spec:
+  template:
+    metadata:
+      name: example
+    spec:
+      containers:
+      - name: hello
+        image: busybox
+        command: ["sh", "-c", "echo Hallo Welt; sleep 30"]
+      restartPolicy: Never
+  backoffLimit: 4
+
+```
+ 
+Die Jobs können mit `kubectl get jobs` abgerufen werden.
+
+![](https://github.com/avii3x/cnt/blob/3c85e38e9a378cd7552fa04199308c926769631c/Vertiefung%20Komp%20A/Example%20Job.JPG)
