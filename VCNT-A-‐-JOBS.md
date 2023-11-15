@@ -71,3 +71,5 @@ spec:
 Die Jobs können mit `kubectl get jobs` abgerufen werden.
 
 ![](https://github.com/avii3x/cnt/blob/3c85e38e9a378cd7552fa04199308c926769631c/Vertiefung%20Komp%20A/Example%20Job.JPG)
+
+
