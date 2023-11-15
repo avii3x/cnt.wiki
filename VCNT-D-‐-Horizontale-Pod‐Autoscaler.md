@@ -34,3 +34,12 @@ runcmd:
   - sudo microk8s kubectl apply -f https://raw.githubusercontent.com/mc-b/duk/master/jupyter/jupyter-base-microk8s.yaml         
 
 ```
+
+Nach erfolgreichem installieren können wir miitels `kubectl autoscale deployment php-apache --cpu-percent=50 --min=1 --max=10` den Autoscaler deployen. 
+
+Mit `kubectl get hpa` können wir prüfen ob das auch geklappt hat. 
+
+![](https://github.com/avii3x/cnt/blob/1f9301c58de55daf30522ee2764bdca62e2e8107/Vertiefung%20Komp%20D/Pods%20CLI.JPG)
+
+
+
