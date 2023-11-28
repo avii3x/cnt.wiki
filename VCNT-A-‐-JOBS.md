@@ -78,3 +78,11 @@ Falls die Jobs nicht über das Dashboard geprüft werden wollen, kann mit `kubec
 ![](https://github.com/avii3x/cnt/blob/3c85e38e9a378cd7552fa04199308c926769631c/Vertiefung%20Komp%20A/Example%20Job.JPG)
 
 
+Ein Beispiel wo auf hundert gezählt wird:
+
+![](https://github.com/avii3x/cnt/blob/f6ea4cb7ab46f49b9bbf5c4c254f0af6b033159d/Vertiefung%20Komp%20A/Komp%20A%20Job%20List.JPG)
+
+Output sieht folgendermassen aus: 
+
+![](https://github.com/avii3x/cnt/blob/f6ea4cb7ab46f49b9bbf5c4c254f0af6b033159d/Vertiefung%20Komp%20A/Komp%20A%20Z%C3%A4hler.JPG)
+
