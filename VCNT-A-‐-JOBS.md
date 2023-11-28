@@ -73,7 +73,7 @@ spec:
 
 ```
  
-Falls die Jobs nicht pber das Dashboiard geprüft werden wollen, kann mit `kubectl get jobs` die Information ebenfalls abgerufen werden.
+Falls die Jobs nicht über das Dashboard geprüft werden wollen, kann mit `kubectl get jobs` die Information ebenfalls abgerufen werden.
 
 ![](https://github.com/avii3x/cnt/blob/3c85e38e9a378cd7552fa04199308c926769631c/Vertiefung%20Komp%20A/Example%20Job.JPG)
 
