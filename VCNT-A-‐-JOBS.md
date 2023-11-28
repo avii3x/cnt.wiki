@@ -1,3 +1,6 @@
+Jobs sind nützlich für grosse Berechnungen und batchorientierte Aufgaben.
+
+Mit einem Job können Sie unabhängige, aber verwandte Arbeitsaufgaben parallel ausführen: E-Mails senden, Frames rendern, Dateien transcodieren, Datenbankschlüssel scannen usw. Jobs sind jedoch nicht für intensiv kommunizierende parallele Prozesse wie kontinuierliche Hintergrundprozesse ausgelegt.
 
 1. Zunächst wurde eine [Kubernetes Umgebung erstellt](https://gitlab.com/ch-tbz-hf/Stud/cnt/-/blob/main/2_Unterrichtsressourcen/K/kubernetes.md)
 
