@@ -46,6 +46,12 @@ spec:
 
 ```
 
+
+Im Dashboard kann oben rechts über das Plus ein YAML File hinzugefügt werden. 
+
+![](https://github.com/avii3x/cnt/blob/38a9f4ba7893ae8d473421b3e8af05698576eb77/Vertiefung%20Komp%20A/Dashboard%20Kube.JPG)
+
+
 Im Dashboard ist nun ersichtlich das ein Job gestartet wurde aber noch nicht abgeschlossen ist. 
 
 ![](https://github.com/avii3x/cnt/blob/1f9301c58de55daf30522ee2764bdca62e2e8107/Vertiefung%20Komp%20A/Komp%20A%20Jobs.JPG)
