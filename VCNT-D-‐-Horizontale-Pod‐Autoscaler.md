@@ -35,7 +35,7 @@ runcmd:
 
 ```
 
-Nach erfolgreichem installieren können wir miitels `kubectl autoscale deployment php-apache --cpu-percent=50 --min=1 --max=10` den Autoscaler deployen. 
+Nach erfolgreichem installieren können wir mitels `kubectl autoscale deployment php-apache --cpu-percent=50 --min=1 --max=10` den Autoscaler deployen. 
 
 Mit `kubectl get hpa` können wir prüfen ob das auch geklappt hat. 
 
